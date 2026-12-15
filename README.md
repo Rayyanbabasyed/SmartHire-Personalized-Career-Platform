@@ -18,6 +18,19 @@ Without proper career guidance and structured preparation, students may struggle
 
 SmartHire aims to address these challenges by providing an integrated career development platform that helps students assess their skills, explore career opportunities, access learning resources, and track their preparation progress.
 
+## 💡 Proposed Solution
+
+SmartHire provides an integrated career development platform that helps students and graduates prepare for employment through:
+
+- **Student Profile Management:** Maintain personal and career-related information.
+- **Employability Assessment:** Practice aptitude, logical reasoning, and role-specific technical questions.
+- **Skill Gap Analysis:** Identify skills that require improvement.
+- **Career Path Finder:** Explore career roles and their required skills.
+- **Personalized Learning Resources:** Access relevant learning materials in English, Hindi, and Telugu.
+- **Progress Tracking:** Maintain learning tasks and monitor preparation progress.
+
+The platform brings these career preparation activities together in one application, helping students organize their learning and make informed career development decisions.
+
 ## 🌐 Live Demo
 
 **Application:** https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/
