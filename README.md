@@ -1,12 +1,26 @@
 # SmartHire – Personalized Career Development Platform
 
-<p align="center">
-  <a href="https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/">
-    <strong>🚀 OPEN LIVE APPLICATION</strong>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/](https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/)">
+&#x20;   \<strong>🚀 OPEN LIVE APPLICATION\</strong>
+&#x20; \</a>
+\</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
 
 **SmartHire** is a personalized career development and employability preparation platform designed to help students and graduates understand their skills, identify career gaps, prepare for job opportunities, and track their learning progress.
+
+\
+
+
+## 🔗 Quick Navigation
+
+| Resource                   | Link                                                                                                   |
+| -------------------------- | ------------------------------------------------------------------------------------------------------ |
+| 🚀 Live Application        | [Open SmartHire](https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/) |
+| 💻 Source Code             | [GitHub Repository](https://github.com/Rayyanbabasyed/SmartHire-Personalized-Career-Platform)          |
+| 📸 Application Screenshots | [View Screenshots](screenshots/)                                                                       |
+| 📖 Documentation           | [Project README](README.md)                                                                            |
 
 ## 🎯 Problem Statement
 
@@ -33,9 +47,9 @@ The platform brings these career preparation activities together in one applicat
 
 ## 🌐 Live Demo
 
-**Application:** https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/
+**Application:** [SmartHire Live Application](https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/)
 
-**GitHub Repository:** https://github.com/Rayyanbabasyed/SmartHire-Personalized-Career-Platform
+**GitHub Repository:** [SmartHire Source Code](https://github.com/Rayyanbabasyed/SmartHire-Personalized-Career-Platform)
 
 ## 🎯 Project Objectives
 
@@ -49,12 +63,14 @@ The platform brings these career preparation activities together in one applicat
 ## ✨ Key Features
 
 ### 1. Student Profile Management
+
 - Create and save student profiles.
 - Select a preferred career role.
 - Record individual technical skill levels.
 - Maintain profile information using SQLite.
 
 ### 2. Employability Assessment
+
 - Career readiness assessment.
 - Aptitude practice.
 - Logical reasoning questions.
@@ -62,22 +78,26 @@ The platform brings these career preparation activities together in one applicat
 - Assessment results and weak-topic identification.
 
 ### 3. Skill Gap Analysis
+
 - Compare existing skills with career requirements.
 - Identify skills that need improvement.
 - Explore role-specific skill expectations.
 
 ### 4. Career Path Finder
+
 - Explore career opportunities based on selected roles.
 - Understand required technical skills.
 - Identify areas for professional development.
 
 ### 5. Personalized Learning Resources
+
 - Role-based learning recommendations.
 - Technical skill-based resources.
 - English, Hindi, and Telugu learning options.
 - External learning platforms and YouTube resources.
 
 ### 6. Progress Tracker
+
 - Save learning tasks.
 - Update task completion status.
 - Monitor preparation progress.
@@ -85,30 +105,35 @@ The platform brings these career preparation activities together in one applicat
 ## 📸 Application Screenshots
 
 ### 1. Dashboard
-![SmartHire Dashboard](screenshots/dashboard.png)
+
+
 
 ### 2. Student Profile
-![Student Profile](screenshots/profile.png)
+
+
 
 ### 3. Employability Assessment
-![Employability Assessment](screenshots/assessment.png)
+
+
 
 ### 4. Skill Gap Analysis
-![Skill Gap Analysis](screenshots/skill-gap.png)
+
+
 
 ### 5. Career Path Finder
-![Career Path Finder](screenshots/career-path.png)
+
+
 
 ## 📊 Machine Learning Projects
 
 The project includes four separate Jupyter Notebook analyses.
 
-| Module | Dataset | Analysis |
-|---|---|---|
-| Placement Analysis | Placement Dataset | Academic performance and placement analysis |
-| Graduate Analysis | Graduate Dataset | Graduate employability and career competitiveness |
+| Module                   | Dataset                 | Analysis                                                     |
+| ------------------------ | ----------------------- | ------------------------------------------------------------ |
+| Placement Analysis       | Placement Dataset       | Academic performance and placement analysis                  |
+| Graduate Analysis        | Graduate Dataset        | Graduate employability and career competitiveness            |
 | Indian Graduate Analysis | Indian Graduate Dataset | Skills, internships, employment status and graduate outcomes |
-| Career Skills Analysis | Career Skills Dataset | Required skills, career roles and skill categories |
+| Career Skills Analysis   | Career Skills Dataset   | Required skills, career roles and skill categories           |
 
 ### Machine Learning Techniques
 
@@ -151,6 +176,7 @@ SmartHire-Personalized-Career-Platform/
 ├── datasets/
 ├── notebooks/
 ├── data/
+│
 ├── screenshots/
 │   ├── dashboard.png
 │   ├── profile.png
@@ -220,10 +246,24 @@ The application is deployed using Streamlit Community Cloud.
 
 **Live Application:**
 
-https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/
+[https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/](https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/)
 
 ## 🎓 Project Purpose
 
 SmartHire aims to support students, fresh graduates and early-career job seekers by bringing career exploration, skill development, employability practice and learning progress tracking into one platform.
 
 **Built as a Data Science and Machine Learning project.**
+
+## 👨‍💻 Author
+
+**Rayyan Baba Syed**
+
+Data Science and Machine Learning Project Developer
+
+- **GitHub Profile:** [Rayyanbabasyed](https://github.com/Rayyanbabasyed)
+- **Project Repository:** [SmartHire – Personalized Career Development Platform](https://github.com/Rayyanbabasyed/SmartHire-Personalized-Career-Platform)
+- **Live Application:** [Open SmartHire](https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/)
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
