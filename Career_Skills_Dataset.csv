@@ -1,0 +1,75 @@
+synthetic_data_label,career_role,required_skill,required_skill_level,degree_backgrounds,skill_category,importance,example_learning_evidence
+SYNTHETIC,Junior Data Analyst,Excel,Advanced,B.Sc Statistics; B.Com; BCA; B.Tech; BA Economics; MBA,Technical,Core,"Create formulas, pivot tables and charts"
+SYNTHETIC,Junior Data Analyst,SQL,Intermediate,B.Sc Statistics; B.Com; BCA; B.Tech; BA Economics; MBA,Technical,Important,"Write joins, aggregations and subqueries"
+SYNTHETIC,Junior Data Analyst,Python,Intermediate,B.Sc Statistics; B.Com; BCA; B.Tech; BA Economics; MBA,Technical,Important,Build a small Python project
+SYNTHETIC,Junior Data Analyst,Statistics,Intermediate,B.Sc Statistics; B.Com; BCA; B.Tech; BA Economics; MBA,Analytical,Core,Analyse a dataset and explain findings
+SYNTHETIC,Junior Data Analyst,Data Visualization,Intermediate,B.Sc Statistics; B.Com; BCA; B.Tech; BA Economics; MBA,Professional,Core,Complete a practical data visualization exercise
+SYNTHETIC,Junior Data Analyst,Power BI,Intermediate,B.Sc Statistics; B.Com; BCA; B.Tech; BA Economics; MBA,Technical,Core,Build an interactive dashboard
+SYNTHETIC,Junior Data Analyst,Communication,Intermediate,B.Sc Statistics; B.Com; BCA; B.Tech; BA Economics; MBA,Professional,Important,Present a project and explain decisions
+SYNTHETIC,Business Intelligence Analyst,SQL,Advanced,B.Tech; BCA; B.Sc Statistics; B.Com; MBA,Technical,Important,"Write joins, aggregations and subqueries"
+SYNTHETIC,Business Intelligence Analyst,Power BI,Advanced,B.Tech; BCA; B.Sc Statistics; B.Com; MBA,Technical,Core,Build an interactive dashboard
+SYNTHETIC,Business Intelligence Analyst,Excel,Advanced,B.Tech; BCA; B.Sc Statistics; B.Com; MBA,Technical,Important,"Create formulas, pivot tables and charts"
+SYNTHETIC,Business Intelligence Analyst,Data Modeling,Intermediate,B.Tech; BCA; B.Sc Statistics; B.Com; MBA,Analytical,Core,Complete a practical data modeling exercise
+SYNTHETIC,Business Intelligence Analyst,Python,Basic,B.Tech; BCA; B.Sc Statistics; B.Com; MBA,Technical,Important,Build a small Python project
+SYNTHETIC,Business Intelligence Analyst,Communication,Intermediate,B.Tech; BCA; B.Sc Statistics; B.Com; MBA,Professional,Important,Present a project and explain decisions
+SYNTHETIC,Python Developer,Python,Advanced,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science,Technical,Core,Build a small Python project
+SYNTHETIC,Python Developer,OOP,Intermediate,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science,Technical,Important,Complete a practical oop exercise
+SYNTHETIC,Python Developer,SQL,Intermediate,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science,Technical,Core,"Write joins, aggregations and subqueries"
+SYNTHETIC,Python Developer,Git,Intermediate,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science,Technical,Core,Complete a practical git exercise
+SYNTHETIC,Python Developer,REST APIs,Intermediate,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science,Technical,Important,Complete a practical rest apis exercise
+SYNTHETIC,Python Developer,Problem Solving,Advanced,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science,Professional,Core,Complete a practical problem solving exercise
+SYNTHETIC,Python Developer,Testing,Basic,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science,Professional,Core,Complete a practical testing exercise
+SYNTHETIC,Software Developer,Programming Fundamentals,Advanced,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science; B.Tech IT,Professional,Core,Complete a practical programming fundamentals exercise
+SYNTHETIC,Software Developer,Data Structures,Intermediate,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science; B.Tech IT,Technical,Core,Complete a practical data structures exercise
+SYNTHETIC,Software Developer,SQL,Intermediate,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science; B.Tech IT,Technical,Core,"Write joins, aggregations and subqueries"
+SYNTHETIC,Software Developer,Git,Intermediate,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science; B.Tech IT,Technical,Important,Complete a practical git exercise
+SYNTHETIC,Software Developer,Debugging,Intermediate,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science; B.Tech IT,Professional,Important,
+SYNTHETIC,Software Developer,Communication,Intermediate,B.Tech Computer Science; BCA; MCA; B.Sc Computer Science; B.Tech IT,Professional,Important,Present a project and explain decisions
+SYNTHETIC,Data Science Intern,Python,Intermediate,B.Tech; B.Sc Statistics; B.Sc Mathematics; MCA; MBA Analytics,Technical,Core,Build a small Python project
+SYNTHETIC,Data Science Intern,Statistics,Advanced,B.Tech; B.Sc Statistics; B.Sc Mathematics; MCA; MBA Analytics,Analytical,Important,Analyse a dataset and explain findings
+SYNTHETIC,Data Science Intern,SQL,Intermediate,,Technical,Core,"Write joins, aggregations and subqueries"
+SYNTHETIC,Data Science Intern,Machine Learning,Basic,B.Tech; B.Sc Statistics; B.Sc Mathematics; MCA; MBA Analytics,Technical,Important,Complete a practical machine learning exercise
+SYNTHETIC,Data Science Intern,Pandas,Intermediate,B.Tech; B.Sc Statistics; B.Sc Mathematics; MCA; MBA Analytics,Technical,Core,Complete a practical pandas exercise
+SYNTHETIC,Data Science Intern,Data Visualization,Intermediate,B.Tech; B.Sc Statistics; B.Sc Mathematics; MCA; MBA Analytics,Professional,Core,Complete a practical data visualization exercise
+SYNTHETIC,Business Analyst,Requirements Analysis,Advanced,BBA; B.Com; MBA; BA Economics; B.Tech,Professional,Core,Complete a practical requirements analysis exercise
+SYNTHETIC,Business Analyst,Excel,Advanced,BBA; B.Com; MBA; BA Economics; B.Tech,Technical,Core,"Create formulas, pivot tables and charts"
+SYNTHETIC,Business Analyst,SQL,Basic,BBA; B.Com; MBA; BA Economics; B.Tech,Technical,Important,"Write joins, aggregations and subqueries"
+SYNTHETIC,Business Analyst,Documentation,Advanced,BBA; B.Com; MBA; BA Economics; B.Tech,Professional,Core,Complete a practical documentation exercise
+SYNTHETIC,Business Analyst,Communication,Advanced,BBA; B.Com; MBA; BA Economics; B.Tech,Professional,Important,Present a project and explain decisions
+SYNTHETIC,Business Analyst,Process Mapping,Intermediate,BBA; B.Com; MBA; BA Economics; B.Tech,Professional,Core,Complete a practical process mapping exercise
+SYNTHETIC,Digital Marketing Executive,SEO,Intermediate,BBA; BA; B.Com; MBA Marketing; Any Graduate,Professional,Core,Complete a practical seo exercise
+SYNTHETIC,Digital Marketing Executive,Content Marketing,Advanced,BBA; BA; B.Com; MBA Marketing; Any Graduate,Professional,Core,Complete a practical content marketing exercise
+SYNTHETIC,Digital Marketing Executive,Social Media,Advanced,BBA; BA; B.Com; MBA Marketing; Any Graduate,Professional,Important,Complete a practical social media exercise
+SYNTHETIC,Digital Marketing Executive,Analytics,Intermediate,BBA; BA; B.Com; MBA Marketing; Any Graduate,Analytical,Core,Complete a practical analytics exercise
+SYNTHETIC,Digital Marketing Executive,Communication,Advanced,BBA; BA; B.Com; MBA Marketing; Any Graduate,Professional,Core,Present a project and explain decisions
+SYNTHETIC,Digital Marketing Executive,Campaign Management,Intermediate,BBA; BA; B.Com; MBA Marketing; Any Graduate,Professional,Important,Complete a practical campaign management exercise
+SYNTHETIC,HR Executive,Recruitment,Intermediate,,Professional,Important,Complete a practical recruitment exercise
+SYNTHETIC,HR Executive,HR Operations,Intermediate,BBA; MBA HR; BA Psychology; B.Com; Any Graduate,Professional,Important,
+SYNTHETIC,HR Executive,Communication,Advanced,BBA; MBA HR; BA Psychology; B.Com; Any Graduate,Professional,Core,Present a project and explain decisions
+SYNTHETIC,HR Executive,Excel,Intermediate,BBA; MBA HR; BA Psychology; B.Com; Any Graduate,Technical,Core,"Create formulas, pivot tables and charts"
+SYNTHETIC,HR Executive,Conflict Resolution,Intermediate,BBA; MBA HR; BA Psychology; B.Com; Any Graduate,Professional,Core,Complete a practical conflict resolution exercise
+SYNTHETIC,HR Executive,Documentation,Intermediate,BBA; MBA HR; BA Psychology; B.Com; Any Graduate,Professional,Core,Complete a practical documentation exercise
+SYNTHETIC,Financial Analyst,Excel,Advanced,B.Com; BBA Finance; MBA Finance; B.Sc Mathematics; BA Economics,Technical,Core,"Create formulas, pivot tables and charts"
+SYNTHETIC,Financial Analyst,Financial Modeling,Intermediate,B.Com; BBA Finance; MBA Finance; B.Sc Mathematics; BA Economics,Analytical,Important,Complete a practical financial modeling exercise
+SYNTHETIC,Financial Analyst,Accounting,Advanced,B.Com; BBA Finance; MBA Finance; B.Sc Mathematics; BA Economics,Analytical,Important,Complete a practical accounting exercise
+SYNTHETIC,Financial Analyst,Financial Analysis,Advanced,B.Com; BBA Finance; MBA Finance; B.Sc Mathematics; BA Economics,Analytical,Core,Complete a practical financial analysis exercise
+SYNTHETIC,Financial Analyst,PowerPoint,Intermediate,B.Com; BBA Finance; MBA Finance; B.Sc Mathematics; BA Economics,Professional,Important,Complete a practical powerpoint exercise
+SYNTHETIC,Financial Analyst,Communication,Intermediate,B.Com; BBA Finance; MBA Finance; B.Sc Mathematics; BA Economics,Professional,Core,Present a project and explain decisions
+SYNTHETIC,Cloud Support Associate,Networking,Intermediate,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Technical,Core,Complete a networking lab
+SYNTHETIC,Cloud Support Associate,Linux,Intermediate,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Technical,Important,Complete a practical linux exercise
+SYNTHETIC,Cloud Support Associate,Cloud Fundamentals,Intermediate,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Technical,Core,Complete a practical cloud fundamentals exercise
+SYNTHETIC,Cloud Support Associate,Troubleshooting,Advanced,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Professional,Core,Complete a practical troubleshooting exercise
+SYNTHETIC,Cloud Support Associate,Security Basics,Basic,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Technical,Important,Complete a practical security basics exercise
+SYNTHETIC,Cloud Support Associate,Communication,Intermediate,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Professional,Core,Present a project and explain decisions
+SYNTHETIC,Cybersecurity Analyst,Networking,Advanced,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Technical,Core,Complete a networking lab
+SYNTHETIC,Cybersecurity Analyst,Linux,Intermediate,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Technical,Core,Complete a practical linux exercise
+SYNTHETIC,Cybersecurity Analyst,Security Fundamentals,Advanced,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Technical,Core,Complete a practical security fundamentals exercise
+SYNTHETIC,Cybersecurity Analyst,Risk Assessment,Intermediate,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Analytical,Core,Complete a practical risk assessment exercise
+SYNTHETIC,Cybersecurity Analyst,Log Analysis,Intermediate,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Technical,Core,Complete a practical log analysis exercise
+SYNTHETIC,Cybersecurity Analyst,Python,Basic,B.Tech; BCA; MCA; B.Sc Computer Science; Diploma IT,Technical,Core,Build a small Python project
+SYNTHETIC,UI/UX Designer,Figma,Advanced,B.Des; BFA; BCA; B.Tech; Any Graduate,Technical,Important,Create a clickable design prototype
+SYNTHETIC,UI/UX Designer,Wireframing,Advanced,B.Des; BFA; BCA; B.Tech; Any Graduate,Professional,Important,Complete a practical wireframing exercise
+SYNTHETIC,UI/UX Designer,Prototyping,Advanced,B.Des; BFA; BCA; B.Tech; Any Graduate,Professional,Core,Complete a practical prototyping exercise
+SYNTHETIC,UI/UX Designer,User Research,Intermediate,B.Des; BFA; BCA; B.Tech; Any Graduate,Professional,Important,Complete a practical user research exercise
+SYNTHETIC,UI/UX Designer,Visual Design,Advanced,B.Des; BFA; BCA; B.Tech; Any Graduate,Professional,Core,Complete a practical visual design exercise
+SYNTHETIC,UI/UX Designer,Communication,Intermediate,B.Des; BFA; BCA; B.Tech; Any Graduate,Professional,,Present a project and explain decisions
