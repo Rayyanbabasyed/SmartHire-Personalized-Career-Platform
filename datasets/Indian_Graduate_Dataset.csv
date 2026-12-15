@@ -1,0 +1,1201 @@
+synthetic_data_label,student_id,degree,specialization,graduation_year,cgpa_out_of_10,backlogs,python_skill_1_to_5,sql_skill_1_to_5,excel_skill_1_to_5,projects_completed,internship_count,internship_months,certifications,communication_score_1_to_10,mock_interviews,portfolio_available,job_search_status,applications_sent,months_since_graduation,industry,employment_status,annual_income_inr
+SYNTHETIC,IG10001,MBA,Finance,2025,8.41,0.0,3.0,4.0,5.0,2,2,2.0,1.0,7.0,4,,Actively Seeking,14.0,17,Education,Seeking Unemployed,
+SYNTHETIC,IG10002,B.Com,Commerce,2025,6.33,1.0,2.0,,2.0,3,1,2.0,3.0,6.7,2,Yes,Actively Seeking,16.0,20,Education,Seeking Unemployed,
+SYNTHETIC,IG10003,MCA,Data Analytics,2022,4.05,2.0,5.0,5.0,,4,0,0.0,0.0,6.3,3,No,Actively Seeking,21.0,58,Education,Seeking Unemployed,
+SYNTHETIC,IG10004,BA,Psychology,2025,5.17,0.0,5.0,,4.0,3,1,3.0,0.0,5.4,3,No,Actively Seeking,13.0,14,IT Services,Employed,431357.0
+SYNTHETIC,IG10005,B.Tech,IT,2025,8.83,0.0,5.0,,1.0,1,1,4.0,1.0,7.9,2,Yes,Actively Seeking,21.0,18,Software & Product,Employed,688578.0
+SYNTHETIC,IG10006,Diploma,Civil,2025,6.74,1.0,2.0,3.0,5.0,2,1,5.0,3.0,,0,Yes,Actively Seeking,20.0,23,IT Services,Employed,480745.0
+SYNTHETIC,IG10007,MBA,Marketing,2021,6.34,2.0,5.0,2.0,5.0,5,1,1.0,2.0,6.8,1,No,Actively Seeking,19.0,60,IT Services,Employed,
+SYNTHETIC,IG10008,MBA,Operations,2024,9.09,0.0,,1.0,1.0,4,2,2.0,1.0,6.6,4,Yes,Actively Seeking,11.0,30,Software & Product,Employed,444560.0
+SYNTHETIC,IG10009,B.Tech,Electronics,2024,8.65,1.0,2.0,2.0,2.0,1,0,0.0,3.0,5.7,1,No,Actively Seeking,16.0,33,Manufacturing,Employed,233717.0
+SYNTHETIC,IG10010,B.Com,Accounting,2022,7.23,0.0,5.0,3.0,4.0,4,0,0.0,1.0,4.8,1,Yes,Actively Seeking,16.0,49,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10011,B.Sc,Physics,2023,6.86,1.0,4.0,3.0,5.0,1,0,0.0,1.0,5.6,2,No,Actively Seeking,25.0,44,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10012,BCA,Computer Applications,2024,7.05,0.0,1.0,2.0,1.0,0,1,4.0,4.0,9.5,0,Yes,Actively Seeking,14.0,29,Retail & E-commerce,Employed,264363.0
+SYNTHETIC,IG10013,BBA,HR,2025,7.46,1.0,5.0,4.0,5.0,3,2,2.0,1.0,8.2,2,Yes,Actively Seeking,15.0,19,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10014,MCA,Software Development,2023,9.04,0.0,1.0,2.0,2.0,3,0,0.0,1.0,8.0,1,No,Not Seeking,4.0,44,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10015,B.Com,Finance,2026,7.69,0.0,4.0,4.0,2.0,1,0,0.0,0.0,5.0,1,Yes,Actively Seeking,15.0,1,Education,Seeking Unemployed,
+SYNTHETIC,IG10016,B.Tech,Electronics,2025,8.03,1.0,3.0,2.0,2.0,0,1,6.0,0.0,3.9,2,No,Actively Seeking,17.0,12,IT Services,Employed,397741.0
+SYNTHETIC,IG10017,BBA,Finance,2025,8.54,0.0,1.0,5.0,4.0,2,0,0.0,1.0,8.2,1,No,Actively Seeking,15.0,15,Healthcare,Employed,210989.0
+SYNTHETIC,IG10018,B.Tech,IT,2024,5.85,0.0,4.0,4.0,2.0,2,3,6.0,2.0,7.8,4,,Not Seeking,4.0,27,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10019,MCA,Computer Applications,2024,8.07,0.0,4.0,3.0,3.0,1,1,3.0,2.0,6.5,1,Yes,Actively Seeking,13.0,27,Software & Product,Employed,413967.0
+SYNTHETIC,IG10020,BBA,Marketing,2025,6.86,1.0,5.0,3.0,1.0,3,1,,1.0,5.7,2,Yes,Further Study,1.0,23,Telecommunications,Further Study,
+SYNTHETIC,IG10021,MBA,Marketing,2026,4.31,2.0,4.0,4.0,1.0,2,3,2.0,0.0,3.8,1,Yes,Actively Seeking,20.0,8,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10022,B.Sc,Statistics,2024,4.75,2.0,4.0,3.0,4.0,2,1,3.0,1.0,7.8,3,No,Actively Seeking,23.0,28,Education,Employed,292163.0
+SYNTHETIC,IG10023,Diploma,Computer Engineering,2025,6.03,0.0,5.0,5.0,2.0,4,1,2.0,1.0,8.3,0,,Actively Seeking,15.0,19,Telecommunications,Employed,300220.0
+SYNTHETIC,IG10024,BCA,Networking,2025,7.81,2.0,5.0,,4.0,2,0,0.0,3.0,5.1,1,Yes,Actively Seeking,15.0,13,Retail & E-commerce,Employed,324419.0
+SYNTHETIC,IG10025,MBA,Marketing,2025,7.33,1.0,3.0,5.0,,3,1,1.0,0.0,5.0,1,No,Actively Seeking,19.0,14,Healthcare,Employed,246255.0
+SYNTHETIC,IG10026,B.Tech,Electronics,2021,7.41,,1.0,5.0,,0,1,2.0,2.0,,6,No,Actively Seeking,18.0,60,Manufacturing,Employed,329627.0
+SYNTHETIC,IG10027,B.Com,Accounting,2024,9.44,0.0,2.0,2.0,1.0,0,1,4.0,,5.2,2,No,Actively Seeking,18.0,29,IT Services,Employed,298867.0
+SYNTHETIC,IG10028,B.Tech,IT,2024,5.74,0.0,4.0,2.0,5.0,2,0,0.0,3.0,9.3,2,Yes,Actively Seeking,,31,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10029,B.Tech,Mechanical,2026,7.17,1.0,1.0,5.0,5.0,3,1,1.0,0.0,6.1,0,Yes,Not Seeking,2.0,6,Manufacturing,Not Seeking,
+SYNTHETIC,IG10030,BA,English,2024,7.55,1.0,1.0,3.0,3.0,2,1,4.0,0.0,5.6,1,Yes,Further Study,1.0,30,IT Services,Further Study,
+SYNTHETIC,IG10031,MBA,Finance,2024,6.35,0.0,2.0,4.0,1.0,1,0,0.0,2.0,6.4,3,No,Actively Seeking,15.0,25,IT Services,Employed,209363.0
+SYNTHETIC,IG10032,Diploma,Mechanical,2026,7.23,1.0,5.0,1.0,,0,1,3.0,1.0,5.6,5,No,Not Seeking,4.0,7,Logistics,Not Seeking,
+SYNTHETIC,IG10033,B.Sc,Computer Science,2024,5.36,1.0,2.0,3.0,3.0,2,2,2.0,0.0,8.2,3,No,Not Seeking,1.0,30,IT Services,Not Seeking,
+SYNTHETIC,IG10034,B.Sc,Mathematics,2023,8.82,1.0,5.0,4.0,1.0,3,1,2.0,1.0,7.8,2,Yes,Not Seeking,3.0,47,Government,Not Seeking,
+SYNTHETIC,IG10035,B.Com,Finance,2023,6.42,2.0,5.0,5.0,1.0,0,1,3.0,0.0,8.1,3,No,Actively Seeking,15.0,38,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10036,B.Tech,Electronics,2022,9.54,0.0,2.0,3.0,3.0,3,2,2.0,2.0,6.6,2,No,Actively Seeking,20.0,48,Banking & Finance,Employed,472021.0
+SYNTHETIC,IG10037,B.Tech,Mechanical,2021,7.16,0.0,2.0,1.0,3.0,4,1,6.0,1.0,5.5,5,Yes,Not Seeking,1.0,60,Healthcare,Not Seeking,
+SYNTHETIC,IG10038,B.Com,Commerce,2024,8.38,1.0,5.0,3.0,5.0,0,5,6.0,1.0,,2,Yes,Actively Seeking,17.0,26,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10039,B.Tech,Civil,2025,7.14,0.0,4.0,4.0,5.0,1,3,3.0,0.0,5.6,1,Yes,Actively Seeking,14.0,14,Education,Seeking Unemployed,
+SYNTHETIC,IG10040,BA,Economics,2025,7.16,0.0,4.0,5.0,2.0,3,1,6.0,1.0,8.8,3,No,Actively Seeking,27.0,14,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10041,B.Com,Finance,2021,6.53,1.0,5.0,,2.0,5,1,6.0,3.0,8.0,0,Yes,Actively Seeking,13.0,60,Education,Employed,220194.0
+SYNTHETIC,IG10042,MCA,Computer Applications,2025,7.34,1.0,1.0,4.0,1.0,3,0,0.0,0.0,6.1,1,Yes,Actively Seeking,22.0,17,Retail & E-commerce,Employed,283590.0
+SYNTHETIC,IG10043,BA,Economics,2022,7.57,2.0,2.0,1.0,2.0,2,1,3.0,3.0,4.7,3,Yes,Actively Seeking,8.0,58,Banking & Finance,Employed,330700.0
+SYNTHETIC,IG10044,B.Sc,Mathematics,2026,6.3,0.0,4.0,3.0,3.0,1,2,4.0,1.0,8.9,2,No,Actively Seeking,21.0,1,Healthcare,Employed,335935.0
+SYNTHETIC,IG10045,MCA,Software Development,2022,7.06,0.0,1.0,3.0,5.0,3,1,3.0,2.0,6.5,5,No,Not Seeking,4.0,59,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10046,MBA,Business Analytics,2025,6.5,1.0,5.0,3.0,5.0,3,2,3.0,2.0,6.1,2,No,Actively Seeking,19.0,16,Software & Product,Employed,558114.0
+SYNTHETIC,IG10047,B.Sc,Statistics,2024,9.84,2.0,3.0,5.0,5.0,0,1,3.0,0.0,,3,,Actively Seeking,26.0,30,Software & Product,Employed,582015.0
+SYNTHETIC,IG10048,B.Sc,Statistics,2025,7.1,1.0,2.0,5.0,3.0,3,2,5.0,3.0,5.4,1,No,Actively Seeking,21.0,21,Software & Product,Employed,
+SYNTHETIC,IG10049,BA,Statistics,2024,8.98,1.0,2.0,2.0,,5,1,2.0,3.0,5.8,0,No,Actively Seeking,11.0,29,Retail & E-commerce,Employed,296717.0
+SYNTHETIC,IG10050,B.Tech,Computer Science,2025,6.98,2.0,1.0,5.0,4.0,3,1,4.0,0.0,5.9,0,Yes,Actively Seeking,22.0,13,Logistics,Employed,305689.0
+SYNTHETIC,IG10051,B.Tech,Civil,2023,7.5,1.0,3.0,5.0,2.0,3,0,0.0,1.0,4.1,1,No,Actively Seeking,23.0,38,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10052,B.Tech,Civil,2026,5.68,1.0,5.0,4.0,3.0,3,1,6.0,2.0,6.8,2,No,Further Study,4.0,10,IT Services,Further Study,
+SYNTHETIC,IG10053,MBA,,2024,6.69,1.0,1.0,2.0,,3,2,1.0,3.0,5.0,1,No,Actively Seeking,9.0,24,Logistics,Employed,375184.0
+SYNTHETIC,IG10054,BA,English,2025,7.44,0.0,3.0,4.0,2.0,4,0,0.0,3.0,5.3,0,Yes,Actively Seeking,16.0,22,Software & Product,Employed,555067.0
+SYNTHETIC,IG10055,BA,Statistics,2026,9.02,1.0,4.0,3.0,,0,2,1.0,0.0,5.1,2,Yes,Not Seeking,1.0,8,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10056,MBA,HR,2026,7.46,3.0,3.0,,3.0,1,1,3.0,1.0,5.3,3,Yes,Actively Seeking,19.0,6,Manufacturing,Employed,241571.0
+SYNTHETIC,IG10057,B.Com,Taxation,2023,8.79,1.0,4.0,4.0,1.0,2,1,4.0,1.0,4.9,2,Yes,Actively Seeking,11.0,39,Banking & Finance,Employed,412985.0
+SYNTHETIC,IG10058,BBA,,2023,7.94,0.0,4.0,5.0,4.0,3,0,0.0,0.0,6.7,2,Yes,Actively Seeking,11.0,46,Education,Seeking Unemployed,
+SYNTHETIC,IG10059,B.Tech,Electronics,2023,9.07,1.0,5.0,3.0,5.0,1,0,0.0,2.0,6.0,2,Yes,Not Seeking,2.0,36,Government,Not Seeking,
+SYNTHETIC,IG10060,B.Tech,Computer Science,2023,7.13,0.0,,1.0,4.0,3,4,2.0,3.0,6.4,6,Yes,Actively Seeking,21.0,44,Healthcare,Employed,289110.0
+SYNTHETIC,IG10061,BA,English,2025,9.95,0.0,4.0,3.0,5.0,2,0,0.0,1.0,10.0,1,No,Further Study,2.0,14,Manufacturing,Further Study,
+SYNTHETIC,IG10062,B.Com,Accounting,2026,6.64,1.0,2.0,5.0,3.0,3,3,1.0,2.0,6.0,3,No,Further Study,1.0,4,IT Services,Further Study,
+SYNTHETIC,IG10063,BBA,Marketing,2026,6.32,0.0,1.0,4.0,1.0,2,4,3.0,2.0,7.3,1,No,Actively Seeking,19.0,0,Software & Product,Employed,291344.0
+SYNTHETIC,IG10064,MBA,HR,2025,5.81,0.0,,4.0,2.0,1,0,0.0,1.0,7.5,1,Yes,Actively Seeking,18.0,18,Government,Seeking Unemployed,
+SYNTHETIC,IG10065,BBA,Marketing,2025,9.88,1.0,1.0,4.0,5.0,2,1,1.0,1.0,6.2,4,Yes,Actively Seeking,18.0,13,Media & Entertainment,Employed,172278.0
+SYNTHETIC,IG10066,BBA,Business Administration,2026,8.14,3.0,5.0,3.0,1.0,3,2,5.0,1.0,6.8,2,Yes,Actively Seeking,11.0,1,,Employed,413856.0
+SYNTHETIC,IG10067,BBA,Marketing,2026,6.82,1.0,1.0,1.0,3.0,1,0,0.0,1.0,6.3,2,No,Further Study,0.0,3,IT Services,Further Study,
+SYNTHETIC,IG10068,B.Sc,Statistics,2023,8.64,0.0,3.0,3.0,1.0,3,1,5.0,0.0,6.6,2,Yes,Actively Seeking,23.0,41,Consulting,Employed,421644.0
+SYNTHETIC,IG10069,B.Tech,Computer Science,2025,7.99,0.0,4.0,1.0,,1,0,0.0,2.0,5.3,2,No,Actively Seeking,21.0,23,IT Services,Employed,336655.0
+SYNTHETIC,IG10070,B.Com,Accounting,2026,9.46,1.0,4.0,2.0,1.0,2,1,,1.0,5.5,4,Yes,Actively Seeking,19.0,9,Healthcare,Employed,358355.0
+SYNTHETIC,IG10071,B.Tech,Civil,2023,5.42,3.0,1.0,4.0,1.0,2,1,5.0,2.0,6.3,3,Yes,Actively Seeking,16.0,40,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10072,B.Sc,Computer Science,2024,,0.0,5.0,5.0,1.0,1,2,5.0,3.0,2.9,3,Yes,Not Seeking,2.0,31,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10073,MCA,Software Development,2026,6.67,1.0,3.0,2.0,3.0,0,0,0.0,2.0,8.8,0,Yes,Actively Seeking,18.0,9,Education,Employed,206509.0
+SYNTHETIC,IG10074,B.Tech,IT,2026,4.93,1.0,1.0,4.0,4.0,0,2,1.0,0.0,10.0,2,Yes,Actively Seeking,21.0,4,Retail & E-commerce,Employed,208511.0
+SYNTHETIC,IG10075,B.Tech,Computer Science,2026,8.42,2.0,1.0,2.0,2.0,4,0,,1.0,6.6,2,No,Actively Seeking,15.0,9,Government,Employed,343706.0
+SYNTHETIC,IG10076,B.Sc,Physics,2026,6.89,0.0,5.0,2.0,5.0,5,0,0.0,3.0,7.4,5,Yes,Actively Seeking,16.0,7,IT Services,Employed,
+SYNTHETIC,IG10077,B.Sc,Physics,2023,8.05,1.0,5.0,5.0,2.0,2,1,4.0,0.0,8.1,3,Yes,Actively Seeking,25.0,44,IT Services,Employed,355394.0
+SYNTHETIC,IG10078,BA,Economics,2024,9.91,0.0,,4.0,4.0,6,1,5.0,,4.0,2,Yes,Actively Seeking,12.0,35,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10079,BBA,Business Administration,2025,6.79,0.0,2.0,1.0,3.0,1,3,2.0,1.0,7.9,1,No,Actively Seeking,22.0,16,Software & Product,Employed,428749.0
+SYNTHETIC,IG10080,MBA,Finance,2025,6.72,0.0,5.0,1.0,4.0,0,1,6.0,0.0,,1,No,Further Study,2.0,12,IT Services,Further Study,
+SYNTHETIC,IG10081,BA,Psychology,2024,7.34,1.0,2.0,1.0,5.0,3,0,0.0,2.0,10.0,4,No,Actively Seeking,18.0,30,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10082,B.Sc,Biotechnology,2025,8.34,1.0,2.0,3.0,5.0,1,1,2.0,2.0,6.0,1,Yes,Actively Seeking,22.0,15,IT Services,Employed,190375.0
+SYNTHETIC,IG10083,MCA,Computer Applications,2024,6.55,1.0,4.0,1.0,3.0,3,0,0.0,1.0,7.8,0,No,Actively Seeking,21.0,24,Education,Employed,120000.0
+SYNTHETIC,IG10084,B.Tech,IT,2025,,1.0,2.0,3.0,5.0,1,1,1.0,1.0,6.0,0,Yes,Actively Seeking,19.0,13,Logistics,Employed,287586.0
+SYNTHETIC,IG10085,B.Tech,IT,2024,8.42,1.0,3.0,3.0,4.0,2,0,0.0,1.0,10.0,1,No,Actively Seeking,17.0,30,Consulting,Employed,315678.0
+SYNTHETIC,IG10086,B.Tech,IT,2024,7.64,0.0,4.0,4.0,2.0,2,2,5.0,3.0,5.4,1,No,Actively Seeking,18.0,35,Healthcare,Employed,167646.0
+SYNTHETIC,IG10087,BA,Economics,2022,4.85,,1.0,2.0,5.0,2,0,0.0,2.0,,0,Yes,Actively Seeking,23.0,52,IT Services,Employed,409495.0
+SYNTHETIC,IG10088,B.Com,Accounting,2023,,2.0,5.0,1.0,1.0,1,2,2.0,,7.4,3,Yes,Actively Seeking,20.0,42,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10089,B.Tech,Electronics,2026,8.93,0.0,1.0,1.0,3.0,1,0,0.0,2.0,7.0,0,Yes,Actively Seeking,13.0,2,Education,Seeking Unemployed,
+SYNTHETIC,IG10090,B.Com,Finance,2024,7.66,,5.0,1.0,1.0,1,0,0.0,2.0,6.7,2,Yes,Actively Seeking,20.0,25,Consulting,Employed,562774.0
+SYNTHETIC,IG10091,B.Tech,IT,2023,6.32,0.0,2.0,1.0,4.0,2,1,1.0,2.0,5.2,2,Yes,Actively Seeking,12.0,45,Education,Employed,254596.0
+SYNTHETIC,IG10092,BA,English,2025,7.0,1.0,3.0,,5.0,2,2,5.0,0.0,1.9,4,Yes,Actively Seeking,18.0,19,Manufacturing,Employed,328307.0
+SYNTHETIC,IG10093,B.Com,Taxation,2025,7.22,1.0,2.0,5.0,5.0,4,1,,0.0,8.1,3,Yes,Further Study,2.0,14,IT Services,Further Study,
+SYNTHETIC,IG10094,B.Sc,Statistics,2021,8.05,0.0,3.0,4.0,1.0,3,0,0.0,2.0,5.5,1,No,Actively Seeking,19.0,60,Consulting,Employed,445587.0
+SYNTHETIC,IG10095,B.Sc,Physics,2023,5.64,0.0,1.0,2.0,2.0,4,1,4.0,0.0,8.3,4,Yes,Actively Seeking,22.0,42,Consulting,Employed,206264.0
+SYNTHETIC,IG10096,BBA,Business Administration,2022,6.23,1.0,1.0,5.0,2.0,2,2,2.0,2.0,6.9,2,No,Actively Seeking,13.0,48,Banking & Finance,Employed,466246.0
+SYNTHETIC,IG10097,B.Sc,Biotechnology,2025,7.51,,3.0,4.0,1.0,1,1,2.0,0.0,8.3,1,Yes,Actively Seeking,18.0,15,Logistics,Employed,356376.0
+SYNTHETIC,IG10098,B.Tech,Civil,2023,7.09,0.0,4.0,4.0,3.0,1,2,1.0,0.0,7.7,3,Yes,Actively Seeking,20.0,46,IT Services,Employed,505474.0
+SYNTHETIC,IG10099,B.Tech,Computer Science,2021,7.86,0.0,5.0,5.0,1.0,1,1,5.0,0.0,2.1,2,Yes,Actively Seeking,23.0,60,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10100,Diploma,Civil,2021,,0.0,5.0,4.0,4.0,1,1,1.0,1.0,7.3,1,No,Further Study,2.0,60,Retail & E-commerce,Further Study,
+SYNTHETIC,IG10101,BCA,Networking,2025,7.61,2.0,5.0,5.0,3.0,2,0,0.0,0.0,5.7,4,Yes,Actively Seeking,16.0,19,Manufacturing,Employed,280154.0
+SYNTHETIC,IG10102,BA,Economics,2021,8.46,1.0,4.0,2.0,3.0,2,0,0.0,1.0,8.3,1,No,Actively Seeking,16.0,60,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10103,B.Tech,Mechanical,2026,7.76,0.0,4.0,5.0,,0,1,4.0,1.0,7.3,1,No,Actively Seeking,20.0,11,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10104,Diploma,Computer Engineering,2022,7.36,0.0,2.0,1.0,4.0,3,0,0.0,0.0,7.3,7,No,Actively Seeking,27.0,59,IT Services,Employed,270098.0
+SYNTHETIC,IG10105,MBA,Finance,2025,7.09,1.0,5.0,2.0,2.0,1,1,2.0,0.0,5.8,0,Yes,Actively Seeking,22.0,20,IT Services,Employed,467597.0
+SYNTHETIC,IG10106,BA,Economics,2024,6.24,0.0,5.0,5.0,3.0,1,0,0.0,3.0,4.7,3,Yes,Further Study,2.0,25,Education,Further Study,
+SYNTHETIC,IG10107,B.Com,Finance,2024,7.12,1.0,3.0,1.0,5.0,3,2,3.0,3.0,5.6,2,No,Actively Seeking,13.0,34,IT Services,Employed,399513.0
+SYNTHETIC,IG10108,B.Tech,Mechanical,2021,8.65,0.0,1.0,3.0,5.0,1,1,3.0,4.0,3.2,3,No,Further Study,2.0,60,Education,Further Study,
+SYNTHETIC,IG10109,B.Tech,Electronics,2026,7.06,0.0,1.0,2.0,4.0,1,2,4.0,1.0,5.3,2,No,Actively Seeking,13.0,6,Manufacturing,Employed,369652.0
+SYNTHETIC,IG10110,BCA,Computer Applications,2026,6.18,1.0,3.0,1.0,,0,3,1.0,0.0,3.8,2,No,Actively Seeking,16.0,5,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10111,B.Com,Accounting,2021,6.63,0.0,4.0,2.0,3.0,1,0,0.0,1.0,3.9,2,Yes,Actively Seeking,18.0,60,Media & Entertainment,Seeking Unemployed,
+SYNTHETIC,IG10112,B.Tech,Civil,2022,7.43,1.0,3.0,,5.0,3,1,1.0,1.0,6.5,1,No,Actively Seeking,19.0,49,IT Services,Employed,308751.0
+SYNTHETIC,IG10113,B.Sc,Biotechnology,2026,6.77,1.0,5.0,4.0,1.0,2,2,,0.0,7.2,4,No,Actively Seeking,18.0,10,IT Services,Employed,381507.0
+SYNTHETIC,IG10114,BBA,HR,2025,7.76,0.0,3.0,4.0,3.0,1,0,0.0,0.0,6.2,4,No,Actively Seeking,22.0,18,IT Services,Employed,276570.0
+SYNTHETIC,IG10115,B.Tech,Computer Science,2022,,0.0,4.0,1.0,3.0,0,1,2.0,1.0,5.5,4,No,Actively Seeking,22.0,51,Software & Product,Employed,519400.0
+SYNTHETIC,IG10116,MCA,Data Analytics,2023,8.22,0.0,4.0,2.0,2.0,4,2,4.0,1.0,4.7,0,Yes,Actively Seeking,31.0,39,Education,Employed,240100.0
+SYNTHETIC,IG10117,MBA,Operations,2025,8.84,0.0,5.0,1.0,2.0,3,2,3.0,3.0,5.8,2,No,Actively Seeking,15.0,20,IT Services,Employed,545609.0
+SYNTHETIC,IG10118,BA,Psychology,2025,8.35,0.0,4.0,1.0,5.0,1,0,0.0,0.0,4.9,2,No,Actively Seeking,14.0,14,Retail & E-commerce,Employed,336209.0
+SYNTHETIC,IG10119,B.Com,Accounting,2025,6.13,2.0,,2.0,3.0,1,2,5.0,2.0,6.2,3,Yes,Actively Seeking,21.0,15,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10120,BBA,HR,2026,,1.0,1.0,4.0,5.0,4,2,3.0,2.0,3.7,2,Yes,Actively Seeking,,11,Software & Product,Employed,273810.0
+SYNTHETIC,IG10121,BBA,Marketing,2024,7.11,1.0,4.0,2.0,3.0,3,3,3.0,1.0,7.5,3,Yes,Actively Seeking,23.0,34,IT Services,Employed,359876.0
+SYNTHETIC,IG10122,BBA,Business Administration,2023,6.68,0.0,1.0,1.0,5.0,0,2,,0.0,5.3,1,Yes,Actively Seeking,18.0,39,Retail & E-commerce,Employed,324299.0
+SYNTHETIC,IG10123,B.Tech,IT,2024,5.89,0.0,2.0,2.0,4.0,1,0,0.0,3.0,6.9,2,No,Actively Seeking,14.0,30,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10124,B.Com,Finance,2024,6.69,0.0,3.0,3.0,5.0,0,0,0.0,2.0,7.8,0,Yes,Actively Seeking,17.0,28,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10125,B.Tech,Computer Science,2023,6.65,0.0,1.0,2.0,2.0,2,1,,1.0,6.9,1,No,Not Seeking,3.0,38,Manufacturing,Not Seeking,
+SYNTHETIC,IG10126,B.Com,Finance,2021,6.43,2.0,4.0,5.0,2.0,5,0,0.0,2.0,7.7,3,Yes,Actively Seeking,20.0,60,Software & Product,Employed,465778.0
+SYNTHETIC,IG10127,B.Sc,Physics,2024,6.84,0.0,2.0,3.0,1.0,5,0,0.0,0.0,2.8,0,No,Actively Seeking,15.0,25,Manufacturing,Employed,234791.0
+SYNTHETIC,IG10128,B.Tech,Civil,2025,8.56,0.0,3.0,5.0,2.0,2,1,1.0,,5.5,3,No,Not Seeking,1.0,22,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10129,B.Tech,Computer Science,2021,7.43,0.0,2.0,1.0,1.0,3,4,4.0,2.0,8.2,0,No,Actively Seeking,14.0,60,Software & Product,Employed,595563.0
+SYNTHETIC,IG10130,BBA,Finance,2024,,1.0,2.0,2.0,1.0,1,1,1.0,1.0,7.2,2,Yes,Not Seeking,5.0,26,Software & Product,Not Seeking,
+SYNTHETIC,IG10131,B.Tech,,2025,7.4,3.0,2.0,1.0,2.0,1,1,2.0,0.0,9.4,0,No,Actively Seeking,18.0,19,Manufacturing,Employed,244433.0
+SYNTHETIC,IG10132,BCA,Networking,2025,6.87,1.0,1.0,1.0,5.0,3,2,3.0,2.0,9.2,0,Yes,Actively Seeking,21.0,13,Healthcare,Employed,337979.0
+SYNTHETIC,IG10133,BBA,HR,2026,7.2,0.0,1.0,5.0,2.0,1,1,4.0,0.0,6.8,2,No,Further Study,2.0,11,Government,Further Study,
+SYNTHETIC,IG10134,B.Sc,Computer Science,2026,7.49,1.0,4.0,3.0,5.0,2,1,5.0,2.0,5.9,1,Yes,Actively Seeking,19.0,10,Education,Employed,200175.0
+SYNTHETIC,IG10135,BBA,HR,2025,7.7,1.0,1.0,4.0,5.0,4,1,,2.0,4.7,2,Yes,Actively Seeking,18.0,16,Consulting,Employed,370667.0
+SYNTHETIC,IG10136,B.Tech,Civil,2022,9.59,0.0,3.0,2.0,5.0,2,1,1.0,1.0,5.5,0,No,Actively Seeking,21.0,50,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10137,BCA,Computer Applications,2024,6.23,0.0,1.0,1.0,3.0,3,3,3.0,1.0,5.6,1,Yes,Further Study,1.0,25,Manufacturing,Further Study,
+SYNTHETIC,IG10138,B.Com,Finance,2025,8.19,1.0,3.0,5.0,5.0,8,1,5.0,0.0,5.3,1,Yes,Actively Seeking,16.0,22,IT Services,Employed,435727.0
+SYNTHETIC,IG10139,MBA,HR,2023,7.44,0.0,4.0,4.0,3.0,1,1,1.0,,,4,Yes,Actively Seeking,19.0,41,Software & Product,Employed,575961.0
+SYNTHETIC,IG10140,B.Tech,Electronics,2021,5.39,0.0,3.0,4.0,4.0,3,1,5.0,0.0,7.0,4,Yes,Actively Seeking,17.0,60,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10141,B.Com,Finance,2023,8.09,2.0,4.0,3.0,5.0,1,0,0.0,3.0,9.2,3,No,Further Study,0.0,37,IT Services,Further Study,
+SYNTHETIC,IG10142,B.Com,,2024,8.66,1.0,2.0,3.0,1.0,2,1,1.0,1.0,7.9,5,No,Actively Seeking,12.0,33,IT Services,Employed,362488.0
+SYNTHETIC,IG10143,BCA,Networking,2024,6.21,1.0,3.0,3.0,1.0,0,1,,1.0,5.8,1,Yes,Actively Seeking,15.0,30,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10144,BBA,Marketing,2022,7.19,0.0,2.0,4.0,1.0,2,1,,2.0,8.0,1,No,Further Study,5.0,48,Media & Entertainment,Further Study,
+SYNTHETIC,IG10145,B.Com,,2026,5.22,1.0,3.0,2.0,4.0,1,0,0.0,2.0,6.9,5,No,Actively Seeking,10.0,0,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10146,B.Tech,IT,2026,5.75,0.0,1.0,2.0,3.0,2,2,2.0,0.0,6.2,3,No,Actively Seeking,18.0,11,Consulting,Employed,417236.0
+SYNTHETIC,IG10147,B.Sc,Statistics,2023,8.41,2.0,2.0,2.0,2.0,2,0,0.0,2.0,6.1,0,,Actively Seeking,19.0,36,Logistics,Employed,285578.0
+SYNTHETIC,IG10148,B.Com,Commerce,2026,6.66,2.0,4.0,3.0,4.0,1,0,,1.0,6.0,4,Yes,Actively Seeking,15.0,3,,Employed,247758.0
+SYNTHETIC,IG10149,B.Com,Finance,2021,5.92,1.0,4.0,5.0,1.0,1,1,1.0,1.0,7.4,3,Yes,Actively Seeking,17.0,60,Education,Employed,173244.0
+SYNTHETIC,IG10150,B.Tech,Computer Science,2026,7.46,1.0,2.0,,1.0,0,0,0.0,0.0,6.5,2,No,Actively Seeking,19.0,0,Education,Seeking Unemployed,
+SYNTHETIC,IG10151,MCA,Software Development,2026,6.6,,2.0,3.0,3.0,2,1,6.0,1.0,5.1,1,No,Actively Seeking,17.0,9,Retail & E-commerce,Employed,337565.0
+SYNTHETIC,IG10152,BCA,Computer Applications,2021,6.66,1.0,,2.0,5.0,0,0,0.0,1.0,5.0,2,No,Not Seeking,4.0,60,,Not Seeking,
+SYNTHETIC,IG10153,B.Tech,IT,2025,8.05,2.0,2.0,5.0,4.0,5,2,3.0,0.0,6.8,1,Yes,Actively Seeking,15.0,15,Consulting,Employed,561381.0
+SYNTHETIC,IG10154,BBA,Business Administration,2026,5.86,0.0,,2.0,4.0,2,1,5.0,2.0,7.0,6,No,Actively Seeking,22.0,2,Education,Seeking Unemployed,
+SYNTHETIC,IG10155,B.Tech,Civil,2026,6.16,0.0,4.0,2.0,4.0,1,0,0.0,1.0,5.8,5,Yes,Actively Seeking,13.0,2,Consulting,Employed,475831.0
+SYNTHETIC,IG10156,BA,,2026,7.38,0.0,2.0,5.0,2.0,0,1,3.0,1.0,4.4,1,No,Further Study,2.0,4,Education,Further Study,
+SYNTHETIC,IG10157,B.Sc,Statistics,2025,8.31,0.0,3.0,2.0,3.0,1,2,6.0,2.0,8.4,3,Yes,Actively Seeking,22.0,21,Banking & Finance,Employed,411807.0
+SYNTHETIC,IG10158,BA,Statistics,2021,8.62,2.0,3.0,3.0,5.0,3,2,5.0,3.0,8.1,2,No,Actively Seeking,13.0,60,Software & Product,Employed,381744.0
+SYNTHETIC,IG10159,BA,Economics,2026,6.44,0.0,3.0,5.0,4.0,2,1,2.0,2.0,2.9,1,No,Actively Seeking,23.0,5,IT Services,Employed,429472.0
+SYNTHETIC,IG10160,MBA,HR,2025,8.28,1.0,2.0,2.0,3.0,3,2,5.0,0.0,8.6,4,Yes,Not Seeking,3.0,12,IT Services,Not Seeking,
+SYNTHETIC,IG10161,B.Tech,Electronics,2025,,0.0,5.0,4.0,1.0,2,1,5.0,0.0,5.9,7,No,Not Seeking,3.0,13,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10162,BCA,Software Development,2024,9.3,0.0,2.0,1.0,4.0,0,1,4.0,1.0,6.6,1,No,Actively Seeking,18.0,26,IT Services,Employed,398126.0
+SYNTHETIC,IG10163,B.Tech,Mechanical,2025,5.9,0.0,3.0,5.0,2.0,1,0,0.0,1.0,8.2,2,Yes,Actively Seeking,,14,Government,Employed,490237.0
+SYNTHETIC,IG10164,B.Tech,Electronics,2022,8.73,0.0,1.0,3.0,2.0,1,1,6.0,0.0,9.1,1,Yes,Actively Seeking,19.0,53,IT Services,Employed,441884.0
+SYNTHETIC,IG10165,BBA,Marketing,2025,6.45,1.0,,4.0,4.0,2,0,0.0,1.0,8.0,2,No,Actively Seeking,13.0,22,IT Services,Employed,485611.0
+SYNTHETIC,IG10166,B.Sc,Physics,2021,9.52,1.0,5.0,3.0,2.0,6,1,,0.0,6.7,5,Yes,Actively Seeking,17.0,60,Education,Seeking Unemployed,
+SYNTHETIC,IG10167,MCA,Data Analytics,2025,7.88,1.0,5.0,3.0,3.0,0,1,5.0,1.0,4.0,2,Yes,Actively Seeking,18.0,15,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10168,MBA,Operations,2026,6.03,0.0,3.0,3.0,1.0,3,0,0.0,2.0,2.9,5,No,Actively Seeking,18.0,6,IT Services,Employed,271714.0
+SYNTHETIC,IG10169,B.Sc,Mathematics,2024,6.6,0.0,1.0,1.0,1.0,3,2,1.0,0.0,7.8,0,No,Actively Seeking,22.0,24,IT Services,Employed,257913.0
+SYNTHETIC,IG10170,BCA,,2024,8.1,0.0,4.0,2.0,3.0,0,1,1.0,1.0,8.6,0,No,Further Study,3.0,32,Education,Further Study,
+SYNTHETIC,IG10171,B.Sc,Biotechnology,2023,8.41,0.0,,2.0,5.0,2,3,6.0,0.0,4.9,2,No,Actively Seeking,20.0,36,Software & Product,Employed,536948.0
+SYNTHETIC,IG10172,B.Com,Taxation,2026,7.12,1.0,5.0,2.0,4.0,2,2,3.0,3.0,5.8,1,Yes,Further Study,5.0,4,Healthcare,Further Study,
+SYNTHETIC,IG10173,B.Tech,Mechanical,2025,7.25,0.0,3.0,2.0,3.0,1,1,1.0,0.0,5.4,2,No,Actively Seeking,25.0,23,IT Services,Employed,286936.0
+SYNTHETIC,IG10174,BCA,Software Development,2024,8.07,0.0,1.0,4.0,5.0,2,4,2.0,1.0,5.3,0,Yes,Actively Seeking,17.0,28,IT Services,Employed,273220.0
+SYNTHETIC,IG10175,B.Tech,Mechanical,2022,7.35,2.0,5.0,5.0,2.0,3,1,1.0,0.0,8.1,3,Yes,Not Seeking,1.0,56,IT Services,Not Seeking,
+SYNTHETIC,IG10176,B.Tech,IT,2023,5.71,1.0,4.0,5.0,5.0,1,1,4.0,0.0,6.7,3,No,Actively Seeking,,39,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10177,B.Com,Finance,2024,6.27,1.0,5.0,5.0,3.0,0,0,0.0,0.0,5.9,0,No,Actively Seeking,12.0,34,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10178,Diploma,Electrical,2026,7.47,1.0,1.0,4.0,1.0,3,3,3.0,1.0,10.0,4,Yes,Actively Seeking,26.0,4,Banking & Finance,Employed,494684.0
+SYNTHETIC,IG10179,BCA,Networking,2025,8.6,0.0,3.0,3.0,1.0,2,1,5.0,1.0,,0,No,Not Seeking,3.0,14,Manufacturing,Not Seeking,
+SYNTHETIC,IG10180,MBA,HR,2023,9.06,1.0,3.0,4.0,5.0,2,2,3.0,1.0,7.2,0,No,Actively Seeking,15.0,36,Telecommunications,Employed,272302.0
+SYNTHETIC,IG10181,BCA,Software Development,2026,8.1,1.0,2.0,1.0,4.0,1,0,0.0,3.0,4.5,2,Yes,Actively Seeking,17.0,3,IT Services,Employed,359123.0
+SYNTHETIC,IG10182,BCA,Software Development,2024,7.53,2.0,,5.0,1.0,2,0,0.0,,6.0,0,Yes,Actively Seeking,21.0,30,Telecommunications,Employed,224380.0
+SYNTHETIC,IG10183,B.Com,Finance,2026,8.06,0.0,1.0,3.0,5.0,0,0,0.0,1.0,6.6,0,Yes,Actively Seeking,26.0,0,Retail & E-commerce,Employed,304160.0
+SYNTHETIC,IG10184,B.Sc,Statistics,2023,6.43,0.0,1.0,1.0,1.0,0,1,2.0,1.0,7.7,2,No,Actively Seeking,10.0,38,Retail & E-commerce,Employed,378065.0
+SYNTHETIC,IG10185,MBA,Marketing,2025,7.02,0.0,2.0,3.0,2.0,1,0,0.0,2.0,5.9,3,Yes,Not Seeking,1.0,16,Telecommunications,Not Seeking,
+SYNTHETIC,IG10186,BA,Psychology,2026,6.25,1.0,5.0,2.0,4.0,0,0,0.0,2.0,5.7,3,Yes,Actively Seeking,22.0,8,IT Services,Employed,456076.0
+SYNTHETIC,IG10187,B.Sc,Mathematics,2023,5.76,0.0,1.0,2.0,1.0,1,0,0.0,1.0,5.8,1,Yes,Actively Seeking,,43,Healthcare,Employed,368969.0
+SYNTHETIC,IG10188,B.Tech,IT,2025,7.58,0.0,3.0,1.0,5.0,1,1,3.0,1.0,4.5,0,No,Actively Seeking,28.0,12,Education,Employed,255517.0
+SYNTHETIC,IG10189,MBA,Business Analytics,2026,7.41,1.0,1.0,1.0,4.0,3,1,1.0,3.0,7.4,2,Yes,Further Study,3.0,0,Manufacturing,Further Study,
+SYNTHETIC,IG10190,B.Tech,IT,2022,7.99,1.0,2.0,2.0,5.0,2,0,0.0,2.0,6.8,1,Yes,Actively Seeking,18.0,48,Software & Product,Employed,647156.0
+SYNTHETIC,IG10191,BCA,Computer Applications,2022,7.83,0.0,3.0,2.0,5.0,2,0,0.0,0.0,7.0,2,Yes,Actively Seeking,9.0,51,IT Services,Employed,394062.0
+SYNTHETIC,IG10192,B.Tech,IT,2025,7.48,1.0,1.0,5.0,5.0,2,1,4.0,1.0,6.2,7,Yes,Actively Seeking,18.0,15,,Employed,252960.0
+SYNTHETIC,IG10193,B.Tech,Electronics,2024,7.84,1.0,2.0,2.0,2.0,2,1,3.0,2.0,6.0,1,Yes,Actively Seeking,,25,Education,Employed,281833.0
+SYNTHETIC,IG10194,MCA,Computer Applications,2021,7.15,2.0,3.0,2.0,2.0,0,1,1.0,2.0,8.3,1,No,Actively Seeking,7.0,60,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10195,B.Tech,IT,2024,7.67,0.0,1.0,5.0,2.0,5,1,5.0,3.0,8.0,4,No,Actively Seeking,21.0,31,IT Services,Employed,430145.0
+SYNTHETIC,IG10196,B.Tech,Computer Science,2025,,2.0,3.0,5.0,1.0,1,0,0.0,0.0,8.7,1,Yes,Actively Seeking,21.0,20,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10197,BBA,Finance,2023,7.63,0.0,4.0,1.0,4.0,3,0,0.0,1.0,6.9,2,,Actively Seeking,20.0,47,IT Services,Employed,254844.0
+SYNTHETIC,IG10198,MCA,Data Analytics,2024,7.97,1.0,2.0,1.0,1.0,2,1,2.0,0.0,8.6,2,Yes,Actively Seeking,17.0,32,,Employed,276014.0
+SYNTHETIC,IG10199,B.Tech,Civil,2026,6.43,2.0,1.0,1.0,3.0,2,0,0.0,0.0,5.6,1,No,Actively Seeking,10.0,11,Logistics,Employed,271153.0
+SYNTHETIC,IG10200,B.Sc,Mathematics,2025,7.26,1.0,3.0,3.0,3.0,1,1,5.0,2.0,6.0,1,Yes,Actively Seeking,20.0,23,IT Services,Employed,263236.0
+SYNTHETIC,IG10201,MBA,Business Analytics,2026,6.48,0.0,4.0,3.0,3.0,3,2,6.0,3.0,8.3,3,No,Actively Seeking,20.0,10,,Employed,262106.0
+SYNTHETIC,IG10202,Diploma,Computer Engineering,2024,6.59,1.0,1.0,2.0,3.0,1,0,0.0,,7.7,3,No,Actively Seeking,17.0,28,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10203,B.Com,Taxation,2026,5.91,0.0,2.0,1.0,2.0,1,2,5.0,1.0,5.8,6,No,Further Study,2.0,0,IT Services,Further Study,
+SYNTHETIC,IG10204,B.Tech,Electronics,2025,8.66,1.0,5.0,2.0,1.0,2,3,3.0,1.0,4.5,4,Yes,Actively Seeking,16.0,12,IT Services,Employed,326689.0
+SYNTHETIC,IG10205,B.Tech,Mechanical,2022,8.43,1.0,2.0,4.0,5.0,0,0,0.0,1.0,6.0,3,Yes,Actively Seeking,14.0,58,Healthcare,Employed,365471.0
+SYNTHETIC,IG10206,B.Tech,Mechanical,2026,7.82,0.0,2.0,2.0,3.0,2,2,5.0,2.0,5.1,3,No,Actively Seeking,14.0,10,Retail & E-commerce,Employed,364227.0
+SYNTHETIC,IG10207,B.Tech,Electronics,2024,9.47,0.0,4.0,,,1,0,0.0,,9.2,1,Yes,Further Study,3.0,27,Banking & Finance,Further Study,
+SYNTHETIC,IG10208,BA,English,2022,6.98,2.0,3.0,4.0,3.0,0,1,6.0,0.0,7.6,5,Yes,Actively Seeking,27.0,56,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10209,B.Tech,Electronics,2022,10.0,3.0,2.0,4.0,2.0,3,0,0.0,1.0,5.0,0,Yes,Actively Seeking,23.0,53,Consulting,Employed,449667.0
+SYNTHETIC,IG10210,B.Com,Taxation,2025,6.94,3.0,4.0,3.0,4.0,1,1,5.0,2.0,4.5,4,Yes,Not Seeking,1.0,12,Manufacturing,Not Seeking,
+SYNTHETIC,IG10211,BA,Statistics,2021,7.49,1.0,1.0,5.0,2.0,0,0,0.0,2.0,5.0,4,Yes,Actively Seeking,16.0,60,Healthcare,Employed,311898.0
+SYNTHETIC,IG10212,BBA,HR,2023,6.74,0.0,4.0,5.0,3.0,1,0,0.0,2.0,5.3,3,Yes,Actively Seeking,18.0,37,Consulting,Employed,612883.0
+SYNTHETIC,IG10213,B.Tech,Computer Science,2022,7.63,0.0,2.0,1.0,5.0,1,1,4.0,,6.0,1,No,Actively Seeking,11.0,49,IT Services,Employed,317283.0
+SYNTHETIC,IG10214,MBA,HR,2024,8.16,1.0,,,2.0,1,3,5.0,1.0,8.2,3,Yes,Actively Seeking,17.0,29,Education,Employed,273789.0
+SYNTHETIC,IG10215,BA,Economics,2024,7.07,0.0,4.0,1.0,4.0,1,1,3.0,0.0,4.7,3,Yes,Actively Seeking,17.0,24,IT Services,Employed,313352.0
+SYNTHETIC,IG10216,MBA,Operations,2025,9.24,0.0,5.0,3.0,4.0,2,3,,1.0,10.0,1,Yes,Actively Seeking,22.0,16,Software & Product,Employed,372718.0
+SYNTHETIC,IG10217,B.Tech,Civil,2023,7.48,0.0,1.0,5.0,1.0,1,0,0.0,6.0,4.7,0,No,Actively Seeking,14.0,45,Media & Entertainment,Employed,365595.0
+SYNTHETIC,IG10218,B.Tech,Computer Science,2021,7.51,3.0,1.0,5.0,4.0,2,1,5.0,2.0,3.9,2,Yes,Actively Seeking,18.0,60,IT Services,Employed,335827.0
+SYNTHETIC,IG10219,BCA,Software Development,2025,6.15,1.0,5.0,1.0,5.0,1,1,2.0,0.0,9.2,2,No,Actively Seeking,18.0,12,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10220,B.Sc,Biotechnology,2024,7.68,1.0,2.0,1.0,2.0,0,2,5.0,1.0,8.5,5,No,Actively Seeking,11.0,26,IT Services,Employed,415029.0
+SYNTHETIC,IG10221,B.Sc,Biotechnology,2025,7.05,0.0,5.0,2.0,5.0,2,0,0.0,0.0,6.0,3,No,Actively Seeking,18.0,23,Healthcare,Employed,283755.0
+SYNTHETIC,IG10222,B.Com,Finance,2022,6.5,2.0,4.0,2.0,1.0,3,1,1.0,2.0,,3,Yes,Actively Seeking,23.0,59,Telecommunications,Employed,445991.0
+SYNTHETIC,IG10223,BA,Economics,2021,6.31,1.0,3.0,2.0,1.0,3,0,0.0,4.0,7.0,2,No,Actively Seeking,23.0,60,Banking & Finance,Employed,304437.0
+SYNTHETIC,IG10224,BCA,Networking,2023,10.0,0.0,1.0,3.0,5.0,6,1,,,6.5,2,Yes,Actively Seeking,20.0,42,Consulting,Employed,527545.0
+SYNTHETIC,IG10225,B.Sc,Biotechnology,2024,6.9,0.0,1.0,2.0,5.0,1,1,2.0,0.0,4.1,6,Yes,Actively Seeking,18.0,29,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10226,BCA,Software Development,2024,5.52,0.0,4.0,3.0,4.0,4,2,2.0,1.0,2.1,0,Yes,Not Seeking,3.0,33,Government,Not Seeking,
+SYNTHETIC,IG10227,B.Tech,Civil,2026,6.4,1.0,1.0,5.0,4.0,3,1,3.0,1.0,4.9,4,No,Actively Seeking,19.0,11,Telecommunications,Seeking Unemployed,
+SYNTHETIC,IG10228,BBA,Business Administration,2024,7.14,1.0,1.0,3.0,2.0,3,3,1.0,1.0,9.4,2,Yes,Actively Seeking,19.0,25,IT Services,Employed,430821.0
+SYNTHETIC,IG10229,BBA,Finance,2025,7.83,3.0,2.0,2.0,3.0,2,0,0.0,1.0,9.5,4,Yes,Further Study,0.0,22,Government,Further Study,
+SYNTHETIC,IG10230,B.Tech,Computer Science,2025,7.84,2.0,5.0,3.0,3.0,0,3,3.0,2.0,5.9,1,No,Actively Seeking,21.0,19,IT Services,Employed,217864.0
+SYNTHETIC,IG10231,B.Tech,Civil,2021,7.98,0.0,4.0,,1.0,2,1,2.0,0.0,4.7,1,Yes,Not Seeking,6.0,60,Education,Not Seeking,
+SYNTHETIC,IG10232,B.Com,Commerce,2024,6.46,0.0,4.0,5.0,3.0,1,2,2.0,0.0,6.8,1,Yes,Actively Seeking,27.0,34,IT Services,Employed,319064.0
+SYNTHETIC,IG10233,Diploma,Civil,2024,7.59,0.0,4.0,5.0,1.0,0,0,0.0,5.0,7.0,2,No,Actively Seeking,,24,Banking & Finance,Employed,477587.0
+SYNTHETIC,IG10234,BBA,Finance,2024,6.19,0.0,3.0,2.0,1.0,2,0,0.0,0.0,7.3,3,No,Actively Seeking,19.0,24,Logistics,Employed,380859.0
+SYNTHETIC,IG10235,BCA,Computer Applications,2022,6.49,0.0,2.0,5.0,1.0,2,0,0.0,1.0,2.0,1,No,Actively Seeking,20.0,52,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10236,MBA,Finance,2026,6.14,0.0,3.0,5.0,1.0,2,2,1.0,1.0,10.0,4,Yes,Actively Seeking,21.0,6,Healthcare,Employed,347222.0
+SYNTHETIC,IG10237,B.Com,Finance,2026,5.83,1.0,3.0,,1.0,2,2,5.0,1.0,8.2,1,Yes,Actively Seeking,16.0,5,Media & Entertainment,Employed,
+SYNTHETIC,IG10238,MBA,Operations,2021,8.42,0.0,5.0,3.0,5.0,3,1,2.0,1.0,6.0,2,Yes,Actively Seeking,15.0,60,Banking & Finance,Employed,306916.0
+SYNTHETIC,IG10239,B.Tech,Computer Science,2025,7.99,1.0,5.0,1.0,5.0,2,0,0.0,2.0,5.1,0,No,Not Seeking,3.0,19,IT Services,Not Seeking,
+SYNTHETIC,IG10240,B.Tech,Civil,2025,8.32,0.0,4.0,3.0,,1,1,4.0,0.0,8.0,4,Yes,Actively Seeking,16.0,17,Consulting,Employed,472358.0
+SYNTHETIC,IG10241,MCA,Computer Applications,2023,7.25,0.0,5.0,1.0,2.0,2,0,0.0,0.0,7.1,2,Yes,Actively Seeking,14.0,37,IT Services,Employed,326259.0
+SYNTHETIC,IG10242,MBA,HR,2026,8.09,0.0,5.0,2.0,1.0,1,0,0.0,0.0,6.5,0,Yes,Actively Seeking,21.0,9,Consulting,Employed,384558.0
+SYNTHETIC,IG10243,B.Tech,IT,2025,5.17,0.0,4.0,3.0,5.0,4,1,5.0,0.0,7.1,3,Yes,Actively Seeking,28.0,15,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10244,B.Com,Finance,2026,8.19,0.0,5.0,2.0,4.0,1,2,3.0,0.0,6.1,1,Yes,Further Study,2.0,8,Software & Product,Further Study,
+SYNTHETIC,IG10245,BBA,Marketing,2026,7.4,0.0,1.0,1.0,4.0,2,3,1.0,4.0,7.0,1,Yes,Actively Seeking,19.0,4,Banking & Finance,Employed,370767.0
+SYNTHETIC,IG10246,MCA,Computer Applications,2021,7.92,2.0,1.0,2.0,3.0,1,1,5.0,5.0,7.5,5,Yes,Actively Seeking,14.0,60,Software & Product,Employed,620873.0
+SYNTHETIC,IG10247,BBA,Finance,2024,7.64,0.0,3.0,,1.0,1,1,6.0,0.0,6.9,1,Yes,Actively Seeking,16.0,27,Software & Product,Employed,726657.0
+SYNTHETIC,IG10248,B.Com,Taxation,2025,6.06,0.0,1.0,,4.0,0,1,6.0,0.0,6.8,2,Yes,Actively Seeking,20.0,14,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10249,B.Sc,Biotechnology,2022,5.48,2.0,2.0,1.0,3.0,2,0,0.0,1.0,8.7,3,Yes,Actively Seeking,17.0,48,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10250,B.Com,Finance,2024,6.38,0.0,1.0,3.0,2.0,2,0,0.0,0.0,3.6,4,Yes,Actively Seeking,18.0,33,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10251,BA,Statistics,2026,7.85,0.0,5.0,1.0,2.0,3,2,4.0,0.0,4.9,5,No,Actively Seeking,8.0,8,Education,Employed,318737.0
+SYNTHETIC,IG10252,MCA,Data Analytics,2021,7.99,2.0,4.0,1.0,1.0,2,3,1.0,2.0,6.3,1,Yes,Actively Seeking,14.0,60,IT Services,Employed,360756.0
+SYNTHETIC,IG10253,B.Com,Taxation,2024,5.63,1.0,1.0,1.0,5.0,0,1,6.0,0.0,5.1,1,Yes,Actively Seeking,20.0,31,IT Services,Employed,288783.0
+SYNTHETIC,IG10254,B.Tech,IT,2026,6.07,2.0,4.0,4.0,1.0,1,2,1.0,1.0,5.6,2,Yes,Actively Seeking,13.0,0,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10255,B.Tech,Civil,2024,6.37,0.0,4.0,5.0,5.0,6,1,2.0,2.0,8.5,1,Yes,Actively Seeking,21.0,28,Banking & Finance,Employed,447280.0
+SYNTHETIC,IG10256,MBA,HR,2024,6.79,1.0,2.0,4.0,5.0,1,0,0.0,1.0,6.0,2,Yes,Actively Seeking,26.0,34,Education,Employed,355263.0
+SYNTHETIC,IG10257,MCA,Computer Applications,2026,5.63,,5.0,2.0,1.0,1,0,0.0,,,2,Yes,Not Seeking,4.0,3,IT Services,Not Seeking,
+SYNTHETIC,IG10258,B.Tech,IT,2024,5.56,1.0,5.0,,4.0,1,0,0.0,3.0,5.6,3,Yes,Actively Seeking,18.0,24,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10259,B.Tech,Mechanical,2022,6.25,0.0,5.0,3.0,1.0,2,0,0.0,1.0,6.4,3,No,Actively Seeking,13.0,58,Software & Product,Employed,634804.0
+SYNTHETIC,IG10260,BBA,Business Administration,2021,7.3,0.0,1.0,,5.0,2,1,5.0,0.0,6.4,6,No,Not Seeking,2.0,60,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10261,B.Tech,Electronics,2026,5.84,0.0,3.0,4.0,3.0,2,1,1.0,2.0,7.2,0,Yes,Actively Seeking,18.0,8,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10262,MCA,Data Analytics,2023,7.07,0.0,,4.0,1.0,1,0,0.0,5.0,7.1,1,Yes,Actively Seeking,8.0,46,Software & Product,Employed,543764.0
+SYNTHETIC,IG10263,B.Sc,Computer Science,2024,8.42,1.0,3.0,3.0,4.0,2,0,0.0,0.0,6.1,3,No,Not Seeking,2.0,32,IT Services,Not Seeking,
+SYNTHETIC,IG10264,B.Tech,Electronics,2022,5.7,0.0,3.0,3.0,4.0,2,2,2.0,0.0,4.3,4,Yes,Actively Seeking,13.0,48,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10265,BCA,Computer Applications,2024,6.96,0.0,2.0,2.0,5.0,0,0,0.0,1.0,5.6,1,No,Actively Seeking,19.0,34,Healthcare,Employed,267725.0
+SYNTHETIC,IG10266,B.Tech,Electronics,2026,8.38,0.0,3.0,,3.0,2,2,3.0,1.0,5.2,1,No,Actively Seeking,15.0,1,Telecommunications,Employed,376578.0
+SYNTHETIC,IG10267,B.Sc,Mathematics,2024,6.72,2.0,4.0,4.0,5.0,2,0,0.0,0.0,5.8,1,Yes,Actively Seeking,7.0,34,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10268,B.Tech,Civil,2026,6.54,3.0,1.0,3.0,4.0,1,0,0.0,0.0,7.5,0,Yes,Actively Seeking,23.0,0,Government,Employed,526682.0
+SYNTHETIC,IG10269,B.Tech,Computer Science,2023,8.54,0.0,4.0,4.0,3.0,1,2,2.0,1.0,7.0,2,Yes,Actively Seeking,24.0,41,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10270,B.Tech,Civil,2024,6.85,0.0,,1.0,2.0,2,0,0.0,1.0,7.7,0,No,Actively Seeking,12.0,34,Retail & E-commerce,Employed,315332.0
+SYNTHETIC,IG10271,B.Tech,Mechanical,2026,8.47,2.0,1.0,3.0,2.0,2,2,1.0,,5.6,1,Yes,Actively Seeking,25.0,3,IT Services,Employed,351808.0
+SYNTHETIC,IG10272,B.Tech,Civil,2024,7.69,0.0,4.0,5.0,4.0,4,1,2.0,1.0,8.9,1,No,Actively Seeking,17.0,24,Government,Employed,356498.0
+SYNTHETIC,IG10273,B.Tech,Civil,2023,6.81,2.0,3.0,4.0,4.0,6,0,0.0,0.0,7.4,2,Yes,Actively Seeking,17.0,37,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10274,BBA,Business Administration,2026,7.75,1.0,2.0,4.0,,3,1,4.0,1.0,6.5,7,No,Actively Seeking,16.0,4,Software & Product,Employed,816230.0
+SYNTHETIC,IG10275,BA,Statistics,2024,,,3.0,5.0,3.0,2,2,3.0,,7.3,2,No,Actively Seeking,13.0,28,Education,Employed,209038.0
+SYNTHETIC,IG10276,B.Sc,Physics,2025,8.37,1.0,3.0,4.0,1.0,2,1,1.0,0.0,,1,Yes,Actively Seeking,21.0,14,Logistics,Employed,219425.0
+SYNTHETIC,IG10277,B.Sc,Biotechnology,2026,6.57,1.0,2.0,4.0,2.0,0,0,0.0,2.0,2.7,1,Yes,Actively Seeking,19.0,5,Software & Product,Employed,538772.0
+SYNTHETIC,IG10278,B.Com,Taxation,2023,7.25,0.0,4.0,3.0,4.0,3,1,6.0,0.0,5.3,1,Yes,Actively Seeking,19.0,40,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10279,MCA,Software Development,2023,7.13,0.0,4.0,,,0,1,1.0,1.0,7.6,1,No,Further Study,0.0,43,Logistics,Further Study,
+SYNTHETIC,IG10280,MCA,Software Development,2021,8.01,0.0,2.0,4.0,1.0,4,0,0.0,3.0,6.4,1,No,Actively Seeking,10.0,60,Consulting,Employed,401341.0
+SYNTHETIC,IG10281,B.Tech,Computer Science,2024,6.02,0.0,3.0,3.0,4.0,1,1,3.0,2.0,6.1,1,Yes,Actively Seeking,,27,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10282,B.Tech,Computer Science,2023,8.37,0.0,4.0,1.0,1.0,4,1,5.0,0.0,4.9,2,No,Not Seeking,2.0,46,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10283,B.Tech,IT,2025,7.74,0.0,,5.0,1.0,0,2,1.0,3.0,3.0,3,Yes,Actively Seeking,16.0,21,Banking & Finance,Employed,
+SYNTHETIC,IG10284,B.Tech,Civil,2023,5.69,0.0,,2.0,5.0,3,0,0.0,3.0,8.7,2,Yes,Further Study,3.0,45,Logistics,Further Study,
+SYNTHETIC,IG10285,BBA,Finance,2025,8.59,,5.0,2.0,1.0,1,2,2.0,1.0,5.9,3,No,Actively Seeking,22.0,16,IT Services,Employed,443723.0
+SYNTHETIC,IG10286,B.Com,Finance,2023,9.77,1.0,5.0,1.0,2.0,1,2,4.0,0.0,5.6,3,Yes,Actively Seeking,14.0,46,Retail & E-commerce,Employed,219856.0
+SYNTHETIC,IG10287,B.Tech,IT,2024,8.35,2.0,2.0,2.0,1.0,3,1,1.0,1.0,5.2,1,No,Actively Seeking,20.0,28,Manufacturing,Employed,
+SYNTHETIC,IG10288,B.Sc,,2024,8.84,0.0,,1.0,3.0,0,1,4.0,2.0,8.4,3,Yes,Actively Seeking,22.0,32,Logistics,Employed,226074.0
+SYNTHETIC,IG10289,B.Com,Commerce,2025,7.3,0.0,5.0,1.0,3.0,5,1,3.0,2.0,7.8,2,No,Actively Seeking,19.0,21,Healthcare,Employed,351778.0
+SYNTHETIC,IG10290,B.Tech,Civil,2024,5.29,1.0,1.0,1.0,5.0,2,2,2.0,1.0,4.7,2,Yes,Actively Seeking,14.0,27,Software & Product,Employed,569002.0
+SYNTHETIC,IG10291,MCA,Data Analytics,2024,5.08,0.0,,2.0,5.0,1,2,6.0,2.0,8.3,2,Yes,Not Seeking,2.0,31,Consulting,Not Seeking,
+SYNTHETIC,IG10292,B.Tech,Mechanical,2026,7.49,0.0,4.0,,4.0,2,0,0.0,1.0,6.1,0,Yes,Further Study,3.0,2,Logistics,Further Study,
+SYNTHETIC,IG10293,BCA,Networking,2025,6.52,1.0,1.0,5.0,3.0,2,0,0.0,1.0,5.3,0,No,Actively Seeking,21.0,16,Government,Seeking Unemployed,
+SYNTHETIC,IG10294,B.Tech,Electronics,2023,6.15,1.0,2.0,2.0,1.0,5,0,0.0,2.0,5.8,4,Yes,Actively Seeking,10.0,42,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10295,MCA,Data Analytics,2026,7.13,0.0,4.0,3.0,5.0,3,0,0.0,0.0,5.0,2,Yes,Not Seeking,2.0,7,Software & Product,Not Seeking,
+SYNTHETIC,IG10296,BCA,Software Development,2024,7.91,1.0,5.0,5.0,3.0,1,1,6.0,2.0,4.1,5,Yes,Not Seeking,3.0,28,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10297,Diploma,Computer Engineering,2021,5.53,1.0,5.0,4.0,2.0,2,1,2.0,1.0,7.6,1,Yes,Not Seeking,2.0,60,Healthcare,Not Seeking,
+SYNTHETIC,IG10298,MBA,HR,2024,6.68,0.0,4.0,5.0,3.0,3,0,0.0,,5.9,1,Yes,Actively Seeking,,31,IT Services,Employed,330577.0
+SYNTHETIC,IG10299,MBA,Finance,2022,8.94,1.0,1.0,3.0,2.0,1,3,4.0,1.0,7.3,0,No,Further Study,,58,IT Services,Further Study,
+SYNTHETIC,IG10300,BBA,Business Administration,2023,5.96,0.0,1.0,1.0,2.0,1,0,0.0,0.0,6.8,3,No,Actively Seeking,15.0,36,IT Services,Employed,377138.0
+SYNTHETIC,IG10301,MBA,Business Analytics,2025,8.2,2.0,5.0,1.0,3.0,0,1,4.0,2.0,7.2,0,Yes,Actively Seeking,23.0,18,IT Services,Employed,270800.0
+SYNTHETIC,IG10302,B.Tech,Mechanical,2022,6.64,0.0,4.0,4.0,4.0,1,0,0.0,0.0,2.8,1,Yes,Actively Seeking,24.0,56,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10303,B.Com,Accounting,2026,7.83,0.0,1.0,1.0,1.0,0,3,3.0,2.0,4.8,4,Yes,Actively Seeking,13.0,5,Logistics,Employed,234258.0
+SYNTHETIC,IG10304,B.Com,Taxation,2026,8.46,1.0,1.0,3.0,5.0,1,1,4.0,3.0,7.3,1,Yes,Not Seeking,3.0,3,Manufacturing,Not Seeking,
+SYNTHETIC,IG10305,MCA,Computer Applications,2025,8.05,0.0,1.0,2.0,1.0,2,2,3.0,0.0,4.1,0,No,Actively Seeking,25.0,18,IT Services,Employed,257038.0
+SYNTHETIC,IG10306,B.Com,Finance,2025,8.25,1.0,5.0,5.0,1.0,3,0,0.0,1.0,6.9,3,Yes,Actively Seeking,24.0,17,Manufacturing,Employed,319922.0
+SYNTHETIC,IG10307,B.Sc,Statistics,2025,5.88,0.0,4.0,5.0,4.0,3,5,4.0,2.0,3.9,1,No,Actively Seeking,13.0,17,Banking & Finance,Employed,402157.0
+SYNTHETIC,IG10308,BBA,Marketing,2026,8.48,0.0,5.0,3.0,1.0,0,0,0.0,0.0,6.3,3,Yes,Actively Seeking,18.0,11,Retail & E-commerce,Employed,235031.0
+SYNTHETIC,IG10309,B.Tech,Mechanical,2024,6.22,0.0,1.0,3.0,4.0,2,1,2.0,2.0,9.0,0,No,Actively Seeking,18.0,29,Government,Seeking Unemployed,
+SYNTHETIC,IG10310,B.Tech,Civil,2022,7.5,2.0,4.0,2.0,4.0,2,0,0.0,3.0,7.6,2,No,Actively Seeking,12.0,50,IT Services,Employed,393359.0
+SYNTHETIC,IG10311,B.Com,Accounting,2024,7.5,0.0,5.0,4.0,3.0,0,1,2.0,1.0,3.2,1,No,Actively Seeking,24.0,24,Logistics,Employed,
+SYNTHETIC,IG10312,B.Com,Accounting,2025,7.76,1.0,,2.0,3.0,2,2,3.0,1.0,7.7,3,No,Actively Seeking,22.0,13,IT Services,Employed,278385.0
+SYNTHETIC,IG10313,B.Tech,Civil,2022,7.59,0.0,4.0,4.0,5.0,1,1,1.0,2.0,9.4,2,Yes,Actively Seeking,17.0,54,Retail & E-commerce,Employed,278462.0
+SYNTHETIC,IG10314,B.Sc,Physics,2025,6.23,2.0,4.0,5.0,,1,0,0.0,1.0,10.0,1,No,Actively Seeking,18.0,14,Government,Seeking Unemployed,
+SYNTHETIC,IG10315,B.Sc,Physics,2021,5.65,1.0,1.0,1.0,4.0,2,0,0.0,0.0,7.1,0,Yes,Actively Seeking,18.0,60,Retail & E-commerce,Employed,333898.0
+SYNTHETIC,IG10316,B.Sc,Physics,2026,8.2,1.0,3.0,2.0,1.0,2,0,0.0,1.0,4.0,2,Yes,Further Study,2.0,4,IT Services,Further Study,
+SYNTHETIC,IG10317,B.Sc,Physics,2023,7.41,1.0,2.0,2.0,3.0,2,0,0.0,1.0,7.0,4,Yes,Further Study,1.0,38,IT Services,Further Study,
+SYNTHETIC,IG10318,BA,Psychology,2021,8.52,1.0,1.0,5.0,1.0,0,0,0.0,2.0,9.0,3,Yes,Actively Seeking,14.0,60,IT Services,Employed,359495.0
+SYNTHETIC,IG10319,B.Sc,Physics,2022,7.15,0.0,3.0,4.0,2.0,4,0,0.0,2.0,6.0,0,No,Actively Seeking,22.0,48,IT Services,Employed,251334.0
+SYNTHETIC,IG10320,BCA,Computer Applications,2023,5.58,1.0,5.0,1.0,4.0,3,0,0.0,2.0,8.1,1,Yes,Actively Seeking,20.0,47,IT Services,Employed,325089.0
+SYNTHETIC,IG10321,BCA,Software Development,2023,8.31,0.0,1.0,2.0,3.0,2,1,3.0,1.0,4.9,2,Yes,Actively Seeking,23.0,46,IT Services,Employed,322460.0
+SYNTHETIC,IG10322,B.Com,Commerce,2021,6.77,1.0,2.0,4.0,5.0,2,0,0.0,3.0,6.9,4,Yes,Actively Seeking,22.0,60,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10323,B.Sc,Computer Science,2023,7.59,0.0,4.0,5.0,5.0,2,1,2.0,1.0,2.1,2,,Not Seeking,2.0,38,IT Services,Not Seeking,
+SYNTHETIC,IG10324,B.Com,Finance,2023,,0.0,2.0,3.0,1.0,0,1,4.0,1.0,4.7,2,No,Further Study,0.0,44,Banking & Finance,Further Study,
+SYNTHETIC,IG10325,MCA,Data Analytics,2024,9.09,0.0,1.0,1.0,5.0,0,1,5.0,3.0,6.3,4,No,Actively Seeking,18.0,24,Retail & E-commerce,Employed,288752.0
+SYNTHETIC,IG10326,BA,Psychology,2024,6.19,0.0,,1.0,5.0,0,2,,0.0,5.7,2,Yes,Actively Seeking,19.0,32,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10327,MBA,Finance,2024,6.81,0.0,1.0,1.0,1.0,2,0,0.0,2.0,4.1,1,Yes,Not Seeking,2.0,33,Manufacturing,Not Seeking,
+SYNTHETIC,IG10328,B.Com,Accounting,2024,7.32,0.0,5.0,1.0,2.0,2,0,0.0,2.0,5.5,2,Yes,Actively Seeking,19.0,27,Retail & E-commerce,Employed,291562.0
+SYNTHETIC,IG10329,BBA,Finance,2022,5.94,0.0,3.0,,5.0,2,1,2.0,1.0,,0,Yes,Not Seeking,5.0,53,Healthcare,Not Seeking,
+SYNTHETIC,IG10330,B.Sc,Physics,2021,7.58,0.0,5.0,2.0,1.0,1,0,0.0,1.0,6.2,2,No,Further Study,1.0,60,Education,Further Study,
+SYNTHETIC,IG10331,MBA,Business Analytics,2023,9.05,1.0,4.0,2.0,1.0,5,1,6.0,1.0,6.4,3,No,Further Study,2.0,38,Retail & E-commerce,Further Study,
+SYNTHETIC,IG10332,B.Tech,Electronics,2025,6.64,4.0,2.0,4.0,3.0,3,0,0.0,2.0,7.5,3,Yes,Actively Seeking,15.0,18,Education,Employed,349575.0
+SYNTHETIC,IG10333,BA,Statistics,2026,7.65,0.0,5.0,3.0,5.0,1,1,,1.0,5.7,2,Yes,Actively Seeking,22.0,3,Education,Employed,248073.0
+SYNTHETIC,IG10334,MCA,Computer Applications,2026,4.04,1.0,2.0,4.0,2.0,1,3,5.0,0.0,8.6,1,No,Actively Seeking,17.0,1,Consulting,Employed,261249.0
+SYNTHETIC,IG10335,B.Tech,Electronics,2024,7.16,1.0,1.0,3.0,4.0,1,0,0.0,1.0,4.6,3,Yes,Further Study,0.0,32,,Further Study,
+SYNTHETIC,IG10336,BBA,Business Administration,2025,6.84,0.0,5.0,2.0,,4,2,6.0,2.0,9.6,1,No,Actively Seeking,22.0,23,Banking & Finance,Employed,397819.0
+SYNTHETIC,IG10337,B.Tech,Electronics,2023,6.26,0.0,3.0,5.0,1.0,0,0,0.0,4.0,8.2,3,Yes,Actively Seeking,18.0,42,Banking & Finance,Employed,539957.0
+SYNTHETIC,IG10338,BA,Economics,2026,8.44,1.0,3.0,3.0,2.0,6,0,,0.0,5.7,1,Yes,Actively Seeking,18.0,6,Consulting,Employed,404558.0
+SYNTHETIC,IG10339,B.Tech,Electronics,2025,6.82,0.0,3.0,5.0,4.0,1,0,0.0,2.0,5.8,2,Yes,Actively Seeking,34.0,18,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10340,BCA,Software Development,2026,7.0,0.0,5.0,1.0,3.0,0,0,0.0,2.0,6.7,4,Yes,Actively Seeking,29.0,1,Manufacturing,Employed,280122.0
+SYNTHETIC,IG10341,B.Tech,Computer Science,2026,6.77,0.0,2.0,5.0,2.0,3,0,0.0,2.0,7.3,2,No,Not Seeking,3.0,2,IT Services,Not Seeking,
+SYNTHETIC,IG10342,BCA,Computer Applications,2024,5.0,2.0,5.0,4.0,2.0,2,1,6.0,0.0,8.2,1,Yes,Actively Seeking,16.0,32,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10343,MBA,HR,2025,5.9,0.0,5.0,2.0,3.0,2,2,3.0,,4.0,1,Yes,Actively Seeking,17.0,19,Healthcare,Employed,279861.0
+SYNTHETIC,IG10344,BBA,HR,2026,8.31,0.0,4.0,4.0,5.0,1,1,2.0,2.0,7.0,2,No,Actively Seeking,23.0,2,Consulting,Employed,473974.0
+SYNTHETIC,IG10345,MBA,Finance,2023,4.77,0.0,1.0,4.0,3.0,0,0,0.0,1.0,2.7,1,Yes,Actively Seeking,,36,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10346,MBA,HR,2026,6.32,2.0,1.0,5.0,5.0,1,2,6.0,2.0,6.0,1,Yes,Not Seeking,1.0,2,Logistics,Not Seeking,
+SYNTHETIC,IG10347,BCA,Computer Applications,2022,6.74,1.0,1.0,2.0,4.0,2,2,4.0,3.0,8.8,2,No,Further Study,3.0,54,Retail & E-commerce,Further Study,
+SYNTHETIC,IG10348,B.Tech,Civil,2026,9.21,1.0,4.0,5.0,3.0,1,2,5.0,1.0,3.9,1,Yes,Not Seeking,4.0,3,Consulting,Not Seeking,
+SYNTHETIC,IG10349,BBA,Marketing,2026,8.08,1.0,2.0,4.0,4.0,6,3,2.0,2.0,3.6,0,,Actively Seeking,,8,Consulting,Employed,391413.0
+SYNTHETIC,IG10350,B.Tech,Civil,2022,6.56,1.0,5.0,2.0,,3,1,5.0,2.0,6.7,2,Yes,Not Seeking,0.0,54,Software & Product,Not Seeking,
+SYNTHETIC,IG10351,BBA,Business Administration,2025,8.7,0.0,1.0,2.0,4.0,2,2,5.0,2.0,8.7,2,No,Actively Seeking,12.0,13,Software & Product,Employed,346614.0
+SYNTHETIC,IG10352,B.Tech,Computer Science,2021,6.35,0.0,2.0,2.0,5.0,1,1,6.0,1.0,6.9,2,Yes,Actively Seeking,21.0,60,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10353,BBA,Finance,2026,8.36,1.0,2.0,3.0,4.0,2,0,0.0,1.0,3.1,2,Yes,Actively Seeking,14.0,0,Banking & Finance,Employed,332361.0
+SYNTHETIC,IG10354,BBA,Finance,2026,5.64,1.0,5.0,5.0,1.0,2,0,0.0,0.0,3.4,1,No,Actively Seeking,19.0,0,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10355,B.Com,Taxation,2025,8.43,0.0,1.0,5.0,1.0,3,0,0.0,1.0,6.5,1,Yes,Actively Seeking,21.0,21,Retail & E-commerce,Employed,295730.0
+SYNTHETIC,IG10356,B.Com,Taxation,2026,6.73,1.0,3.0,1.0,,0,1,3.0,2.0,4.3,3,Yes,Actively Seeking,20.0,4,,Seeking Unemployed,
+SYNTHETIC,IG10357,MBA,Business Analytics,2022,6.02,0.0,5.0,1.0,,2,1,5.0,3.0,6.5,1,Yes,Actively Seeking,10.0,58,IT Services,Employed,402421.0
+SYNTHETIC,IG10358,MBA,,2023,6.95,,5.0,1.0,3.0,5,2,4.0,1.0,6.6,1,Yes,Actively Seeking,18.0,38,Education,Employed,226669.0
+SYNTHETIC,IG10359,B.Com,Finance,2024,7.52,,5.0,4.0,2.0,3,3,5.0,0.0,5.5,3,Yes,Actively Seeking,23.0,27,Manufacturing,Employed,289798.0
+SYNTHETIC,IG10360,BBA,Marketing,2021,6.63,0.0,4.0,2.0,5.0,0,0,0.0,1.0,9.4,0,Yes,Actively Seeking,22.0,60,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10361,BCA,Computer Applications,2024,7.84,2.0,1.0,4.0,3.0,3,0,0.0,2.0,7.3,2,Yes,Not Seeking,1.0,27,Logistics,Not Seeking,
+SYNTHETIC,IG10362,B.Tech,Electronics,2023,6.53,0.0,,4.0,2.0,0,1,,2.0,8.4,4,No,Actively Seeking,25.0,41,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10363,B.Tech,IT,2024,7.91,2.0,3.0,,2.0,3,1,4.0,2.0,7.9,0,,Actively Seeking,18.0,25,Software & Product,Employed,525139.0
+SYNTHETIC,IG10364,B.Tech,Computer Science,2024,7.71,1.0,3.0,4.0,2.0,3,1,,2.0,6.0,4,No,Actively Seeking,11.0,24,Telecommunications,Employed,290138.0
+SYNTHETIC,IG10365,BA,Economics,2026,7.13,0.0,3.0,4.0,2.0,4,3,1.0,2.0,6.0,4,Yes,Actively Seeking,17.0,10,IT Services,Employed,352733.0
+SYNTHETIC,IG10366,B.Com,Commerce,2023,6.69,0.0,1.0,5.0,2.0,1,2,5.0,1.0,5.8,4,Yes,Actively Seeking,25.0,38,Consulting,Employed,463170.0
+SYNTHETIC,IG10367,MBA,Marketing,2026,7.37,0.0,4.0,4.0,4.0,0,2,4.0,0.0,7.5,2,Yes,Actively Seeking,18.0,1,IT Services,Employed,266029.0
+SYNTHETIC,IG10368,BA,Statistics,2024,7.83,1.0,2.0,2.0,1.0,5,0,0.0,1.0,5.2,6,Yes,Actively Seeking,14.0,27,Education,Employed,277529.0
+SYNTHETIC,IG10369,B.Sc,Physics,2024,,0.0,1.0,5.0,2.0,4,1,4.0,0.0,9.2,4,Yes,Actively Seeking,17.0,29,Healthcare,Employed,228039.0
+SYNTHETIC,IG10370,BCA,Networking,2024,8.28,0.0,5.0,2.0,1.0,1,1,2.0,0.0,5.0,2,No,Actively Seeking,23.0,29,Retail & E-commerce,Employed,229360.0
+SYNTHETIC,IG10371,MBA,Operations,2024,8.32,0.0,2.0,5.0,4.0,1,0,0.0,2.0,6.7,3,No,Actively Seeking,26.0,33,IT Services,Employed,307506.0
+SYNTHETIC,IG10372,B.Tech,Computer Science,2023,10.0,0.0,2.0,2.0,5.0,1,1,6.0,0.0,5.9,0,Yes,Actively Seeking,8.0,45,Consulting,Employed,546164.0
+SYNTHETIC,IG10373,B.Sc,Mathematics,2024,7.79,0.0,3.0,5.0,4.0,2,0,0.0,3.0,5.5,6,Yes,Further Study,1.0,27,Telecommunications,Further Study,
+SYNTHETIC,IG10374,B.Sc,Statistics,2022,7.76,1.0,5.0,4.0,2.0,2,1,1.0,2.0,10.0,3,Yes,Actively Seeking,14.0,50,Consulting,Employed,261517.0
+SYNTHETIC,IG10375,B.Tech,Electronics,2024,8.01,1.0,5.0,3.0,3.0,2,0,0.0,0.0,5.6,2,Yes,Actively Seeking,15.0,25,Media & Entertainment,Employed,260400.0
+SYNTHETIC,IG10376,B.Tech,IT,2025,6.04,2.0,1.0,2.0,1.0,5,1,4.0,1.0,5.8,3,Yes,Actively Seeking,22.0,13,Telecommunications,Employed,347963.0
+SYNTHETIC,IG10377,BCA,Software Development,2024,6.69,0.0,4.0,1.0,3.0,4,1,4.0,0.0,5.2,1,No,Actively Seeking,10.0,24,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10378,B.Com,Taxation,2026,6.62,1.0,4.0,5.0,2.0,2,0,0.0,3.0,6.4,1,Yes,Actively Seeking,20.0,0,Healthcare,Employed,377033.0
+SYNTHETIC,IG10379,B.Sc,Mathematics,2023,7.94,1.0,5.0,5.0,3.0,3,2,4.0,3.0,6.1,2,Yes,Actively Seeking,15.0,41,Consulting,Employed,599989.0
+SYNTHETIC,IG10380,BA,Economics,2026,7.0,0.0,,3.0,3.0,4,1,,1.0,4.4,2,No,Actively Seeking,25.0,7,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10381,BBA,Marketing,2026,7.36,1.0,4.0,5.0,4.0,2,4,6.0,3.0,5.6,1,No,Actively Seeking,20.0,9,Manufacturing,Employed,281217.0
+SYNTHETIC,IG10382,BCA,Networking,2026,8.45,0.0,4.0,4.0,3.0,1,1,3.0,2.0,7.3,5,No,Actively Seeking,22.0,3,Software & Product,Employed,581702.0
+SYNTHETIC,IG10383,MBA,,2026,8.19,2.0,2.0,2.0,5.0,2,2,3.0,0.0,8.0,1,Yes,Not Seeking,,3,Software & Product,Not Seeking,
+SYNTHETIC,IG10384,B.Com,Taxation,2022,7.01,0.0,5.0,5.0,1.0,2,0,0.0,3.0,6.3,1,Yes,Actively Seeking,24.0,56,Consulting,Employed,411263.0
+SYNTHETIC,IG10385,B.Sc,Biotechnology,2025,6.43,0.0,5.0,4.0,5.0,0,0,0.0,1.0,6.4,2,No,Actively Seeking,15.0,19,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10386,Diploma,Computer Engineering,2022,8.51,0.0,5.0,3.0,4.0,0,0,0.0,0.0,5.7,3,No,Actively Seeking,18.0,56,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10387,BA,English,2026,,1.0,5.0,1.0,4.0,3,0,0.0,0.0,5.4,2,No,Actively Seeking,18.0,2,Logistics,Employed,273780.0
+SYNTHETIC,IG10388,BCA,Computer Applications,2025,5.35,0.0,4.0,4.0,,1,3,5.0,0.0,4.7,1,Yes,Actively Seeking,22.0,12,Software & Product,Employed,551262.0
+SYNTHETIC,IG10389,B.Tech,Computer Science,2023,6.84,1.0,5.0,2.0,1.0,0,1,6.0,1.0,3.7,3,No,Actively Seeking,14.0,42,Banking & Finance,Employed,253967.0
+SYNTHETIC,IG10390,MCA,Data Analytics,2026,7.39,1.0,4.0,2.0,,2,4,2.0,0.0,5.1,1,Yes,Further Study,3.0,5,Government,Further Study,
+SYNTHETIC,IG10391,BBA,HR,2022,8.1,0.0,2.0,4.0,1.0,3,2,4.0,1.0,7.8,1,Yes,Actively Seeking,19.0,51,Logistics,Employed,277050.0
+SYNTHETIC,IG10392,B.Tech,Computer Science,2025,8.25,1.0,1.0,5.0,4.0,1,1,5.0,1.0,5.6,3,Yes,Actively Seeking,17.0,23,Healthcare,Employed,329750.0
+SYNTHETIC,IG10393,BBA,Finance,2025,7.53,0.0,5.0,1.0,2.0,1,0,0.0,0.0,5.7,3,Yes,Actively Seeking,24.0,13,Logistics,Employed,227038.0
+SYNTHETIC,IG10394,BA,Psychology,2021,7.87,0.0,3.0,5.0,2.0,4,1,2.0,1.0,5.7,3,Yes,Not Seeking,2.0,60,Telecommunications,Not Seeking,
+SYNTHETIC,IG10395,B.Tech,Computer Science,2025,7.27,1.0,5.0,2.0,4.0,0,1,3.0,0.0,8.4,0,Yes,Actively Seeking,21.0,20,Telecommunications,Seeking Unemployed,
+SYNTHETIC,IG10396,B.Com,Taxation,2026,6.43,0.0,2.0,,3.0,4,1,1.0,0.0,4.7,3,No,Not Seeking,1.0,6,Telecommunications,Not Seeking,
+SYNTHETIC,IG10397,MCA,Data Analytics,2021,6.9,2.0,2.0,5.0,4.0,2,2,3.0,1.0,6.8,3,No,Actively Seeking,20.0,60,Banking & Finance,Employed,429245.0
+SYNTHETIC,IG10398,B.Sc,Physics,2024,7.22,1.0,5.0,2.0,5.0,2,0,0.0,1.0,6.2,0,Yes,Actively Seeking,18.0,30,IT Services,Employed,
+SYNTHETIC,IG10399,B.Com,Commerce,2023,7.16,1.0,3.0,2.0,2.0,2,3,6.0,0.0,6.4,1,No,Not Seeking,0.0,41,IT Services,Not Seeking,
+SYNTHETIC,IG10400,B.Com,Finance,2025,5.03,0.0,4.0,5.0,5.0,0,1,4.0,2.0,6.7,2,Yes,Actively Seeking,21.0,15,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10401,B.Sc,Statistics,2022,6.74,0.0,2.0,2.0,3.0,0,1,2.0,1.0,6.4,4,Yes,Actively Seeking,15.0,56,Software & Product,Employed,530704.0
+SYNTHETIC,IG10402,BCA,Software Development,2026,7.26,0.0,4.0,5.0,2.0,3,0,0.0,1.0,7.6,3,No,Actively Seeking,15.0,9,IT Services,Employed,466300.0
+SYNTHETIC,IG10403,MBA,Business Analytics,2026,6.88,1.0,3.0,2.0,5.0,0,2,1.0,2.0,6.3,1,Yes,Further Study,6.0,0,Software & Product,Further Study,
+SYNTHETIC,IG10404,B.Tech,Computer Science,2023,6.92,0.0,5.0,4.0,3.0,0,0,0.0,0.0,9.3,2,Yes,Not Seeking,2.0,36,Healthcare,Not Seeking,
+SYNTHETIC,IG10405,Diploma,Computer Engineering,2024,7.76,1.0,3.0,3.0,1.0,1,0,0.0,2.0,6.4,3,No,Actively Seeking,,34,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10406,MCA,Data Analytics,2025,5.96,1.0,1.0,5.0,2.0,1,0,0.0,1.0,3.4,1,Yes,Not Seeking,1.0,14,Software & Product,Not Seeking,
+SYNTHETIC,IG10407,B.Sc,Mathematics,2025,5.33,0.0,4.0,3.0,5.0,2,0,0.0,1.0,7.4,3,Yes,Actively Seeking,21.0,13,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10408,MCA,Computer Applications,2024,6.8,0.0,5.0,3.0,3.0,0,1,4.0,1.0,7.0,2,No,Actively Seeking,17.0,31,IT Services,Employed,342687.0
+SYNTHETIC,IG10409,B.Tech,Mechanical,2022,8.08,2.0,5.0,3.0,3.0,3,4,5.0,1.0,6.4,2,No,Actively Seeking,25.0,51,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10410,Diploma,Computer Engineering,2022,9.14,,1.0,2.0,4.0,2,0,0.0,4.0,5.9,2,Yes,Actively Seeking,24.0,59,Government,Employed,329616.0
+SYNTHETIC,IG10411,BA,Psychology,2026,8.1,1.0,5.0,3.0,1.0,2,0,0.0,1.0,2.7,3,No,Actively Seeking,12.0,11,Retail & E-commerce,Employed,205940.0
+SYNTHETIC,IG10412,BA,English,2024,5.51,0.0,2.0,3.0,1.0,3,2,6.0,2.0,3.0,3,Yes,Not Seeking,0.0,24,Manufacturing,Not Seeking,
+SYNTHETIC,IG10413,B.Tech,Computer Science,2026,6.93,0.0,5.0,,3.0,3,0,0.0,3.0,9.1,2,Yes,Actively Seeking,,2,Logistics,Employed,304056.0
+SYNTHETIC,IG10414,BCA,Networking,2024,7.5,0.0,4.0,1.0,5.0,0,1,3.0,1.0,5.3,2,Yes,Further Study,1.0,31,Retail & E-commerce,Further Study,
+SYNTHETIC,IG10415,B.Tech,,2026,7.4,1.0,5.0,3.0,1.0,1,1,2.0,3.0,7.9,4,Yes,Actively Seeking,14.0,4,IT Services,Employed,433498.0
+SYNTHETIC,IG10416,B.Tech,Computer Science,2022,7.82,2.0,2.0,3.0,4.0,0,1,1.0,3.0,3.6,2,No,Actively Seeking,18.0,48,IT Services,Employed,355557.0
+SYNTHETIC,IG10417,B.Tech,Mechanical,2022,6.15,1.0,4.0,4.0,5.0,1,0,0.0,2.0,4.5,2,No,Not Seeking,2.0,53,Manufacturing,Not Seeking,
+SYNTHETIC,IG10418,MBA,Business Analytics,2026,7.27,,,4.0,1.0,3,1,1.0,2.0,7.5,3,Yes,Actively Seeking,30.0,7,Manufacturing,Employed,278376.0
+SYNTHETIC,IG10419,B.Tech,Computer Science,2026,7.68,0.0,1.0,,1.0,2,0,0.0,1.0,6.1,3,Yes,Actively Seeking,25.0,11,Consulting,Employed,241584.0
+SYNTHETIC,IG10420,BCA,Networking,2023,8.15,0.0,4.0,1.0,5.0,4,1,4.0,2.0,7.2,0,Yes,Not Seeking,4.0,40,IT Services,Not Seeking,
+SYNTHETIC,IG10421,BA,Psychology,2024,6.27,1.0,1.0,2.0,1.0,3,0,0.0,1.0,6.3,1,No,Actively Seeking,12.0,33,Logistics,Employed,287640.0
+SYNTHETIC,IG10422,B.Tech,Civil,2024,6.8,0.0,5.0,2.0,4.0,1,0,0.0,1.0,5.9,4,Yes,Actively Seeking,18.0,29,Education,Seeking Unemployed,
+SYNTHETIC,IG10423,B.Tech,Computer Science,2024,4.09,0.0,1.0,2.0,4.0,1,0,0.0,1.0,5.1,1,No,Actively Seeking,19.0,32,Media & Entertainment,Employed,246024.0
+SYNTHETIC,IG10424,B.Tech,Civil,2023,6.49,0.0,1.0,4.0,2.0,4,0,0.0,1.0,4.3,2,Yes,Actively Seeking,14.0,47,Education,Employed,223862.0
+SYNTHETIC,IG10425,BBA,Finance,2026,,1.0,3.0,3.0,,2,1,2.0,2.0,8.7,1,Yes,Actively Seeking,18.0,9,,Employed,488020.0
+SYNTHETIC,IG10426,MBA,Business Analytics,2023,6.03,1.0,1.0,4.0,3.0,2,2,6.0,1.0,9.0,1,No,Actively Seeking,20.0,44,Banking & Finance,Employed,235421.0
+SYNTHETIC,IG10427,B.Tech,IT,2025,7.39,1.0,1.0,1.0,3.0,2,2,1.0,2.0,4.5,2,No,Not Seeking,4.0,21,Software & Product,Not Seeking,
+SYNTHETIC,IG10428,MCA,Data Analytics,2021,7.14,1.0,,5.0,5.0,1,0,0.0,2.0,4.4,2,Yes,Actively Seeking,15.0,60,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10429,B.Tech,Mechanical,2021,4.6,0.0,,3.0,3.0,0,2,6.0,2.0,5.7,1,Yes,Not Seeking,3.0,60,Government,Not Seeking,
+SYNTHETIC,IG10430,MBA,Finance,2025,7.45,1.0,3.0,2.0,5.0,3,0,0.0,1.0,6.9,2,No,Further Study,0.0,23,Banking & Finance,Further Study,
+SYNTHETIC,IG10431,BCA,Networking,2024,6.13,0.0,1.0,2.0,2.0,4,1,2.0,2.0,6.0,1,No,Actively Seeking,27.0,35,IT Services,Employed,227913.0
+SYNTHETIC,IG10432,MBA,Operations,2025,7.76,1.0,,5.0,2.0,3,4,2.0,3.0,7.1,3,No,Further Study,0.0,15,Banking & Finance,Further Study,
+SYNTHETIC,IG10433,BA,English,2022,5.73,2.0,4.0,4.0,2.0,0,2,4.0,0.0,6.2,1,No,Actively Seeking,20.0,53,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10434,MCA,Software Development,2026,7.23,1.0,2.0,1.0,4.0,1,0,0.0,2.0,6.1,3,No,Actively Seeking,12.0,8,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10435,B.Tech,IT,2025,6.87,2.0,4.0,5.0,1.0,3,0,,1.0,10.0,1,Yes,Further Study,1.0,12,IT Services,Further Study,
+SYNTHETIC,IG10436,B.Tech,Electronics,2026,7.55,0.0,5.0,1.0,5.0,0,0,0.0,1.0,5.4,5,Yes,Not Seeking,4.0,8,Telecommunications,Not Seeking,
+SYNTHETIC,IG10437,B.Tech,Civil,2022,7.34,1.0,1.0,2.0,4.0,3,1,6.0,0.0,9.1,0,Yes,Actively Seeking,16.0,51,Software & Product,Employed,546463.0
+SYNTHETIC,IG10438,B.Com,Taxation,2024,6.91,1.0,5.0,4.0,5.0,2,3,6.0,1.0,8.8,0,No,Actively Seeking,20.0,34,Media & Entertainment,Employed,265417.0
+SYNTHETIC,IG10439,MBA,Marketing,2024,5.43,0.0,4.0,3.0,,0,1,3.0,1.0,7.2,3,Yes,Actively Seeking,12.0,31,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10440,BBA,HR,2025,5.5,1.0,5.0,3.0,1.0,5,0,0.0,1.0,3.0,1,,Further Study,1.0,16,Manufacturing,Further Study,
+SYNTHETIC,IG10441,MCA,Software Development,2023,6.53,0.0,3.0,5.0,4.0,4,0,0.0,2.0,6.4,2,No,Actively Seeking,19.0,36,Manufacturing,Employed,274617.0
+SYNTHETIC,IG10442,B.Tech,Mechanical,2021,7.19,1.0,1.0,4.0,3.0,0,0,0.0,0.0,5.4,1,Yes,Actively Seeking,14.0,60,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10443,MBA,Operations,2024,6.5,0.0,5.0,5.0,4.0,2,0,0.0,1.0,6.3,3,No,Actively Seeking,16.0,30,Manufacturing,Employed,328594.0
+SYNTHETIC,IG10444,B.Tech,Electronics,2023,7.92,0.0,3.0,2.0,5.0,2,1,3.0,1.0,4.5,0,Yes,Actively Seeking,20.0,43,Banking & Finance,Employed,411956.0
+SYNTHETIC,IG10445,B.Tech,Electronics,2024,6.88,0.0,1.0,5.0,3.0,3,0,0.0,3.0,7.6,3,No,Actively Seeking,12.0,24,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10446,BA,English,2023,6.09,0.0,1.0,2.0,1.0,3,0,0.0,3.0,,3,Yes,Actively Seeking,14.0,41,Telecommunications,Employed,275029.0
+SYNTHETIC,IG10447,Diploma,Civil,2023,6.88,0.0,2.0,5.0,5.0,3,1,6.0,3.0,8.3,2,Yes,Actively Seeking,17.0,45,Logistics,Employed,243551.0
+SYNTHETIC,IG10448,BBA,Marketing,2025,7.46,0.0,2.0,3.0,3.0,2,0,0.0,1.0,5.7,2,Yes,Actively Seeking,,22,IT Services,Employed,363924.0
+SYNTHETIC,IG10449,B.Tech,IT,2024,7.57,0.0,3.0,3.0,3.0,3,0,0.0,1.0,4.5,1,Yes,Actively Seeking,15.0,28,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10450,BBA,Marketing,2024,9.36,0.0,3.0,1.0,3.0,3,3,3.0,2.0,6.9,2,No,Actively Seeking,18.0,27,IT Services,Employed,373232.0
+SYNTHETIC,IG10451,B.Tech,Computer Science,2025,6.43,1.0,5.0,5.0,5.0,3,2,3.0,0.0,9.3,1,No,Actively Seeking,19.0,20,IT Services,Employed,398273.0
+SYNTHETIC,IG10452,BCA,Software Development,2026,7.12,0.0,5.0,2.0,3.0,2,1,4.0,0.0,6.4,4,Yes,Actively Seeking,19.0,2,IT Services,Employed,313813.0
+SYNTHETIC,IG10453,BA,Economics,2024,7.69,0.0,4.0,3.0,2.0,1,1,5.0,3.0,7.1,3,Yes,Actively Seeking,26.0,34,Manufacturing,Employed,333668.0
+SYNTHETIC,IG10454,B.Tech,Computer Science,2025,7.17,2.0,4.0,1.0,4.0,4,0,0.0,2.0,5.9,2,No,Actively Seeking,25.0,19,Retail & E-commerce,Employed,362722.0
+SYNTHETIC,IG10455,B.Tech,Mechanical,2026,6.62,0.0,5.0,5.0,,3,2,1.0,1.0,5.4,2,Yes,Actively Seeking,,11,Education,Employed,262680.0
+SYNTHETIC,IG10456,B.Tech,Computer Science,2025,5.42,0.0,2.0,2.0,1.0,2,1,6.0,3.0,7.4,1,No,Actively Seeking,20.0,14,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10457,Diploma,Mechanical,2026,6.61,3.0,3.0,4.0,3.0,0,2,2.0,0.0,6.1,1,,Not Seeking,1.0,1,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10458,B.Com,Taxation,2026,5.97,0.0,4.0,4.0,4.0,3,1,1.0,1.0,7.0,5,Yes,Not Seeking,3.0,9,IT Services,Not Seeking,
+SYNTHETIC,IG10459,MBA,Operations,2021,5.21,0.0,2.0,3.0,5.0,4,0,0.0,1.0,7.2,2,Yes,Actively Seeking,14.0,60,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10460,BBA,Marketing,2024,6.28,0.0,5.0,1.0,2.0,1,1,5.0,1.0,6.9,0,Yes,Actively Seeking,21.0,28,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10461,BBA,Business Administration,2025,6.0,0.0,2.0,2.0,3.0,4,1,3.0,1.0,7.2,3,No,Actively Seeking,14.0,15,,Employed,508236.0
+SYNTHETIC,IG10462,B.Tech,Civil,2026,7.87,1.0,1.0,4.0,5.0,1,0,0.0,0.0,4.8,2,No,Actively Seeking,16.0,5,IT Services,Employed,341344.0
+SYNTHETIC,IG10463,BCA,Networking,2024,7.89,1.0,,3.0,3.0,0,1,5.0,2.0,4.7,0,No,Actively Seeking,29.0,34,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10464,B.Sc,Statistics,2022,6.16,0.0,5.0,3.0,3.0,6,1,2.0,2.0,6.2,2,No,Further Study,2.0,56,Banking & Finance,Further Study,
+SYNTHETIC,IG10465,BBA,Business Administration,2025,6.9,2.0,,2.0,1.0,4,1,6.0,2.0,6.3,0,No,Actively Seeking,16.0,12,Education,Employed,224685.0
+SYNTHETIC,IG10466,BA,Economics,2022,5.06,1.0,2.0,3.0,1.0,2,2,6.0,0.0,,2,No,Further Study,1.0,58,Manufacturing,Further Study,
+SYNTHETIC,IG10467,BBA,Marketing,2025,6.63,0.0,5.0,1.0,4.0,2,2,1.0,0.0,6.7,3,No,Actively Seeking,13.0,17,Retail & E-commerce,Employed,238093.0
+SYNTHETIC,IG10468,BCA,Computer Applications,2024,7.66,0.0,1.0,3.0,5.0,4,3,5.0,2.0,7.8,4,No,Actively Seeking,17.0,32,Logistics,Employed,261634.0
+SYNTHETIC,IG10469,B.Tech,Civil,2025,8.15,0.0,1.0,1.0,4.0,4,4,4.0,2.0,8.3,2,Yes,Actively Seeking,19.0,16,Consulting,Employed,461653.0
+SYNTHETIC,IG10470,B.Com,Accounting,2026,6.38,1.0,5.0,4.0,4.0,0,0,,3.0,8.7,3,Yes,Actively Seeking,12.0,1,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10471,B.Sc,Mathematics,2025,8.41,2.0,2.0,3.0,4.0,2,1,,0.0,4.1,0,Yes,Further Study,1.0,17,Healthcare,Further Study,
+SYNTHETIC,IG10472,B.Com,Taxation,2025,5.46,0.0,1.0,5.0,,3,3,3.0,1.0,4.3,3,Yes,Actively Seeking,20.0,16,IT Services,Employed,289578.0
+SYNTHETIC,IG10473,B.Tech,Civil,2025,5.77,0.0,3.0,3.0,3.0,0,1,1.0,1.0,5.8,0,Yes,Actively Seeking,16.0,12,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10474,B.Tech,IT,2026,8.02,2.0,4.0,1.0,2.0,4,1,5.0,0.0,6.4,1,Yes,Further Study,5.0,9,Healthcare,Further Study,
+SYNTHETIC,IG10475,B.Tech,IT,2026,9.12,0.0,4.0,2.0,2.0,4,1,2.0,1.0,5.9,4,Yes,Actively Seeking,15.0,10,,Employed,511374.0
+SYNTHETIC,IG10476,B.Sc,Physics,2021,7.77,0.0,1.0,5.0,3.0,2,2,6.0,4.0,5.4,4,,Actively Seeking,26.0,60,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10477,B.Com,Commerce,2025,7.15,1.0,2.0,5.0,4.0,2,0,0.0,,5.8,1,No,Actively Seeking,18.0,14,Education,Employed,249049.0
+SYNTHETIC,IG10478,BBA,HR,2023,4.68,1.0,4.0,1.0,5.0,1,0,0.0,4.0,7.1,3,No,Actively Seeking,22.0,43,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10479,BBA,HR,2026,,0.0,4.0,,2.0,1,2,1.0,2.0,4.0,1,Yes,Further Study,0.0,6,IT Services,Further Study,
+SYNTHETIC,IG10480,B.Com,Taxation,2025,7.35,1.0,4.0,3.0,2.0,3,0,0.0,1.0,10.0,3,No,Actively Seeking,17.0,19,Software & Product,Employed,723380.0
+SYNTHETIC,IG10481,B.Sc,Computer Science,2024,6.79,1.0,2.0,2.0,,0,1,1.0,1.0,6.3,4,No,Actively Seeking,11.0,33,Media & Entertainment,Employed,336113.0
+SYNTHETIC,IG10482,B.Tech,IT,2023,5.93,3.0,5.0,3.0,5.0,3,0,0.0,2.0,8.1,1,No,Actively Seeking,18.0,40,Education,Employed,300415.0
+SYNTHETIC,IG10483,BBA,Finance,2024,7.28,1.0,1.0,5.0,4.0,2,0,0.0,2.0,,2,Yes,Actively Seeking,16.0,27,Software & Product,Employed,625253.0
+SYNTHETIC,IG10484,B.Sc,Computer Science,2025,7.33,0.0,5.0,1.0,2.0,1,1,1.0,1.0,7.3,1,Yes,Actively Seeking,16.0,17,Manufacturing,Employed,272783.0
+SYNTHETIC,IG10485,B.Tech,IT,2023,8.29,,5.0,5.0,,2,0,0.0,1.0,6.5,5,,Actively Seeking,14.0,43,Manufacturing,Employed,403894.0
+SYNTHETIC,IG10486,B.Com,Accounting,2022,7.36,1.0,4.0,1.0,4.0,5,0,0.0,1.0,7.8,3,No,Actively Seeking,22.0,53,IT Services,Employed,372606.0
+SYNTHETIC,IG10487,B.Com,Taxation,2026,8.61,0.0,3.0,4.0,3.0,4,1,2.0,2.0,6.0,7,No,Actively Seeking,20.0,3,Software & Product,Employed,514890.0
+SYNTHETIC,IG10488,B.Tech,Computer Science,2025,7.21,1.0,2.0,1.0,2.0,4,0,0.0,1.0,8.9,6,No,Actively Seeking,19.0,12,Software & Product,Employed,381034.0
+SYNTHETIC,IG10489,BBA,Business Administration,2023,7.07,1.0,3.0,1.0,3.0,3,1,5.0,3.0,3.8,1,No,Actively Seeking,16.0,42,Software & Product,Employed,474055.0
+SYNTHETIC,IG10490,BBA,Business Administration,2023,8.42,0.0,1.0,1.0,,2,2,5.0,3.0,7.9,0,No,Actively Seeking,16.0,36,Banking & Finance,Employed,238482.0
+SYNTHETIC,IG10491,BA,Economics,2026,6.07,1.0,2.0,5.0,1.0,5,3,4.0,1.0,6.5,3,Yes,Actively Seeking,10.0,5,Software & Product,Employed,491607.0
+SYNTHETIC,IG10492,BBA,Finance,2025,10.0,2.0,4.0,3.0,5.0,1,0,0.0,3.0,,4,No,Actively Seeking,20.0,19,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10493,BA,,2025,7.63,0.0,3.0,,2.0,1,0,0.0,2.0,9.6,1,No,Not Seeking,1.0,17,Healthcare,Not Seeking,
+SYNTHETIC,IG10494,B.Sc,Biotechnology,2023,7.64,0.0,3.0,1.0,1.0,5,2,5.0,2.0,9.4,0,Yes,Actively Seeking,15.0,42,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10495,MBA,Marketing,2023,7.8,0.0,3.0,5.0,5.0,1,1,1.0,2.0,2.8,2,No,Actively Seeking,14.0,39,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10496,B.Com,Commerce,2021,9.36,0.0,1.0,5.0,5.0,2,0,0.0,1.0,6.6,1,Yes,Actively Seeking,18.0,60,Banking & Finance,Employed,340553.0
+SYNTHETIC,IG10497,B.Com,Commerce,2025,8.11,1.0,5.0,3.0,5.0,1,1,5.0,0.0,7.5,0,Yes,Actively Seeking,16.0,22,IT Services,Employed,328450.0
+SYNTHETIC,IG10498,BBA,Finance,2021,5.35,1.0,5.0,5.0,1.0,1,2,5.0,2.0,7.1,3,No,Actively Seeking,19.0,60,Logistics,Employed,194625.0
+SYNTHETIC,IG10499,B.Sc,Statistics,2021,8.81,1.0,,1.0,5.0,1,1,2.0,5.0,8.9,1,Yes,Actively Seeking,15.0,60,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10500,B.Com,Accounting,2025,6.81,0.0,2.0,2.0,2.0,3,2,2.0,2.0,8.5,0,Yes,Actively Seeking,10.0,14,Telecommunications,Employed,404177.0
+SYNTHETIC,IG10501,MBA,HR,2026,7.32,1.0,4.0,1.0,1.0,4,0,0.0,2.0,6.8,2,No,Further Study,6.0,4,Manufacturing,Further Study,
+SYNTHETIC,IG10502,BCA,Networking,2025,5.73,1.0,1.0,1.0,5.0,3,0,0.0,1.0,10.0,2,Yes,Actively Seeking,17.0,20,Consulting,Employed,474750.0
+SYNTHETIC,IG10503,BCA,Networking,2024,7.81,1.0,1.0,,2.0,2,0,0.0,4.0,7.9,4,Yes,Actively Seeking,24.0,24,Government,Employed,576135.0
+SYNTHETIC,IG10504,B.Com,Commerce,2024,6.45,1.0,5.0,3.0,4.0,3,1,1.0,1.0,5.7,1,Yes,Actively Seeking,13.0,33,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10505,B.Com,Commerce,2024,7.32,0.0,1.0,4.0,1.0,5,1,4.0,,5.4,3,Yes,Actively Seeking,14.0,24,Healthcare,Employed,409656.0
+SYNTHETIC,IG10506,MBA,Business Analytics,2024,,0.0,3.0,5.0,1.0,1,0,,0.0,8.4,2,Yes,Actively Seeking,21.0,34,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10507,B.Sc,Statistics,2025,9.41,,5.0,4.0,5.0,2,0,0.0,1.0,5.0,1,Yes,Not Seeking,3.0,12,Manufacturing,Not Seeking,
+SYNTHETIC,IG10508,MCA,Data Analytics,2024,9.48,0.0,4.0,2.0,3.0,3,0,0.0,1.0,,0,No,Actively Seeking,,34,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10509,B.Com,Accounting,2025,7.25,1.0,2.0,2.0,5.0,3,1,6.0,4.0,5.9,1,Yes,Actively Seeking,18.0,23,Banking & Finance,Employed,403402.0
+SYNTHETIC,IG10510,B.Tech,IT,2026,7.27,1.0,1.0,1.0,1.0,2,0,0.0,3.0,6.9,2,Yes,Actively Seeking,16.0,9,Telecommunications,Seeking Unemployed,
+SYNTHETIC,IG10511,B.Tech,Computer Science,2026,6.77,0.0,4.0,5.0,5.0,1,0,0.0,0.0,6.0,4,Yes,Not Seeking,9.0,11,Healthcare,Not Seeking,
+SYNTHETIC,IG10512,MCA,Computer Applications,2021,8.47,1.0,3.0,5.0,5.0,3,1,2.0,2.0,4.1,3,Yes,Actively Seeking,14.0,60,Software & Product,Employed,637077.0
+SYNTHETIC,IG10513,B.Tech,Electronics,2024,6.82,0.0,5.0,3.0,5.0,1,1,1.0,1.0,8.3,0,No,Actively Seeking,15.0,31,Government,Employed,444144.0
+SYNTHETIC,IG10514,B.Sc,Mathematics,2023,6.72,0.0,4.0,3.0,1.0,1,1,2.0,1.0,5.6,0,Yes,Actively Seeking,17.0,43,IT Services,Employed,326153.0
+SYNTHETIC,IG10515,B.Sc,,2024,8.33,2.0,1.0,5.0,1.0,3,2,3.0,1.0,9.7,1,Yes,Further Study,2.0,24,Government,Further Study,
+SYNTHETIC,IG10516,B.Tech,Electronics,2023,6.58,0.0,2.0,2.0,3.0,3,2,6.0,1.0,6.8,2,Yes,Not Seeking,4.0,46,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10517,B.Sc,Statistics,2022,7.16,0.0,4.0,3.0,1.0,4,2,2.0,1.0,8.5,5,Yes,Actively Seeking,15.0,56,IT Services,Employed,337972.0
+SYNTHETIC,IG10518,MBA,Business Analytics,2025,5.38,0.0,4.0,5.0,1.0,0,2,5.0,,7.4,1,Yes,Actively Seeking,14.0,17,IT Services,Employed,410602.0
+SYNTHETIC,IG10519,B.Tech,Civil,2024,8.01,1.0,4.0,2.0,5.0,2,2,,0.0,8.5,2,Yes,Further Study,4.0,26,Logistics,Further Study,
+SYNTHETIC,IG10520,MCA,Software Development,2026,9.43,1.0,2.0,5.0,4.0,2,1,3.0,6.0,7.3,1,Yes,Actively Seeking,17.0,8,,Employed,683763.0
+SYNTHETIC,IG10521,MCA,Computer Applications,2021,8.03,0.0,2.0,,5.0,1,2,3.0,4.0,6.7,3,Yes,Actively Seeking,17.0,60,Logistics,Employed,351879.0
+SYNTHETIC,IG10522,B.Sc,,2021,8.88,1.0,2.0,3.0,,3,0,0.0,1.0,8.2,2,Yes,Actively Seeking,12.0,60,Banking & Finance,Employed,
+SYNTHETIC,IG10523,B.Tech,Computer Science,2024,6.23,1.0,4.0,3.0,1.0,2,3,5.0,2.0,10.0,3,No,Actively Seeking,14.0,35,Banking & Finance,Employed,431509.0
+SYNTHETIC,IG10524,BBA,,2022,7.47,1.0,1.0,2.0,5.0,2,1,2.0,2.0,5.8,2,Yes,Not Seeking,1.0,54,Manufacturing,Not Seeking,
+SYNTHETIC,IG10525,B.Tech,Electronics,2023,6.12,0.0,5.0,5.0,1.0,1,0,0.0,1.0,7.7,3,Yes,Actively Seeking,19.0,45,Education,Employed,287162.0
+SYNTHETIC,IG10526,B.Sc,Computer Science,2026,6.94,1.0,2.0,3.0,2.0,3,2,3.0,3.0,6.3,1,No,Actively Seeking,26.0,1,Banking & Finance,Employed,382253.0
+SYNTHETIC,IG10527,BCA,Software Development,2023,8.09,,3.0,5.0,2.0,1,2,1.0,1.0,7.2,1,Yes,Actively Seeking,13.0,37,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10528,Diploma,Electrical,2023,7.32,2.0,2.0,2.0,2.0,0,0,0.0,,6.4,2,Yes,Actively Seeking,18.0,43,Banking & Finance,Employed,454905.0
+SYNTHETIC,IG10529,MBA,Finance,2025,5.58,2.0,3.0,2.0,4.0,3,2,6.0,2.0,2.6,1,Yes,Actively Seeking,24.0,15,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10530,B.Sc,Statistics,2024,5.69,1.0,4.0,3.0,1.0,1,2,3.0,1.0,6.0,3,Yes,Actively Seeking,18.0,28,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10531,BA,Economics,2025,5.61,0.0,1.0,3.0,5.0,1,1,5.0,4.0,8.0,4,Yes,Actively Seeking,21.0,19,Education,Employed,251107.0
+SYNTHETIC,IG10532,BA,Psychology,2024,7.77,2.0,3.0,2.0,5.0,2,0,0.0,3.0,5.0,0,Yes,Not Seeking,0.0,26,Manufacturing,Not Seeking,
+SYNTHETIC,IG10533,B.Sc,Computer Science,2026,9.57,0.0,1.0,2.0,4.0,3,0,0.0,2.0,,3,No,Actively Seeking,17.0,4,Healthcare,Employed,233240.0
+SYNTHETIC,IG10534,BBA,Marketing,2022,8.77,0.0,1.0,4.0,1.0,0,3,3.0,2.0,,0,No,Actively Seeking,20.0,52,Manufacturing,Employed,342849.0
+SYNTHETIC,IG10535,B.Tech,Civil,2024,5.02,1.0,4.0,2.0,3.0,2,1,2.0,1.0,6.0,0,Yes,Not Seeking,2.0,28,IT Services,Not Seeking,
+SYNTHETIC,IG10536,B.Tech,IT,2025,8.83,0.0,3.0,4.0,,0,1,4.0,0.0,7.8,2,No,Actively Seeking,15.0,20,Media & Entertainment,Employed,329258.0
+SYNTHETIC,IG10537,B.Com,Taxation,2026,,1.0,4.0,3.0,2.0,2,1,2.0,0.0,7.5,1,Yes,Actively Seeking,12.0,1,Banking & Finance,Employed,377489.0
+SYNTHETIC,IG10538,B.Tech,Mechanical,2024,5.42,1.0,2.0,5.0,2.0,3,3,4.0,0.0,7.0,2,Yes,Actively Seeking,12.0,34,Media & Entertainment,Employed,309768.0
+SYNTHETIC,IG10539,B.Tech,Civil,2025,6.85,2.0,2.0,2.0,3.0,3,2,5.0,0.0,8.0,2,Yes,Not Seeking,3.0,20,Consulting,Not Seeking,
+SYNTHETIC,IG10540,MCA,Computer Applications,2021,8.46,0.0,3.0,5.0,5.0,0,2,3.0,2.0,6.6,0,No,Actively Seeking,24.0,60,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10541,Diploma,Mechanical,2022,7.83,1.0,1.0,3.0,1.0,3,1,5.0,4.0,3.5,3,Yes,Actively Seeking,13.0,54,Education,Employed,314962.0
+SYNTHETIC,IG10542,BBA,HR,2021,5.69,,5.0,1.0,3.0,3,0,0.0,2.0,5.7,1,No,Actively Seeking,15.0,60,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10543,MCA,Data Analytics,2025,7.9,0.0,2.0,,2.0,4,1,6.0,2.0,3.2,4,No,Further Study,2.0,13,Software & Product,Further Study,
+SYNTHETIC,IG10544,Diploma,Computer Engineering,2023,4.74,1.0,,2.0,3.0,2,1,2.0,1.0,7.4,3,Yes,Not Seeking,2.0,44,Manufacturing,Not Seeking,
+SYNTHETIC,IG10545,B.Tech,Civil,2025,6.94,0.0,1.0,1.0,1.0,2,0,0.0,2.0,7.8,4,Yes,Actively Seeking,12.0,14,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10546,B.Com,Accounting,2021,8.51,0.0,4.0,3.0,5.0,0,1,4.0,0.0,7.9,2,Yes,Actively Seeking,14.0,60,IT Services,Employed,355896.0
+SYNTHETIC,IG10547,B.Sc,Physics,2026,7.22,0.0,2.0,4.0,3.0,3,0,0.0,1.0,7.1,1,No,Actively Seeking,20.0,3,Education,Employed,234431.0
+SYNTHETIC,IG10548,B.Tech,Electronics,2026,6.63,2.0,2.0,2.0,5.0,3,0,0.0,1.0,7.9,3,Yes,Actively Seeking,22.0,3,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10549,MBA,HR,2022,8.22,0.0,3.0,4.0,1.0,1,3,2.0,0.0,3.6,1,Yes,Actively Seeking,17.0,56,Software & Product,Employed,438854.0
+SYNTHETIC,IG10550,B.Com,Commerce,2021,8.32,0.0,1.0,1.0,3.0,2,0,0.0,0.0,6.1,1,Yes,Not Seeking,3.0,60,Education,Not Seeking,
+SYNTHETIC,IG10551,B.Com,Accounting,2021,8.71,0.0,1.0,1.0,4.0,4,0,0.0,1.0,3.9,1,No,Actively Seeking,26.0,60,IT Services,Employed,339900.0
+SYNTHETIC,IG10552,B.Tech,Electronics,2026,8.21,1.0,4.0,4.0,4.0,3,1,5.0,3.0,5.7,1,No,Not Seeking,1.0,10,IT Services,Not Seeking,
+SYNTHETIC,IG10553,B.Tech,Civil,2023,8.44,0.0,2.0,1.0,1.0,1,1,3.0,0.0,9.0,4,Yes,Actively Seeking,14.0,43,IT Services,Employed,481563.0
+SYNTHETIC,IG10554,BCA,Software Development,2025,8.04,0.0,3.0,2.0,4.0,4,2,3.0,2.0,8.2,0,Yes,Not Seeking,1.0,15,Healthcare,Not Seeking,
+SYNTHETIC,IG10555,B.Tech,IT,2024,7.51,0.0,4.0,3.0,1.0,1,1,4.0,2.0,7.4,0,Yes,Actively Seeking,23.0,25,Media & Entertainment,Employed,277344.0
+SYNTHETIC,IG10556,B.Tech,Civil,2026,7.3,2.0,4.0,1.0,3.0,0,1,5.0,0.0,6.0,2,Yes,Actively Seeking,30.0,5,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10557,B.Sc,Computer Science,2024,6.93,0.0,4.0,5.0,1.0,1,1,2.0,4.0,4.6,5,Yes,Not Seeking,2.0,32,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10558,B.Com,,2024,5.81,1.0,5.0,3.0,1.0,2,2,1.0,0.0,6.6,2,No,Actively Seeking,19.0,24,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10559,BBA,Finance,2026,6.1,2.0,4.0,2.0,4.0,0,0,0.0,3.0,8.2,5,,Not Seeking,4.0,3,Manufacturing,Not Seeking,
+SYNTHETIC,IG10560,B.Com,Finance,2022,6.88,1.0,2.0,5.0,4.0,1,2,3.0,1.0,7.0,4,,Actively Seeking,26.0,59,IT Services,Employed,388468.0
+SYNTHETIC,IG10561,B.Tech,Civil,2026,7.48,1.0,2.0,3.0,5.0,6,1,5.0,1.0,3.6,3,Yes,Further Study,2.0,1,Telecommunications,Further Study,
+SYNTHETIC,IG10562,B.Tech,Electronics,2021,8.86,0.0,5.0,4.0,4.0,4,0,0.0,1.0,6.5,0,Yes,Not Seeking,5.0,60,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10563,MCA,Data Analytics,2024,7.15,0.0,3.0,1.0,3.0,3,1,4.0,1.0,3.0,4,Yes,Actively Seeking,18.0,26,Manufacturing,Employed,287870.0
+SYNTHETIC,IG10564,BBA,Business Administration,2026,8.35,0.0,3.0,1.0,1.0,1,1,3.0,1.0,7.7,1,No,Actively Seeking,12.0,6,IT Services,Employed,327509.0
+SYNTHETIC,IG10565,BBA,Finance,2025,8.44,0.0,,1.0,4.0,4,0,0.0,1.0,5.1,2,Yes,Actively Seeking,12.0,21,,Employed,338752.0
+SYNTHETIC,IG10566,BA,Psychology,2025,6.93,0.0,2.0,3.0,2.0,3,0,0.0,2.0,,2,Yes,Actively Seeking,18.0,23,IT Services,Employed,367941.0
+SYNTHETIC,IG10567,MBA,Marketing,2023,7.88,1.0,2.0,,1.0,0,0,0.0,2.0,7.7,1,Yes,Actively Seeking,14.0,43,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10568,B.Tech,IT,2024,6.92,0.0,1.0,5.0,4.0,4,2,6.0,5.0,7.3,7,No,Actively Seeking,18.0,26,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10569,B.Sc,Statistics,2024,8.72,2.0,1.0,3.0,3.0,7,1,5.0,2.0,6.7,1,No,Actively Seeking,20.0,24,Manufacturing,Employed,274734.0
+SYNTHETIC,IG10570,B.Com,Commerce,2025,7.93,0.0,4.0,,1.0,1,0,0.0,2.0,10.0,2,No,Actively Seeking,17.0,20,Consulting,Employed,537686.0
+SYNTHETIC,IG10571,B.Sc,Statistics,2024,5.83,1.0,3.0,4.0,3.0,6,0,0.0,3.0,7.4,1,No,Actively Seeking,18.0,30,Retail & E-commerce,Employed,292904.0
+SYNTHETIC,IG10572,MCA,Computer Applications,2024,7.39,0.0,2.0,,4.0,2,1,3.0,2.0,5.2,5,No,Further Study,2.0,33,Retail & E-commerce,Further Study,
+SYNTHETIC,IG10573,B.Com,Commerce,2023,9.1,1.0,2.0,3.0,3.0,2,3,6.0,1.0,7.2,4,No,Not Seeking,0.0,47,Software & Product,Not Seeking,
+SYNTHETIC,IG10574,MBA,Business Analytics,2023,6.99,0.0,4.0,,4.0,1,0,0.0,2.0,5.8,1,Yes,Actively Seeking,25.0,45,Banking & Finance,Employed,386179.0
+SYNTHETIC,IG10575,MCA,Computer Applications,2024,7.71,1.0,1.0,3.0,3.0,3,0,0.0,2.0,8.5,4,No,Actively Seeking,25.0,30,Education,Employed,249693.0
+SYNTHETIC,IG10576,B.Com,Finance,2022,7.83,1.0,4.0,,2.0,4,3,2.0,4.0,6.8,2,No,Actively Seeking,16.0,56,Healthcare,Employed,324490.0
+SYNTHETIC,IG10577,BCA,Software Development,2026,6.01,0.0,5.0,3.0,2.0,1,3,1.0,2.0,6.9,3,Yes,Actively Seeking,12.0,7,Retail & E-commerce,Employed,
+SYNTHETIC,IG10578,BBA,HR,2025,7.79,0.0,3.0,1.0,2.0,1,0,0.0,1.0,3.8,3,Yes,Actively Seeking,21.0,14,Healthcare,Employed,231374.0
+SYNTHETIC,IG10579,MCA,Computer Applications,2022,5.6,0.0,3.0,1.0,5.0,2,0,0.0,4.0,6.4,2,No,Not Seeking,1.0,51,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10580,B.Sc,Physics,2025,6.48,0.0,3.0,5.0,2.0,1,2,6.0,2.0,6.2,0,Yes,Actively Seeking,15.0,13,IT Services,Employed,382002.0
+SYNTHETIC,IG10581,B.Com,Commerce,2026,8.44,1.0,1.0,3.0,4.0,2,0,0.0,2.0,4.6,3,Yes,Actively Seeking,14.0,4,Banking & Finance,Employed,255398.0
+SYNTHETIC,IG10582,B.Com,Accounting,2023,7.61,1.0,4.0,2.0,2.0,4,1,5.0,1.0,5.9,2,Yes,Actively Seeking,15.0,38,Media & Entertainment,Employed,368040.0
+SYNTHETIC,IG10583,B.Tech,Civil,2022,6.85,0.0,2.0,2.0,3.0,1,0,0.0,2.0,,1,Yes,Actively Seeking,15.0,58,IT Services,Employed,351435.0
+SYNTHETIC,IG10584,B.Sc,Biotechnology,2021,7.71,1.0,3.0,1.0,4.0,4,0,0.0,2.0,6.3,3,Yes,Actively Seeking,17.0,60,IT Services,Employed,241602.0
+SYNTHETIC,IG10585,BCA,Networking,2021,7.13,1.0,1.0,5.0,3.0,2,2,6.0,1.0,3.9,3,Yes,Actively Seeking,7.0,60,Retail & E-commerce,Employed,215798.0
+SYNTHETIC,IG10586,BBA,Finance,2025,7.21,1.0,5.0,1.0,4.0,3,0,0.0,2.0,5.8,2,Yes,Further Study,2.0,16,IT Services,Further Study,
+SYNTHETIC,IG10587,B.Tech,Mechanical,2026,7.96,1.0,2.0,2.0,5.0,4,0,0.0,5.0,5.5,1,Yes,Actively Seeking,,0,Education,Employed,306554.0
+SYNTHETIC,IG10588,B.Sc,Statistics,2021,,1.0,,3.0,5.0,4,0,0.0,2.0,6.6,2,Yes,Actively Seeking,21.0,60,Retail & E-commerce,Employed,190134.0
+SYNTHETIC,IG10589,B.Tech,Civil,2025,7.25,3.0,4.0,,,2,0,0.0,5.0,6.4,3,Yes,Actively Seeking,21.0,12,Education,Employed,275918.0
+SYNTHETIC,IG10590,B.Tech,Electronics,2021,6.84,0.0,5.0,1.0,1.0,5,0,0.0,2.0,5.6,1,Yes,Actively Seeking,11.0,60,Government,Employed,380402.0
+SYNTHETIC,IG10591,BCA,Software Development,2025,5.38,1.0,3.0,2.0,4.0,1,3,2.0,0.0,5.5,2,Yes,Actively Seeking,21.0,13,Telecommunications,Employed,335003.0
+SYNTHETIC,IG10592,B.Com,Commerce,2025,6.14,0.0,1.0,4.0,4.0,4,0,0.0,2.0,6.4,2,No,Actively Seeking,14.0,17,Education,Seeking Unemployed,
+SYNTHETIC,IG10593,B.Sc,Computer Science,2024,9.0,0.0,5.0,2.0,3.0,5,3,4.0,1.0,7.9,0,Yes,Actively Seeking,15.0,32,Logistics,Employed,
+SYNTHETIC,IG10594,BBA,HR,2021,7.64,0.0,2.0,,2.0,4,0,0.0,2.0,6.8,3,No,Actively Seeking,17.0,60,Software & Product,Employed,410993.0
+SYNTHETIC,IG10595,B.Tech,Mechanical,2025,5.68,0.0,2.0,2.0,1.0,3,1,,1.0,8.7,3,No,Actively Seeking,18.0,21,Software & Product,Employed,464237.0
+SYNTHETIC,IG10596,B.Tech,Mechanical,2026,5.43,0.0,4.0,1.0,5.0,2,0,0.0,1.0,8.2,1,Yes,Actively Seeking,24.0,6,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10597,BA,English,2023,7.07,0.0,2.0,1.0,5.0,0,2,2.0,4.0,8.8,3,Yes,Actively Seeking,26.0,46,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10598,BBA,Marketing,2023,9.0,0.0,1.0,5.0,,2,0,0.0,2.0,8.6,1,Yes,Further Study,1.0,40,Software & Product,Further Study,
+SYNTHETIC,IG10599,Diploma,Electrical,2022,6.99,1.0,4.0,3.0,3.0,2,2,2.0,1.0,9.0,4,Yes,Actively Seeking,18.0,51,Banking & Finance,Employed,439075.0
+SYNTHETIC,IG10600,BBA,Finance,2025,8.7,0.0,,5.0,3.0,2,2,5.0,1.0,4.3,3,No,Further Study,1.0,12,Software & Product,Further Study,
+SYNTHETIC,IG10601,B.Com,Taxation,2025,7.6,0.0,5.0,4.0,1.0,2,0,0.0,0.0,7.4,4,No,Actively Seeking,25.0,14,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10602,MBA,Operations,2026,7.74,0.0,1.0,1.0,3.0,1,2,5.0,3.0,8.4,0,No,Actively Seeking,20.0,0,Banking & Finance,Employed,364896.0
+SYNTHETIC,IG10603,BCA,Networking,2025,5.66,2.0,5.0,2.0,5.0,2,0,0.0,0.0,8.7,3,No,Not Seeking,1.0,14,Media & Entertainment,Not Seeking,
+SYNTHETIC,IG10604,BA,Statistics,2026,8.28,0.0,4.0,4.0,2.0,3,0,0.0,0.0,5.0,2,No,Actively Seeking,14.0,11,Consulting,Employed,458921.0
+SYNTHETIC,IG10605,Diploma,Mechanical,2026,6.81,0.0,2.0,1.0,4.0,3,0,0.0,0.0,7.4,1,No,Actively Seeking,9.0,6,Education,Employed,246143.0
+SYNTHETIC,IG10606,MBA,Marketing,2023,8.19,0.0,3.0,5.0,5.0,0,2,1.0,1.0,6.4,1,Yes,Further Study,3.0,43,Education,Further Study,
+SYNTHETIC,IG10607,MCA,Software Development,2025,6.26,0.0,5.0,1.0,3.0,1,1,6.0,1.0,9.4,0,Yes,Actively Seeking,24.0,16,IT Services,Employed,408410.0
+SYNTHETIC,IG10608,B.Tech,Electronics,2023,7.4,0.0,1.0,4.0,1.0,3,3,5.0,1.0,,1,Yes,Further Study,2.0,43,Education,Further Study,
+SYNTHETIC,IG10609,MBA,Operations,2024,7.6,0.0,5.0,5.0,2.0,4,1,3.0,0.0,5.0,1,Yes,Actively Seeking,15.0,30,Manufacturing,Employed,338299.0
+SYNTHETIC,IG10610,B.Com,Taxation,2026,7.02,1.0,3.0,3.0,1.0,3,0,,2.0,3.2,0,Yes,Not Seeking,3.0,10,Consulting,Not Seeking,
+SYNTHETIC,IG10611,BBA,Marketing,2025,7.67,0.0,5.0,5.0,2.0,2,1,3.0,1.0,6.5,0,Yes,Actively Seeking,18.0,21,Banking & Finance,Employed,343606.0
+SYNTHETIC,IG10612,BA,Psychology,2026,6.89,0.0,2.0,5.0,4.0,1,0,0.0,2.0,10.0,2,No,Actively Seeking,17.0,6,Media & Entertainment,Employed,229155.0
+SYNTHETIC,IG10613,Diploma,Computer Engineering,2024,6.45,0.0,4.0,4.0,2.0,1,0,0.0,1.0,6.2,4,Yes,Further Study,2.0,33,Telecommunications,Further Study,
+SYNTHETIC,IG10614,Diploma,Mechanical,2025,9.05,0.0,5.0,4.0,3.0,2,4,2.0,3.0,6.5,4,No,Actively Seeking,18.0,19,IT Services,Employed,435687.0
+SYNTHETIC,IG10615,B.Sc,Physics,2024,8.41,0.0,2.0,2.0,5.0,3,0,0.0,0.0,7.2,3,Yes,Actively Seeking,13.0,35,Government,Employed,344842.0
+SYNTHETIC,IG10616,MBA,HR,2022,6.33,0.0,1.0,2.0,2.0,3,2,4.0,4.0,6.1,1,Yes,Not Seeking,2.0,54,Software & Product,Not Seeking,
+SYNTHETIC,IG10617,MBA,HR,2023,,0.0,2.0,5.0,5.0,2,1,3.0,5.0,6.9,4,No,Not Seeking,2.0,46,Media & Entertainment,Not Seeking,
+SYNTHETIC,IG10618,B.Sc,Mathematics,2025,6.35,2.0,3.0,2.0,2.0,3,0,0.0,2.0,7.0,1,Yes,Actively Seeking,15.0,14,Manufacturing,Employed,344153.0
+SYNTHETIC,IG10619,B.Tech,Electronics,2021,5.84,0.0,4.0,3.0,4.0,2,0,0.0,2.0,,4,No,Actively Seeking,25.0,60,Banking & Finance,Employed,392667.0
+SYNTHETIC,IG10620,B.Tech,Mechanical,2026,8.39,1.0,3.0,3.0,1.0,3,1,6.0,0.0,6.1,4,No,Further Study,3.0,3,Banking & Finance,Further Study,
+SYNTHETIC,IG10621,MBA,Marketing,2022,5.24,0.0,5.0,2.0,2.0,2,3,5.0,3.0,7.6,0,Yes,Actively Seeking,27.0,57,Healthcare,Employed,269437.0
+SYNTHETIC,IG10622,B.Com,Accounting,2023,8.27,0.0,3.0,2.0,5.0,1,0,0.0,1.0,7.9,4,Yes,Actively Seeking,18.0,46,Telecommunications,Seeking Unemployed,
+SYNTHETIC,IG10623,Diploma,Electrical,2025,6.91,0.0,4.0,,3.0,2,1,5.0,1.0,8.5,2,Yes,Actively Seeking,19.0,16,Consulting,Employed,459682.0
+SYNTHETIC,IG10624,B.Com,Accounting,2022,6.96,1.0,5.0,,3.0,3,1,3.0,,6.9,1,Yes,Actively Seeking,17.0,53,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10625,Diploma,Electrical,2026,7.67,0.0,5.0,5.0,3.0,3,2,2.0,3.0,6.9,0,No,Further Study,1.0,5,Telecommunications,Further Study,
+SYNTHETIC,IG10626,B.Com,Commerce,2025,7.87,0.0,2.0,1.0,2.0,1,0,0.0,1.0,7.6,1,No,Actively Seeking,17.0,14,Education,Employed,338242.0
+SYNTHETIC,IG10627,MBA,Finance,2021,,0.0,2.0,2.0,5.0,1,0,0.0,3.0,5.3,5,Yes,Not Seeking,2.0,60,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10628,B.Tech,Mechanical,2025,8.03,0.0,4.0,5.0,2.0,1,2,4.0,2.0,5.2,3,No,Actively Seeking,19.0,21,,Seeking Unemployed,
+SYNTHETIC,IG10629,BBA,Business Administration,2025,7.33,1.0,3.0,3.0,1.0,0,1,4.0,2.0,6.1,1,No,Actively Seeking,20.0,21,Consulting,Employed,477797.0
+SYNTHETIC,IG10630,MBA,Business Analytics,2025,5.76,0.0,3.0,4.0,5.0,0,1,1.0,1.0,4.1,4,Yes,Actively Seeking,15.0,13,Manufacturing,Employed,318817.0
+SYNTHETIC,IG10631,BCA,Networking,2026,7.0,0.0,4.0,,1.0,0,1,4.0,0.0,7.0,1,Yes,Not Seeking,3.0,4,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10632,MCA,Computer Applications,2025,8.79,1.0,,2.0,5.0,1,0,0.0,3.0,8.1,2,No,Actively Seeking,25.0,19,Manufacturing,Employed,420584.0
+SYNTHETIC,IG10633,B.Tech,Electronics,2025,9.13,0.0,5.0,4.0,,1,2,3.0,3.0,5.1,1,No,Actively Seeking,13.0,19,Telecommunications,Employed,221081.0
+SYNTHETIC,IG10634,B.Sc,Computer Science,2024,8.02,0.0,2.0,2.0,1.0,2,3,2.0,3.0,7.0,5,Yes,Actively Seeking,8.0,32,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10635,B.Tech,Computer Science,2025,5.83,3.0,4.0,4.0,2.0,3,1,6.0,2.0,5.2,1,Yes,Actively Seeking,27.0,20,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10636,B.Tech,Civil,2026,7.76,0.0,2.0,1.0,4.0,2,0,0.0,0.0,4.6,1,Yes,Actively Seeking,15.0,3,Banking & Finance,Employed,294572.0
+SYNTHETIC,IG10637,BA,Statistics,2025,8.18,0.0,5.0,4.0,3.0,3,0,0.0,,9.8,4,No,Actively Seeking,19.0,17,IT Services,Employed,323215.0
+SYNTHETIC,IG10638,BA,Economics,2025,8.03,0.0,1.0,1.0,1.0,3,0,0.0,0.0,4.6,2,No,Actively Seeking,16.0,14,Software & Product,Employed,682370.0
+SYNTHETIC,IG10639,MBA,Marketing,2024,8.1,1.0,4.0,5.0,2.0,5,3,3.0,1.0,4.1,2,Yes,Actively Seeking,19.0,32,Retail & E-commerce,Employed,362227.0
+SYNTHETIC,IG10640,MCA,Computer Applications,2025,7.62,0.0,1.0,4.0,2.0,3,2,4.0,0.0,6.7,2,No,Actively Seeking,25.0,17,Software & Product,Employed,323656.0
+SYNTHETIC,IG10641,MBA,Marketing,2026,7.12,1.0,5.0,1.0,4.0,0,1,4.0,0.0,6.8,3,Yes,Actively Seeking,16.0,4,,Seeking Unemployed,
+SYNTHETIC,IG10642,MBA,Marketing,2022,6.5,0.0,5.0,1.0,5.0,2,0,0.0,0.0,7.4,3,No,Not Seeking,2.0,57,Logistics,Not Seeking,
+SYNTHETIC,IG10643,B.Tech,IT,2023,5.02,0.0,5.0,1.0,2.0,3,1,1.0,2.0,9.7,3,No,Not Seeking,1.0,47,Software & Product,Not Seeking,
+SYNTHETIC,IG10644,B.Tech,Electronics,2025,7.59,2.0,4.0,5.0,5.0,2,0,0.0,2.0,5.0,6,Yes,Actively Seeking,20.0,22,Banking & Finance,Employed,352559.0
+SYNTHETIC,IG10645,BBA,Business Administration,2024,7.41,4.0,3.0,,3.0,4,1,6.0,1.0,5.3,0,Yes,Actively Seeking,11.0,25,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10646,MCA,Data Analytics,2025,7.84,1.0,2.0,,1.0,1,4,4.0,1.0,,4,Yes,Actively Seeking,20.0,21,Retail & E-commerce,Employed,212627.0
+SYNTHETIC,IG10647,B.Tech,Mechanical,2021,5.66,1.0,5.0,,2.0,0,1,3.0,0.0,7.9,2,No,Actively Seeking,23.0,60,Education,Employed,257686.0
+SYNTHETIC,IG10648,B.Com,Taxation,2024,7.94,2.0,3.0,1.0,5.0,1,0,0.0,3.0,7.7,3,,Actively Seeking,25.0,25,Healthcare,Employed,359520.0
+SYNTHETIC,IG10649,BA,Economics,2025,9.56,1.0,5.0,2.0,5.0,1,2,5.0,2.0,5.3,1,Yes,Actively Seeking,14.0,16,Consulting,Employed,510150.0
+SYNTHETIC,IG10650,B.Tech,Mechanical,2025,7.29,0.0,4.0,5.0,4.0,0,2,6.0,2.0,8.2,1,No,Actively Seeking,18.0,14,Consulting,Employed,444764.0
+SYNTHETIC,IG10651,B.Sc,Biotechnology,2025,7.13,0.0,4.0,3.0,2.0,1,0,0.0,1.0,7.7,3,No,Actively Seeking,22.0,15,Education,Employed,235688.0
+SYNTHETIC,IG10652,BCA,Computer Applications,2025,7.56,1.0,2.0,2.0,4.0,2,0,0.0,1.0,6.6,3,Yes,Actively Seeking,18.0,19,Government,Employed,411185.0
+SYNTHETIC,IG10653,BA,Statistics,2025,9.54,0.0,3.0,1.0,4.0,3,0,0.0,0.0,5.3,3,Yes,Actively Seeking,23.0,16,Media & Entertainment,Employed,333593.0
+SYNTHETIC,IG10654,B.Tech,IT,2026,6.02,1.0,3.0,2.0,4.0,1,1,6.0,2.0,6.5,3,Yes,Actively Seeking,18.0,8,Manufacturing,Employed,470086.0
+SYNTHETIC,IG10655,MCA,Data Analytics,2025,7.43,0.0,4.0,2.0,3.0,3,0,0.0,6.0,9.1,2,Yes,Actively Seeking,20.0,21,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10656,B.Sc,Physics,2025,6.28,2.0,4.0,,3.0,2,0,0.0,1.0,4.4,1,No,Actively Seeking,29.0,12,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10657,MCA,Data Analytics,2025,6.57,2.0,1.0,4.0,5.0,1,2,6.0,0.0,4.9,2,No,Further Study,4.0,21,Government,Further Study,
+SYNTHETIC,IG10658,B.Sc,Computer Science,2022,7.14,0.0,2.0,4.0,5.0,1,0,0.0,1.0,5.2,4,Yes,Actively Seeking,18.0,49,Healthcare,Employed,221783.0
+SYNTHETIC,IG10659,BBA,Marketing,2023,8.75,0.0,1.0,5.0,3.0,3,0,0.0,3.0,5.6,2,Yes,Actively Seeking,25.0,36,Retail & E-commerce,Employed,404864.0
+SYNTHETIC,IG10660,B.Sc,Mathematics,2025,9.27,1.0,3.0,2.0,2.0,1,0,0.0,2.0,6.3,2,Yes,Not Seeking,4.0,13,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10661,B.Tech,IT,2026,7.72,1.0,4.0,2.0,3.0,4,1,1.0,0.0,,0,Yes,Actively Seeking,15.0,0,Education,Employed,273960.0
+SYNTHETIC,IG10662,BCA,Computer Applications,2025,6.77,0.0,2.0,5.0,3.0,1,0,0.0,2.0,7.1,0,Yes,Actively Seeking,20.0,16,Consulting,Employed,495791.0
+SYNTHETIC,IG10663,B.Tech,IT,2022,10.0,2.0,4.0,2.0,4.0,1,3,5.0,1.0,6.4,3,No,Actively Seeking,12.0,58,Telecommunications,Employed,364257.0
+SYNTHETIC,IG10664,B.Tech,Computer Science,2025,6.71,0.0,1.0,4.0,2.0,3,0,0.0,2.0,6.8,2,No,Actively Seeking,18.0,20,IT Services,Employed,471212.0
+SYNTHETIC,IG10665,B.Sc,Statistics,2023,6.54,0.0,5.0,4.0,1.0,1,1,1.0,2.0,7.4,0,,Actively Seeking,19.0,41,IT Services,Employed,386110.0
+SYNTHETIC,IG10666,BA,Psychology,2025,5.16,0.0,4.0,5.0,5.0,1,2,,1.0,3.4,1,Yes,Actively Seeking,19.0,23,Banking & Finance,Employed,334336.0
+SYNTHETIC,IG10667,MBA,Business Analytics,2026,8.81,0.0,4.0,2.0,5.0,2,0,0.0,0.0,8.1,4,Yes,Not Seeking,4.0,5,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10668,Diploma,Mechanical,2025,8.31,0.0,4.0,,1.0,1,1,6.0,1.0,4.9,3,No,Actively Seeking,17.0,13,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10669,B.Sc,Computer Science,2025,9.98,1.0,2.0,1.0,2.0,0,0,,2.0,5.5,4,Yes,Actively Seeking,22.0,12,IT Services,Employed,395649.0
+SYNTHETIC,IG10670,B.Sc,Computer Science,2024,5.6,0.0,5.0,4.0,3.0,1,0,0.0,3.0,,1,Yes,Actively Seeking,18.0,30,Retail & E-commerce,Employed,374367.0
+SYNTHETIC,IG10671,B.Tech,,2024,8.88,0.0,4.0,1.0,4.0,1,2,2.0,2.0,,2,No,Actively Seeking,17.0,26,Healthcare,Employed,300014.0
+SYNTHETIC,IG10672,BBA,Marketing,2026,7.28,1.0,1.0,,4.0,3,0,0.0,0.0,7.1,4,No,Actively Seeking,17.0,4,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10673,Diploma,Computer Engineering,2025,8.13,0.0,5.0,2.0,2.0,0,2,5.0,0.0,6.5,2,No,Actively Seeking,21.0,15,Education,Employed,141362.0
+SYNTHETIC,IG10674,BA,Statistics,2024,5.31,0.0,4.0,3.0,2.0,1,0,0.0,1.0,5.8,2,Yes,Actively Seeking,22.0,28,Consulting,Employed,409380.0
+SYNTHETIC,IG10675,BBA,Finance,2024,8.89,2.0,2.0,1.0,3.0,1,3,6.0,3.0,8.9,5,No,Actively Seeking,15.0,35,Banking & Finance,Employed,398412.0
+SYNTHETIC,IG10676,B.Sc,,2021,8.1,0.0,5.0,4.0,2.0,1,0,0.0,0.0,7.5,1,Yes,Actively Seeking,21.0,60,Software & Product,Employed,514860.0
+SYNTHETIC,IG10677,BCA,Computer Applications,2022,7.16,0.0,2.0,3.0,,2,1,2.0,2.0,6.8,1,Yes,Not Seeking,2.0,49,Manufacturing,Not Seeking,
+SYNTHETIC,IG10678,B.Com,Taxation,2023,7.94,2.0,4.0,4.0,2.0,0,1,4.0,1.0,7.5,2,Yes,Actively Seeking,15.0,39,Banking & Finance,Employed,
+SYNTHETIC,IG10679,B.Tech,IT,2024,6.32,0.0,4.0,2.0,1.0,1,3,6.0,,5.1,6,No,Actively Seeking,17.0,32,Software & Product,Employed,671353.0
+SYNTHETIC,IG10680,B.Sc,Physics,2026,6.53,2.0,5.0,1.0,4.0,0,1,5.0,0.0,10.0,0,Yes,Actively Seeking,20.0,3,Media & Entertainment,Employed,138604.0
+SYNTHETIC,IG10681,B.Tech,Electronics,2024,,0.0,3.0,3.0,,1,0,0.0,2.0,,3,No,Not Seeking,3.0,26,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10682,B.Tech,Civil,2023,5.07,0.0,5.0,4.0,2.0,0,0,0.0,3.0,6.5,4,No,Actively Seeking,24.0,44,IT Services,Employed,367443.0
+SYNTHETIC,IG10683,B.Tech,IT,2022,8.19,2.0,2.0,4.0,3.0,2,2,6.0,1.0,5.8,0,No,Actively Seeking,15.0,55,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10684,B.Com,Accounting,2024,8.57,1.0,,2.0,3.0,4,0,0.0,2.0,5.7,1,Yes,Further Study,0.0,31,Software & Product,Further Study,
+SYNTHETIC,IG10685,BBA,Marketing,2026,6.39,0.0,2.0,4.0,1.0,2,0,0.0,0.0,5.5,0,No,Actively Seeking,21.0,7,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10686,B.Sc,Mathematics,2024,7.6,0.0,,3.0,3.0,1,0,0.0,,5.0,5,Yes,Actively Seeking,23.0,31,,Employed,368552.0
+SYNTHETIC,IG10687,B.Com,Accounting,2026,6.89,2.0,,2.0,3.0,5,1,6.0,0.0,8.3,0,Yes,Actively Seeking,17.0,6,IT Services,Employed,525912.0
+SYNTHETIC,IG10688,BCA,Computer Applications,2026,7.58,0.0,4.0,1.0,5.0,6,2,6.0,1.0,4.3,2,Yes,Actively Seeking,19.0,6,Banking & Finance,Employed,388761.0
+SYNTHETIC,IG10689,MBA,Marketing,2022,6.48,2.0,1.0,2.0,2.0,1,0,0.0,3.0,8.0,3,No,Actively Seeking,15.0,57,Healthcare,Seeking Unemployed,
+SYNTHETIC,IG10690,B.Com,Finance,2025,6.18,0.0,3.0,1.0,4.0,1,2,1.0,2.0,7.4,1,No,Further Study,1.0,16,Software & Product,Further Study,
+SYNTHETIC,IG10691,B.Sc,Mathematics,2026,8.41,2.0,,4.0,2.0,2,1,1.0,2.0,5.7,4,No,Actively Seeking,14.0,3,IT Services,Employed,395293.0
+SYNTHETIC,IG10692,BCA,Software Development,2024,7.13,3.0,,1.0,1.0,0,3,3.0,1.0,7.2,0,Yes,Actively Seeking,14.0,26,Software & Product,Employed,534301.0
+SYNTHETIC,IG10693,B.Tech,Mechanical,2021,9.53,0.0,2.0,1.0,2.0,1,0,0.0,1.0,6.0,1,Yes,Actively Seeking,13.0,60,Software & Product,Employed,530802.0
+SYNTHETIC,IG10694,B.Sc,Mathematics,2026,7.25,0.0,5.0,1.0,5.0,0,1,6.0,3.0,4.4,0,Yes,Actively Seeking,15.0,0,Healthcare,Employed,416355.0
+SYNTHETIC,IG10695,BCA,Networking,2026,6.14,2.0,5.0,2.0,2.0,2,3,6.0,2.0,4.4,2,No,Actively Seeking,,2,Software & Product,Employed,392826.0
+SYNTHETIC,IG10696,B.Com,Taxation,2025,8.61,0.0,1.0,1.0,5.0,3,4,2.0,0.0,7.4,0,No,Further Study,2.0,13,Healthcare,Further Study,
+SYNTHETIC,IG10697,MBA,Finance,2025,7.93,3.0,4.0,4.0,4.0,2,0,0.0,2.0,,0,No,Actively Seeking,18.0,16,Education,Employed,221835.0
+SYNTHETIC,IG10698,BBA,Marketing,2023,8.04,2.0,2.0,1.0,4.0,5,3,1.0,0.0,6.7,1,Yes,Further Study,1.0,38,Software & Product,Further Study,
+SYNTHETIC,IG10699,BA,Economics,2026,8.57,0.0,1.0,5.0,4.0,0,1,5.0,0.0,5.6,0,Yes,Actively Seeking,23.0,6,Retail & E-commerce,Employed,349775.0
+SYNTHETIC,IG10700,B.Sc,Mathematics,2024,6.45,1.0,2.0,3.0,3.0,0,1,3.0,0.0,6.0,2,Yes,Actively Seeking,13.0,35,Manufacturing,Employed,327516.0
+SYNTHETIC,IG10701,B.Tech,,2021,7.05,1.0,3.0,1.0,4.0,1,3,1.0,2.0,5.7,1,Yes,Actively Seeking,24.0,60,Manufacturing,Employed,290683.0
+SYNTHETIC,IG10702,B.Sc,Computer Science,2025,7.0,1.0,5.0,3.0,1.0,1,1,3.0,1.0,3.3,1,Yes,Not Seeking,2.0,23,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10703,B.Tech,Computer Science,2026,5.72,1.0,4.0,1.0,4.0,1,0,0.0,3.0,6.4,4,Yes,Actively Seeking,17.0,3,Software & Product,Employed,511928.0
+SYNTHETIC,IG10704,MCA,Software Development,2026,6.9,1.0,2.0,5.0,4.0,1,1,6.0,1.0,7.2,2,Yes,Actively Seeking,22.0,9,Healthcare,Employed,360319.0
+SYNTHETIC,IG10705,B.Sc,Statistics,2023,8.74,2.0,2.0,3.0,1.0,3,2,1.0,1.0,6.4,0,Yes,Actively Seeking,22.0,37,Logistics,Employed,309881.0
+SYNTHETIC,IG10706,BBA,Marketing,2021,7.47,0.0,2.0,5.0,3.0,2,2,6.0,2.0,9.3,2,No,Actively Seeking,20.0,60,Banking & Finance,Employed,328827.0
+SYNTHETIC,IG10707,MBA,Business Analytics,2026,5.65,1.0,4.0,2.0,3.0,1,2,2.0,4.0,4.6,1,No,Actively Seeking,16.0,9,Manufacturing,Employed,326216.0
+SYNTHETIC,IG10708,MBA,Marketing,2026,5.41,0.0,3.0,1.0,,1,0,0.0,2.0,5.2,2,No,Further Study,0.0,8,Banking & Finance,Further Study,
+SYNTHETIC,IG10709,B.Com,Taxation,2025,9.11,0.0,1.0,2.0,1.0,1,2,1.0,2.0,6.5,0,Yes,Actively Seeking,13.0,23,Media & Entertainment,Employed,286822.0
+SYNTHETIC,IG10710,B.Com,Accounting,2025,7.1,2.0,1.0,3.0,1.0,2,1,6.0,4.0,6.7,3,No,Actively Seeking,12.0,19,Software & Product,Employed,573816.0
+SYNTHETIC,IG10711,Diploma,Mechanical,2024,6.46,1.0,1.0,4.0,2.0,3,1,5.0,1.0,3.1,2,Yes,Actively Seeking,19.0,31,Education,Seeking Unemployed,
+SYNTHETIC,IG10712,BA,Statistics,2024,6.88,0.0,,3.0,2.0,2,2,4.0,5.0,7.3,2,Yes,Actively Seeking,22.0,31,Education,Employed,241634.0
+SYNTHETIC,IG10713,MCA,Computer Applications,2022,5.5,0.0,3.0,5.0,2.0,3,0,0.0,2.0,6.7,2,Yes,Actively Seeking,12.0,52,Retail & E-commerce,Employed,220251.0
+SYNTHETIC,IG10714,BCA,Networking,2022,8.84,0.0,3.0,2.0,4.0,1,1,6.0,0.0,2.7,3,Yes,Actively Seeking,15.0,50,Retail & E-commerce,Employed,344376.0
+SYNTHETIC,IG10715,MBA,Marketing,2023,6.75,0.0,4.0,2.0,3.0,1,2,1.0,0.0,6.1,0,No,Actively Seeking,24.0,46,,Employed,336208.0
+SYNTHETIC,IG10716,B.Tech,Electronics,2026,8.77,1.0,1.0,3.0,1.0,0,1,2.0,1.0,4.9,3,No,Actively Seeking,28.0,11,Retail & E-commerce,Employed,393409.0
+SYNTHETIC,IG10717,BBA,Finance,2022,7.26,1.0,1.0,1.0,1.0,3,0,0.0,1.0,5.5,2,Yes,Not Seeking,1.0,59,Education,Not Seeking,
+SYNTHETIC,IG10718,B.Tech,Mechanical,2023,,0.0,,4.0,4.0,1,3,3.0,5.0,4.0,1,No,Actively Seeking,17.0,45,IT Services,Employed,
+SYNTHETIC,IG10719,BA,Economics,2025,7.5,0.0,,1.0,5.0,2,1,3.0,0.0,7.0,1,Yes,Actively Seeking,22.0,14,Telecommunications,Employed,344580.0
+SYNTHETIC,IG10720,BCA,Networking,2023,8.18,1.0,4.0,4.0,,1,3,1.0,0.0,9.3,3,Yes,Actively Seeking,17.0,38,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10721,B.Com,Commerce,2022,8.03,0.0,,2.0,4.0,1,1,4.0,0.0,6.8,2,No,Actively Seeking,21.0,51,IT Services,Employed,341752.0
+SYNTHETIC,IG10722,B.Com,Taxation,2025,7.92,0.0,4.0,2.0,2.0,1,0,0.0,1.0,2.6,0,No,Actively Seeking,21.0,18,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10723,B.Tech,Electronics,2024,7.6,0.0,5.0,4.0,4.0,3,1,,2.0,6.8,6,No,Actively Seeking,15.0,26,Education,Employed,237336.0
+SYNTHETIC,IG10724,BCA,Software Development,2025,6.93,1.0,3.0,4.0,1.0,3,1,5.0,7.0,6.0,3,Yes,Actively Seeking,18.0,21,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10725,B.Tech,Electronics,2026,9.4,1.0,2.0,5.0,1.0,3,2,5.0,2.0,4.4,5,Yes,Actively Seeking,23.0,1,Manufacturing,Employed,204902.0
+SYNTHETIC,IG10726,B.Tech,Civil,2022,6.16,0.0,2.0,2.0,1.0,1,1,,0.0,6.9,1,Yes,Actively Seeking,15.0,58,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10727,B.Tech,Civil,2026,7.2,1.0,1.0,5.0,1.0,2,5,6.0,0.0,7.8,0,Yes,Further Study,2.0,5,IT Services,Further Study,
+SYNTHETIC,IG10728,B.Tech,Civil,2026,7.22,0.0,5.0,,2.0,1,1,4.0,1.0,5.2,3,Yes,Further Study,2.0,4,Software & Product,Further Study,
+SYNTHETIC,IG10729,B.Com,Commerce,2026,7.66,1.0,4.0,5.0,1.0,1,2,6.0,2.0,3.5,2,Yes,Actively Seeking,22.0,5,Government,Employed,321475.0
+SYNTHETIC,IG10730,B.Com,Taxation,2025,6.71,0.0,4.0,5.0,5.0,5,1,5.0,1.0,2.9,3,Yes,Actively Seeking,16.0,17,Retail & E-commerce,Employed,317854.0
+SYNTHETIC,IG10731,B.Sc,Mathematics,2025,7.56,0.0,2.0,4.0,4.0,3,0,0.0,1.0,5.2,2,Yes,Further Study,1.0,18,Telecommunications,Further Study,
+SYNTHETIC,IG10732,B.Tech,Electronics,2025,7.01,0.0,,2.0,4.0,1,1,1.0,1.0,6.0,3,No,Actively Seeking,20.0,15,IT Services,Employed,320419.0
+SYNTHETIC,IG10733,B.Tech,Mechanical,2025,5.38,1.0,2.0,4.0,1.0,0,0,,5.0,5.4,1,Yes,Actively Seeking,15.0,15,Media & Entertainment,Employed,237275.0
+SYNTHETIC,IG10734,B.Sc,Computer Science,2021,7.21,3.0,3.0,4.0,5.0,2,0,0.0,0.0,5.1,3,Yes,Actively Seeking,21.0,60,Telecommunications,Employed,460140.0
+SYNTHETIC,IG10735,B.Tech,Mechanical,2026,5.93,2.0,4.0,2.0,1.0,0,1,6.0,3.0,7.3,2,No,Further Study,1.0,1,Education,Further Study,
+SYNTHETIC,IG10736,BA,Economics,2025,5.21,0.0,5.0,5.0,5.0,1,1,5.0,0.0,7.1,6,No,Not Seeking,6.0,14,Manufacturing,Not Seeking,
+SYNTHETIC,IG10737,B.Tech,Electronics,2026,7.36,1.0,3.0,4.0,4.0,0,1,1.0,0.0,,3,Yes,Actively Seeking,17.0,5,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10738,B.Sc,Physics,2024,7.76,1.0,4.0,3.0,2.0,4,1,6.0,1.0,7.7,1,Yes,Actively Seeking,21.0,24,Manufacturing,Employed,471887.0
+SYNTHETIC,IG10739,B.Sc,Physics,2021,7.81,1.0,3.0,5.0,1.0,3,1,1.0,1.0,5.2,2,Yes,Actively Seeking,15.0,60,Consulting,Employed,414785.0
+SYNTHETIC,IG10740,B.Com,Finance,2024,7.85,1.0,3.0,1.0,4.0,1,1,2.0,0.0,4.4,5,No,Actively Seeking,21.0,28,Education,Employed,174075.0
+SYNTHETIC,IG10741,B.Tech,Electronics,2024,4.98,0.0,5.0,4.0,5.0,0,1,2.0,1.0,5.4,1,Yes,Actively Seeking,27.0,24,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10742,B.Tech,Electronics,2024,5.63,2.0,5.0,4.0,3.0,1,1,6.0,1.0,5.3,4,Yes,Actively Seeking,18.0,29,Banking & Finance,Employed,424011.0
+SYNTHETIC,IG10743,MCA,Software Development,2024,9.47,1.0,2.0,1.0,1.0,3,1,,2.0,2.8,3,No,Actively Seeking,22.0,31,Retail & E-commerce,Employed,162365.0
+SYNTHETIC,IG10744,B.Tech,Electronics,2023,6.0,1.0,5.0,3.0,3.0,3,0,0.0,1.0,5.4,3,No,Actively Seeking,13.0,45,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10745,B.Com,Taxation,2025,7.9,1.0,3.0,3.0,3.0,1,0,0.0,4.0,8.2,2,Yes,Actively Seeking,16.0,16,Education,Seeking Unemployed,
+SYNTHETIC,IG10746,B.Com,Commerce,2024,6.41,0.0,4.0,2.0,2.0,1,0,0.0,1.0,7.7,2,Yes,Actively Seeking,21.0,30,Logistics,Employed,196829.0
+SYNTHETIC,IG10747,B.Sc,Statistics,2026,7.29,1.0,3.0,5.0,5.0,1,2,1.0,1.0,7.2,2,Yes,Not Seeking,4.0,0,IT Services,Not Seeking,
+SYNTHETIC,IG10748,B.Com,Taxation,2022,6.47,0.0,4.0,4.0,2.0,3,1,3.0,1.0,6.5,3,Yes,Actively Seeking,22.0,51,IT Services,Employed,392760.0
+SYNTHETIC,IG10749,MBA,Business Analytics,2023,7.85,1.0,5.0,2.0,2.0,3,1,4.0,4.0,8.8,5,Yes,Actively Seeking,14.0,43,Software & Product,Employed,361700.0
+SYNTHETIC,IG10750,MCA,Computer Applications,2023,7.36,0.0,3.0,3.0,4.0,3,1,5.0,2.0,4.5,2,No,Actively Seeking,13.0,41,Consulting,Employed,392646.0
+SYNTHETIC,IG10751,B.Tech,Mechanical,2025,6.68,1.0,4.0,1.0,4.0,0,1,6.0,3.0,4.7,2,No,Further Study,1.0,23,,Further Study,
+SYNTHETIC,IG10752,B.Sc,Mathematics,2024,5.99,0.0,3.0,,,0,0,0.0,1.0,8.2,2,No,Further Study,1.0,33,Consulting,Further Study,
+SYNTHETIC,IG10753,B.Tech,Computer Science,2025,7.51,1.0,4.0,4.0,3.0,0,1,4.0,1.0,6.3,2,No,Actively Seeking,21.0,22,Telecommunications,Seeking Unemployed,
+SYNTHETIC,IG10754,B.Com,Taxation,2026,5.81,0.0,1.0,5.0,2.0,0,1,2.0,0.0,5.2,3,Yes,Actively Seeking,21.0,5,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10755,BA,Economics,2023,,1.0,4.0,2.0,2.0,1,0,0.0,2.0,7.2,1,Yes,Not Seeking,1.0,36,Software & Product,Not Seeking,
+SYNTHETIC,IG10756,B.Tech,Civil,2025,10.0,2.0,3.0,2.0,1.0,4,0,0.0,0.0,5.6,2,No,Actively Seeking,9.0,18,Manufacturing,Employed,208816.0
+SYNTHETIC,IG10757,B.Sc,Statistics,2021,8.75,1.0,3.0,,1.0,2,1,4.0,3.0,4.9,0,Yes,Actively Seeking,22.0,60,Banking & Finance,Employed,394827.0
+SYNTHETIC,IG10758,BCA,Networking,2023,8.03,1.0,2.0,3.0,3.0,4,1,6.0,1.0,4.8,2,Yes,Not Seeking,2.0,38,Education,Not Seeking,
+SYNTHETIC,IG10759,B.Tech,Mechanical,2024,7.1,1.0,4.0,1.0,3.0,0,0,0.0,3.0,6.8,1,Yes,Actively Seeking,14.0,35,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10760,B.Com,Taxation,2021,4.97,1.0,2.0,4.0,4.0,0,1,3.0,0.0,6.6,3,No,Further Study,2.0,60,Banking & Finance,Further Study,
+SYNTHETIC,IG10761,BA,Economics,2025,5.68,0.0,1.0,2.0,5.0,1,2,5.0,0.0,8.9,2,No,Actively Seeking,22.0,19,Education,Employed,324249.0
+SYNTHETIC,IG10762,B.Tech,Civil,2025,8.68,0.0,,1.0,3.0,1,2,5.0,2.0,5.8,1,Yes,Further Study,1.0,23,IT Services,Further Study,
+SYNTHETIC,IG10763,B.Tech,Computer Science,2025,6.29,2.0,3.0,3.0,1.0,3,1,2.0,3.0,5.8,2,Yes,Further Study,3.0,14,Logistics,Further Study,
+SYNTHETIC,IG10764,B.Tech,IT,2024,6.4,0.0,1.0,4.0,1.0,3,2,4.0,4.0,8.7,2,No,Actively Seeking,25.0,27,,Employed,311462.0
+SYNTHETIC,IG10765,BCA,Computer Applications,2025,7.01,0.0,2.0,3.0,2.0,2,2,2.0,0.0,8.0,1,Yes,Actively Seeking,11.0,21,Media & Entertainment,Employed,288761.0
+SYNTHETIC,IG10766,B.Tech,Electronics,2024,5.98,0.0,,4.0,2.0,2,1,5.0,2.0,6.5,0,Yes,Actively Seeking,25.0,28,IT Services,Employed,295385.0
+SYNTHETIC,IG10767,B.Tech,Mechanical,2021,5.79,3.0,2.0,2.0,1.0,2,0,0.0,3.0,3.6,3,No,Further Study,3.0,60,Telecommunications,Further Study,
+SYNTHETIC,IG10768,B.Tech,IT,2022,7.14,0.0,2.0,3.0,4.0,1,0,0.0,2.0,4.9,3,No,Actively Seeking,20.0,49,Healthcare,Employed,250777.0
+SYNTHETIC,IG10769,B.Tech,Civil,2025,6.17,1.0,3.0,4.0,2.0,2,1,6.0,0.0,4.5,3,Yes,Actively Seeking,19.0,20,IT Services,Employed,294155.0
+SYNTHETIC,IG10770,BBA,Finance,2026,6.35,1.0,1.0,3.0,4.0,2,1,1.0,2.0,6.4,5,Yes,Not Seeking,3.0,6,Software & Product,Not Seeking,
+SYNTHETIC,IG10771,B.Tech,Mechanical,2021,6.3,0.0,3.0,2.0,2.0,1,0,0.0,1.0,5.4,4,No,Actively Seeking,15.0,60,Banking & Finance,Employed,457432.0
+SYNTHETIC,IG10772,BBA,HR,2025,7.8,1.0,1.0,5.0,1.0,2,1,1.0,2.0,9.0,1,Yes,Actively Seeking,15.0,20,Consulting,Employed,289392.0
+SYNTHETIC,IG10773,BBA,Marketing,2025,6.93,1.0,5.0,1.0,1.0,4,1,3.0,0.0,3.6,1,No,Actively Seeking,14.0,17,IT Services,Employed,333717.0
+SYNTHETIC,IG10774,MCA,Software Development,2026,6.99,0.0,3.0,5.0,3.0,0,2,3.0,1.0,4.3,0,No,Further Study,5.0,8,Software & Product,Further Study,
+SYNTHETIC,IG10775,B.Tech,Civil,2025,7.89,0.0,2.0,4.0,3.0,1,0,0.0,1.0,6.7,3,No,Actively Seeking,12.0,17,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10776,MCA,Software Development,2025,7.04,0.0,3.0,1.0,3.0,1,0,0.0,0.0,7.2,0,,Further Study,3.0,22,Manufacturing,Further Study,
+SYNTHETIC,IG10777,BBA,Finance,2025,6.88,1.0,1.0,2.0,5.0,1,2,3.0,1.0,,2,Yes,Actively Seeking,21.0,18,Banking & Finance,Employed,425162.0
+SYNTHETIC,IG10778,B.Tech,IT,2026,7.74,2.0,2.0,2.0,4.0,2,0,0.0,2.0,3.3,1,Yes,Further Study,4.0,3,IT Services,Further Study,
+SYNTHETIC,IG10779,MBA,Marketing,2022,7.97,0.0,,5.0,4.0,2,1,1.0,0.0,5.9,2,Yes,Actively Seeking,17.0,58,Healthcare,Employed,360046.0
+SYNTHETIC,IG10780,MCA,Computer Applications,2026,7.03,0.0,,3.0,1.0,3,2,6.0,2.0,8.6,1,Yes,Actively Seeking,17.0,3,Software & Product,Employed,570405.0
+SYNTHETIC,IG10781,B.Tech,IT,2021,,1.0,5.0,2.0,3.0,1,1,2.0,5.0,9.5,2,Yes,Not Seeking,2.0,60,Manufacturing,Not Seeking,
+SYNTHETIC,IG10782,BCA,Computer Applications,2026,6.3,0.0,,5.0,4.0,2,1,3.0,1.0,,4,Yes,Not Seeking,3.0,11,Software & Product,Not Seeking,
+SYNTHETIC,IG10783,B.Com,Commerce,2021,6.21,1.0,1.0,1.0,3.0,2,2,1.0,4.0,6.0,0,No,Actively Seeking,28.0,60,Logistics,Employed,275525.0
+SYNTHETIC,IG10784,BBA,Business Administration,2023,8.08,0.0,1.0,,5.0,5,0,0.0,1.0,,2,Yes,Actively Seeking,8.0,41,Healthcare,Employed,262453.0
+SYNTHETIC,IG10785,Diploma,Mechanical,2021,7.71,0.0,5.0,5.0,3.0,1,1,4.0,2.0,7.4,3,Yes,Actively Seeking,16.0,60,Healthcare,Employed,361070.0
+SYNTHETIC,IG10786,B.Sc,Biotechnology,2024,7.72,1.0,2.0,2.0,2.0,3,0,0.0,2.0,8.9,1,Yes,Actively Seeking,22.0,34,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10787,MCA,Data Analytics,2024,7.52,0.0,2.0,1.0,5.0,5,1,2.0,3.0,8.4,5,No,Actively Seeking,17.0,27,Logistics,Employed,226578.0
+SYNTHETIC,IG10788,B.Sc,Physics,2022,7.25,0.0,1.0,5.0,2.0,0,1,4.0,0.0,6.3,0,Yes,Further Study,3.0,55,Consulting,Further Study,
+SYNTHETIC,IG10789,MBA,Finance,2024,8.0,1.0,4.0,5.0,3.0,1,1,,0.0,4.9,0,No,Actively Seeking,19.0,33,Healthcare,Employed,243754.0
+SYNTHETIC,IG10790,BBA,,2024,8.28,0.0,1.0,2.0,1.0,4,0,0.0,1.0,6.3,2,Yes,Actively Seeking,13.0,26,Telecommunications,Employed,454142.0
+SYNTHETIC,IG10791,B.Tech,Computer Science,2025,8.25,0.0,5.0,1.0,1.0,4,0,0.0,2.0,8.6,3,Yes,Actively Seeking,12.0,14,IT Services,Employed,388532.0
+SYNTHETIC,IG10792,B.Com,Commerce,2026,7.08,1.0,2.0,2.0,1.0,0,1,1.0,2.0,5.6,1,,Actively Seeking,18.0,11,Retail & E-commerce,Employed,326110.0
+SYNTHETIC,IG10793,B.Sc,Statistics,2025,8.8,1.0,,1.0,3.0,1,1,6.0,1.0,,3,Yes,Actively Seeking,20.0,23,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10794,B.Tech,Computer Science,2022,7.46,0.0,4.0,4.0,5.0,3,2,1.0,2.0,5.7,1,No,Not Seeking,0.0,51,Healthcare,Not Seeking,
+SYNTHETIC,IG10795,B.Tech,Mechanical,2023,7.93,2.0,2.0,3.0,1.0,1,1,2.0,2.0,5.8,1,No,Actively Seeking,15.0,38,Telecommunications,Employed,396088.0
+SYNTHETIC,IG10796,B.Sc,Computer Science,2026,7.52,1.0,,,5.0,2,0,0.0,2.0,3.2,1,Yes,Actively Seeking,26.0,7,Retail & E-commerce,Employed,293739.0
+SYNTHETIC,IG10797,B.Tech,IT,2022,7.48,0.0,1.0,4.0,5.0,1,2,5.0,2.0,6.7,3,Yes,Actively Seeking,20.0,55,Retail & E-commerce,Employed,205112.0
+SYNTHETIC,IG10798,B.Tech,Civil,2024,6.35,2.0,5.0,4.0,1.0,2,1,3.0,3.0,7.2,2,No,Actively Seeking,20.0,27,Government,Seeking Unemployed,
+SYNTHETIC,IG10799,BA,Statistics,2026,8.01,1.0,2.0,1.0,1.0,0,1,5.0,0.0,9.5,1,No,Actively Seeking,11.0,2,Retail & E-commerce,Employed,316576.0
+SYNTHETIC,IG10800,BA,English,2026,10.0,0.0,4.0,3.0,5.0,2,2,4.0,2.0,4.0,1,No,Actively Seeking,24.0,6,Software & Product,Employed,517913.0
+SYNTHETIC,IG10801,MBA,Business Analytics,2024,6.77,2.0,5.0,5.0,3.0,0,1,1.0,2.0,7.5,1,Yes,Actively Seeking,17.0,27,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10802,B.Sc,Biotechnology,2025,7.28,1.0,,4.0,1.0,0,0,0.0,2.0,7.9,2,Yes,Actively Seeking,,18,Education,Seeking Unemployed,
+SYNTHETIC,IG10803,BCA,Networking,2024,6.69,0.0,2.0,5.0,5.0,1,1,1.0,4.0,7.2,1,No,Actively Seeking,23.0,32,,Employed,421722.0
+SYNTHETIC,IG10804,BBA,Business Administration,2025,6.64,2.0,2.0,5.0,3.0,2,1,1.0,3.0,4.6,3,No,Actively Seeking,17.0,15,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10805,B.Tech,IT,2021,8.98,0.0,4.0,1.0,4.0,1,1,3.0,1.0,4.5,4,Yes,Actively Seeking,16.0,60,Telecommunications,Employed,266143.0
+SYNTHETIC,IG10806,B.Tech,Mechanical,2022,6.43,0.0,1.0,2.0,4.0,1,2,2.0,3.0,6.5,1,Yes,Actively Seeking,11.0,59,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10807,BA,Statistics,2025,6.65,0.0,1.0,3.0,2.0,2,2,1.0,1.0,6.5,1,No,Actively Seeking,,18,Media & Entertainment,Employed,287030.0
+SYNTHETIC,IG10808,B.Tech,Civil,2023,5.37,0.0,4.0,3.0,2.0,3,0,0.0,1.0,5.3,3,Yes,Actively Seeking,14.0,37,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG10809,B.Com,Finance,2025,6.33,0.0,1.0,4.0,1.0,4,2,3.0,2.0,8.5,0,No,Actively Seeking,23.0,20,Logistics,Employed,196359.0
+SYNTHETIC,IG10810,Diploma,Computer Engineering,2024,5.24,2.0,2.0,4.0,3.0,1,1,6.0,0.0,5.6,4,Yes,Actively Seeking,19.0,29,IT Services,Employed,348642.0
+SYNTHETIC,IG10811,B.Tech,Civil,2026,7.93,0.0,4.0,4.0,5.0,4,0,0.0,1.0,3.1,2,Yes,Actively Seeking,20.0,8,Education,Employed,244896.0
+SYNTHETIC,IG10812,B.Tech,IT,2026,10.0,1.0,2.0,1.0,4.0,2,1,3.0,1.0,5.9,2,Yes,Actively Seeking,19.0,0,Manufacturing,Employed,301873.0
+SYNTHETIC,IG10813,Diploma,Electrical,2024,6.78,1.0,5.0,4.0,4.0,3,0,0.0,1.0,7.1,0,,Further Study,1.0,32,Retail & E-commerce,Further Study,
+SYNTHETIC,IG10814,BBA,HR,2026,5.28,0.0,5.0,4.0,1.0,2,1,1.0,2.0,6.9,2,Yes,Actively Seeking,19.0,8,Media & Entertainment,Employed,
+SYNTHETIC,IG10815,B.Tech,Electronics,2023,8.23,0.0,1.0,,3.0,3,0,,1.0,6.9,3,Yes,Actively Seeking,18.0,36,Government,Seeking Unemployed,
+SYNTHETIC,IG10816,BCA,Computer Applications,2024,6.36,1.0,1.0,3.0,5.0,1,2,4.0,1.0,8.8,1,Yes,Actively Seeking,21.0,29,Software & Product,Employed,
+SYNTHETIC,IG10817,BCA,Computer Applications,2023,8.69,1.0,5.0,1.0,1.0,2,1,1.0,1.0,4.4,2,Yes,Actively Seeking,16.0,41,Banking & Finance,Employed,328953.0
+SYNTHETIC,IG10818,B.Com,Finance,2026,6.88,0.0,,1.0,2.0,2,0,,2.0,5.6,2,No,Actively Seeking,15.0,6,,Employed,357406.0
+SYNTHETIC,IG10819,BBA,HR,2026,6.47,1.0,,4.0,4.0,1,1,4.0,1.0,8.9,1,,Actively Seeking,22.0,7,IT Services,Employed,342625.0
+SYNTHETIC,IG10820,B.Tech,Electronics,2026,7.0,0.0,5.0,5.0,1.0,3,0,0.0,3.0,3.0,1,Yes,Further Study,,8,Logistics,Further Study,
+SYNTHETIC,IG10821,B.Tech,,2026,8.07,1.0,3.0,5.0,2.0,3,3,2.0,5.0,6.2,2,No,Actively Seeking,22.0,10,Retail & E-commerce,Employed,
+SYNTHETIC,IG10822,BBA,Marketing,2026,6.94,0.0,2.0,,5.0,3,0,0.0,2.0,8.4,2,Yes,Actively Seeking,21.0,9,Consulting,Employed,365907.0
+SYNTHETIC,IG10823,B.Sc,Statistics,2023,6.63,0.0,1.0,3.0,1.0,1,2,3.0,2.0,8.4,1,Yes,Actively Seeking,10.0,39,Government,Employed,271113.0
+SYNTHETIC,IG10824,BA,Statistics,2026,6.97,3.0,2.0,1.0,3.0,3,0,0.0,1.0,7.4,1,No,Actively Seeking,20.0,11,IT Services,Employed,426024.0
+SYNTHETIC,IG10825,MCA,Software Development,2025,5.74,1.0,3.0,3.0,2.0,5,0,0.0,0.0,7.5,4,No,Actively Seeking,23.0,17,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10826,B.Tech,Mechanical,2024,,0.0,1.0,1.0,2.0,2,2,4.0,2.0,4.5,2,Yes,Actively Seeking,18.0,34,Manufacturing,Employed,339027.0
+SYNTHETIC,IG10827,BBA,Finance,2025,5.15,2.0,3.0,4.0,2.0,2,0,0.0,0.0,8.6,3,No,Actively Seeking,13.0,17,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10828,B.Tech,IT,2024,6.69,1.0,3.0,4.0,2.0,1,0,0.0,1.0,4.3,0,No,Not Seeking,5.0,27,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10829,MCA,Data Analytics,2023,,0.0,2.0,1.0,4.0,5,0,0.0,2.0,4.4,0,No,Not Seeking,2.0,44,IT Services,Not Seeking,
+SYNTHETIC,IG10830,B.Tech,Civil,2023,,1.0,5.0,5.0,1.0,2,1,1.0,0.0,7.0,2,Yes,Actively Seeking,,44,Manufacturing,Employed,391953.0
+SYNTHETIC,IG10831,BBA,HR,2022,7.88,1.0,5.0,4.0,1.0,0,4,3.0,0.0,5.5,2,No,Actively Seeking,14.0,49,Software & Product,Employed,555423.0
+SYNTHETIC,IG10832,BBA,Business Administration,2024,7.13,0.0,4.0,2.0,2.0,2,0,0.0,3.0,6.7,1,Yes,Not Seeking,1.0,24,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10833,B.Sc,Statistics,2026,8.55,1.0,3.0,3.0,5.0,3,0,0.0,1.0,7.0,2,Yes,Actively Seeking,23.0,9,Logistics,Employed,424144.0
+SYNTHETIC,IG10834,BA,Economics,2025,8.26,1.0,3.0,1.0,2.0,0,1,6.0,,9.3,2,Yes,Not Seeking,2.0,13,IT Services,Not Seeking,
+SYNTHETIC,IG10835,BA,Psychology,2025,7.71,1.0,1.0,5.0,1.0,3,0,0.0,4.0,7.0,3,No,Actively Seeking,12.0,17,IT Services,Employed,345040.0
+SYNTHETIC,IG10836,BBA,Finance,2024,8.27,1.0,2.0,1.0,3.0,3,0,0.0,2.0,5.2,1,Yes,Further Study,2.0,29,Banking & Finance,Further Study,
+SYNTHETIC,IG10837,MBA,Marketing,2024,8.06,2.0,1.0,5.0,,2,0,0.0,2.0,7.5,2,No,Actively Seeking,20.0,29,Telecommunications,Employed,430565.0
+SYNTHETIC,IG10838,Diploma,Civil,2023,6.69,1.0,2.0,4.0,3.0,0,2,,2.0,4.9,3,No,Actively Seeking,21.0,41,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10839,B.Com,Taxation,2026,5.65,1.0,3.0,5.0,1.0,0,1,2.0,1.0,7.9,1,Yes,Not Seeking,1.0,11,IT Services,Not Seeking,
+SYNTHETIC,IG10840,B.Com,Accounting,2023,7.68,1.0,4.0,2.0,5.0,3,0,0.0,0.0,6.4,2,Yes,Further Study,0.0,42,Banking & Finance,Further Study,
+SYNTHETIC,IG10841,B.Tech,IT,2025,7.83,1.0,2.0,5.0,5.0,3,1,2.0,0.0,,3,No,Further Study,1.0,22,Manufacturing,Further Study,
+SYNTHETIC,IG10842,MBA,Marketing,2025,8.45,1.0,2.0,3.0,5.0,5,1,2.0,1.0,3.3,0,Yes,Actively Seeking,19.0,17,IT Services,Employed,318383.0
+SYNTHETIC,IG10843,B.Com,Taxation,2025,6.12,0.0,4.0,2.0,5.0,3,1,3.0,1.0,2.5,3,No,Actively Seeking,18.0,17,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10844,B.Sc,Physics,2026,6.16,0.0,1.0,2.0,2.0,2,0,0.0,0.0,3.7,2,Yes,Actively Seeking,15.0,7,Telecommunications,Employed,387866.0
+SYNTHETIC,IG10845,B.Tech,Mechanical,2023,,2.0,1.0,5.0,3.0,1,4,2.0,0.0,9.3,3,Yes,Actively Seeking,,38,Education,Employed,298782.0
+SYNTHETIC,IG10846,BCA,Networking,2026,7.12,0.0,4.0,,5.0,2,2,3.0,1.0,4.3,2,Yes,Actively Seeking,20.0,11,IT Services,Employed,425938.0
+SYNTHETIC,IG10847,B.Sc,Statistics,2025,5.03,0.0,3.0,3.0,3.0,5,0,0.0,0.0,7.5,5,Yes,Actively Seeking,19.0,23,Education,Employed,304405.0
+SYNTHETIC,IG10848,BA,Economics,2026,7.63,1.0,5.0,4.0,5.0,2,1,4.0,3.0,5.2,3,No,Further Study,4.0,2,,Further Study,
+SYNTHETIC,IG10849,B.Tech,Computer Science,2025,5.07,0.0,4.0,3.0,4.0,1,1,,3.0,5.9,4,Yes,Not Seeking,4.0,13,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10850,Diploma,Electrical,2026,6.11,1.0,5.0,3.0,5.0,2,3,5.0,0.0,6.2,1,Yes,Actively Seeking,19.0,4,Retail & E-commerce,Employed,120000.0
+SYNTHETIC,IG10851,B.Tech,IT,2026,8.75,1.0,4.0,2.0,1.0,2,2,1.0,1.0,9.1,4,No,Actively Seeking,17.0,2,IT Services,Employed,354560.0
+SYNTHETIC,IG10852,B.Tech,Mechanical,2024,9.3,0.0,5.0,1.0,,1,1,3.0,1.0,7.3,1,No,Actively Seeking,13.0,24,IT Services,Employed,314451.0
+SYNTHETIC,IG10853,MCA,Computer Applications,2026,5.8,0.0,1.0,5.0,,2,2,,0.0,7.0,7,Yes,Actively Seeking,17.0,9,IT Services,Employed,330071.0
+SYNTHETIC,IG10854,BCA,,2025,6.82,0.0,3.0,3.0,1.0,1,0,0.0,0.0,8.5,3,No,Actively Seeking,20.0,14,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10855,B.Tech,IT,2024,7.25,0.0,5.0,5.0,4.0,0,1,1.0,0.0,5.2,4,Yes,Further Study,,28,Software & Product,Further Study,
+SYNTHETIC,IG10856,B.Com,Accounting,2026,9.25,0.0,4.0,3.0,1.0,1,1,2.0,1.0,8.1,1,No,Actively Seeking,20.0,11,Banking & Finance,Employed,365683.0
+SYNTHETIC,IG10857,MBA,Finance,2024,6.63,0.0,3.0,3.0,5.0,1,1,5.0,,7.8,3,No,Actively Seeking,19.0,28,Consulting,Employed,510318.0
+SYNTHETIC,IG10858,MCA,Computer Applications,2025,6.65,1.0,5.0,3.0,5.0,4,0,0.0,4.0,7.8,0,No,Actively Seeking,15.0,12,IT Services,Employed,376044.0
+SYNTHETIC,IG10859,B.Sc,Physics,2022,8.98,1.0,2.0,,1.0,3,1,1.0,3.0,6.0,2,No,Actively Seeking,17.0,50,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10860,B.Com,Finance,2023,6.77,1.0,,1.0,3.0,3,0,0.0,1.0,5.6,0,No,Actively Seeking,14.0,38,Media & Entertainment,Seeking Unemployed,
+SYNTHETIC,IG10861,MBA,HR,2026,8.03,2.0,,3.0,,3,0,0.0,1.0,4.8,1,Yes,Actively Seeking,18.0,6,Healthcare,Employed,266503.0
+SYNTHETIC,IG10862,MBA,,2024,5.5,1.0,3.0,1.0,5.0,1,0,0.0,0.0,4.9,4,No,Actively Seeking,17.0,29,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10863,MBA,Operations,2024,7.0,1.0,1.0,5.0,2.0,4,1,4.0,4.0,4.7,3,No,Actively Seeking,23.0,24,Education,Employed,176015.0
+SYNTHETIC,IG10864,BBA,HR,2023,5.29,0.0,2.0,3.0,4.0,3,0,0.0,2.0,6.9,2,Yes,Actively Seeking,25.0,39,IT Services,Employed,481418.0
+SYNTHETIC,IG10865,B.Tech,Electronics,2024,5.99,0.0,1.0,5.0,1.0,6,1,3.0,0.0,5.9,3,,Actively Seeking,21.0,29,IT Services,Employed,308732.0
+SYNTHETIC,IG10866,BCA,Software Development,2026,8.17,1.0,5.0,2.0,2.0,2,1,5.0,3.0,7.0,4,No,Not Seeking,,6,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10867,MCA,Data Analytics,2026,7.14,1.0,5.0,1.0,,2,2,3.0,0.0,7.1,1,No,Further Study,1.0,5,Telecommunications,Further Study,
+SYNTHETIC,IG10868,MBA,Operations,2021,6.83,0.0,5.0,4.0,2.0,3,2,5.0,0.0,4.5,3,Yes,Not Seeking,1.0,60,Education,Not Seeking,
+SYNTHETIC,IG10869,B.Tech,Computer Science,2025,6.34,0.0,1.0,1.0,4.0,1,1,5.0,2.0,4.4,1,No,Further Study,3.0,17,Education,Further Study,
+SYNTHETIC,IG10870,B.Tech,Civil,2024,6.95,2.0,5.0,2.0,5.0,1,2,1.0,0.0,5.9,1,Yes,Further Study,6.0,32,Education,Further Study,
+SYNTHETIC,IG10871,MBA,Finance,2025,7.55,1.0,3.0,2.0,5.0,0,0,0.0,1.0,5.0,1,No,Not Seeking,1.0,18,IT Services,Not Seeking,
+SYNTHETIC,IG10872,B.Tech,Electronics,2024,8.33,0.0,2.0,2.0,1.0,1,0,0.0,,4.8,1,Yes,Actively Seeking,20.0,28,IT Services,Employed,349648.0
+SYNTHETIC,IG10873,Diploma,Mechanical,2024,4.18,1.0,4.0,1.0,2.0,1,1,5.0,2.0,9.2,2,No,Actively Seeking,16.0,24,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10874,B.Sc,Physics,2024,6.24,,5.0,4.0,4.0,4,0,0.0,2.0,3.7,3,Yes,Actively Seeking,20.0,32,IT Services,Employed,529398.0
+SYNTHETIC,IG10875,BA,Economics,2025,7.38,1.0,3.0,4.0,5.0,4,2,4.0,0.0,9.7,0,No,Not Seeking,1.0,22,Software & Product,Not Seeking,
+SYNTHETIC,IG10876,BCA,Networking,2024,7.09,2.0,1.0,2.0,5.0,3,2,3.0,0.0,6.8,0,Yes,Not Seeking,4.0,34,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10877,B.Sc,Computer Science,2024,7.66,2.0,5.0,2.0,4.0,0,0,0.0,1.0,8.0,3,No,Actively Seeking,19.0,33,Banking & Finance,Employed,336794.0
+SYNTHETIC,IG10878,B.Sc,Mathematics,2026,7.51,1.0,,1.0,1.0,0,0,0.0,2.0,7.8,6,No,Not Seeking,,2,Logistics,Not Seeking,
+SYNTHETIC,IG10879,BBA,HR,2025,6.85,1.0,,4.0,,1,1,6.0,2.0,7.3,5,Yes,Actively Seeking,12.0,17,IT Services,Employed,338166.0
+SYNTHETIC,IG10880,BBA,Finance,2024,6.59,1.0,4.0,5.0,2.0,2,1,2.0,0.0,9.1,3,No,Actively Seeking,16.0,32,Telecommunications,Employed,367877.0
+SYNTHETIC,IG10881,B.Sc,Computer Science,2026,,0.0,4.0,3.0,5.0,1,5,6.0,3.0,4.5,2,No,Actively Seeking,15.0,8,IT Services,Employed,232809.0
+SYNTHETIC,IG10882,BBA,HR,2026,8.52,1.0,,3.0,3.0,6,1,1.0,1.0,6.0,2,,Actively Seeking,17.0,7,IT Services,Employed,223633.0
+SYNTHETIC,IG10883,BCA,Networking,2022,6.36,0.0,5.0,4.0,1.0,3,3,1.0,0.0,4.9,1,Yes,Actively Seeking,17.0,48,Education,Employed,232451.0
+SYNTHETIC,IG10884,B.Com,Accounting,2025,7.13,1.0,5.0,5.0,5.0,1,4,1.0,,3.4,2,Yes,Actively Seeking,16.0,20,Telecommunications,Employed,315580.0
+SYNTHETIC,IG10885,B.Tech,Electronics,2023,7.41,0.0,1.0,5.0,5.0,2,1,4.0,1.0,5.2,1,Yes,Actively Seeking,22.0,42,Banking & Finance,Employed,401516.0
+SYNTHETIC,IG10886,B.Sc,Physics,2025,8.99,0.0,2.0,1.0,3.0,3,1,2.0,1.0,9.5,0,Yes,Actively Seeking,22.0,13,Software & Product,Employed,408117.0
+SYNTHETIC,IG10887,B.Sc,Computer Science,2023,6.85,0.0,4.0,3.0,5.0,0,0,0.0,1.0,6.0,1,Yes,Further Study,2.0,42,Banking & Finance,Further Study,
+SYNTHETIC,IG10888,B.Tech,IT,2025,8.3,2.0,2.0,5.0,1.0,5,0,0.0,3.0,9.7,3,Yes,Actively Seeking,20.0,20,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10889,B.Tech,Computer Science,2023,8.62,0.0,4.0,4.0,2.0,2,1,1.0,2.0,9.8,3,No,Actively Seeking,21.0,47,Consulting,Employed,460099.0
+SYNTHETIC,IG10890,BA,Economics,2024,7.13,1.0,3.0,,1.0,1,3,4.0,2.0,10.0,0,Yes,Actively Seeking,16.0,33,Media & Entertainment,Employed,152401.0
+SYNTHETIC,IG10891,B.Sc,Physics,2026,6.96,1.0,3.0,5.0,2.0,1,0,0.0,2.0,9.5,6,No,Not Seeking,2.0,3,Manufacturing,Not Seeking,
+SYNTHETIC,IG10892,BCA,Software Development,2024,6.82,0.0,1.0,1.0,2.0,2,2,3.0,1.0,10.0,0,No,Actively Seeking,12.0,32,Banking & Finance,Employed,383968.0
+SYNTHETIC,IG10893,B.Tech,IT,2026,6.91,2.0,4.0,4.0,3.0,1,4,6.0,,6.9,0,No,Actively Seeking,18.0,8,Manufacturing,Employed,334564.0
+SYNTHETIC,IG10894,B.Tech,IT,2026,8.18,1.0,5.0,3.0,2.0,1,1,4.0,2.0,6.7,3,Yes,Actively Seeking,16.0,2,Healthcare,Employed,321677.0
+SYNTHETIC,IG10895,MBA,,2026,7.47,0.0,5.0,2.0,3.0,1,0,0.0,0.0,6.8,2,Yes,Actively Seeking,16.0,9,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10896,BCA,Networking,2022,7.47,1.0,2.0,4.0,2.0,2,0,0.0,0.0,6.3,1,No,Actively Seeking,10.0,49,Banking & Finance,Employed,376033.0
+SYNTHETIC,IG10897,B.Tech,IT,2026,5.91,0.0,4.0,1.0,2.0,2,2,3.0,0.0,6.6,3,No,Actively Seeking,8.0,9,Manufacturing,Employed,264964.0
+SYNTHETIC,IG10898,B.Tech,Civil,2021,6.09,2.0,1.0,3.0,5.0,6,1,1.0,4.0,7.6,1,No,Not Seeking,4.0,60,Telecommunications,Not Seeking,
+SYNTHETIC,IG10899,B.Tech,Electronics,2024,9.66,1.0,4.0,3.0,3.0,7,0,0.0,4.0,5.5,1,Yes,Actively Seeking,14.0,35,Banking & Finance,Employed,373537.0
+SYNTHETIC,IG10900,B.Com,Taxation,2026,7.0,2.0,3.0,2.0,1.0,2,2,2.0,1.0,4.0,1,Yes,Further Study,3.0,7,Consulting,Further Study,
+SYNTHETIC,IG10901,B.Com,Commerce,2025,6.31,0.0,5.0,4.0,2.0,2,1,1.0,2.0,6.9,3,Yes,Actively Seeking,16.0,12,Retail & E-commerce,Employed,381441.0
+SYNTHETIC,IG10902,B.Tech,IT,2025,8.85,0.0,4.0,5.0,5.0,4,3,2.0,2.0,5.1,4,No,Actively Seeking,23.0,23,Media & Entertainment,Employed,251753.0
+SYNTHETIC,IG10903,B.Tech,Mechanical,2024,7.52,2.0,1.0,5.0,1.0,5,0,0.0,6.0,5.3,2,No,Actively Seeking,17.0,28,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10904,B.Com,Finance,2026,7.86,,5.0,4.0,5.0,3,1,4.0,3.0,6.1,3,Yes,Actively Seeking,13.0,5,IT Services,Employed,437466.0
+SYNTHETIC,IG10905,BCA,Computer Applications,2025,7.04,1.0,4.0,2.0,2.0,1,0,0.0,0.0,5.7,3,Yes,Actively Seeking,17.0,22,Banking & Finance,Employed,487575.0
+SYNTHETIC,IG10906,BA,English,2024,6.83,0.0,2.0,5.0,4.0,1,2,3.0,2.0,8.2,1,Yes,Not Seeking,3.0,26,Consulting,Not Seeking,
+SYNTHETIC,IG10907,B.Com,Finance,2026,7.0,3.0,2.0,5.0,3.0,2,0,0.0,1.0,6.0,3,Yes,Actively Seeking,21.0,7,Consulting,Employed,259603.0
+SYNTHETIC,IG10908,B.Tech,Computer Science,2023,5.61,0.0,1.0,5.0,4.0,2,1,3.0,2.0,,5,Yes,Further Study,2.0,45,IT Services,Further Study,
+SYNTHETIC,IG10909,B.Tech,Computer Science,2022,7.1,1.0,2.0,5.0,4.0,4,1,2.0,0.0,6.7,2,Yes,Actively Seeking,21.0,54,Manufacturing,Employed,301260.0
+SYNTHETIC,IG10910,B.Sc,Biotechnology,2025,7.54,,5.0,,,2,2,4.0,1.0,6.1,3,Yes,Actively Seeking,21.0,20,Government,Employed,329656.0
+SYNTHETIC,IG10911,MBA,HR,2026,9.33,3.0,5.0,4.0,,1,3,2.0,1.0,6.6,7,No,Actively Seeking,16.0,8,Software & Product,Employed,348190.0
+SYNTHETIC,IG10912,MCA,Software Development,2023,7.3,2.0,3.0,4.0,3.0,1,1,6.0,2.0,4.1,4,No,Actively Seeking,17.0,42,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG10913,BCA,Networking,2023,4.52,1.0,2.0,4.0,2.0,0,3,3.0,1.0,6.9,2,Yes,Actively Seeking,14.0,37,Banking & Finance,Employed,457956.0
+SYNTHETIC,IG10914,Diploma,Computer Engineering,2022,7.09,1.0,2.0,4.0,2.0,2,1,2.0,2.0,7.7,1,Yes,Actively Seeking,15.0,56,Banking & Finance,Employed,430611.0
+SYNTHETIC,IG10915,Diploma,Electrical,2026,10.0,2.0,5.0,2.0,5.0,2,3,6.0,2.0,8.0,1,No,Actively Seeking,13.0,9,Healthcare,Employed,317388.0
+SYNTHETIC,IG10916,BCA,Networking,2023,8.2,0.0,1.0,5.0,2.0,2,3,4.0,1.0,4.0,0,Yes,Actively Seeking,19.0,39,IT Services,Employed,274028.0
+SYNTHETIC,IG10917,B.Tech,Mechanical,2024,6.27,0.0,4.0,4.0,1.0,1,0,0.0,3.0,3.7,2,Yes,Actively Seeking,32.0,33,Consulting,Employed,439446.0
+SYNTHETIC,IG10918,B.Tech,IT,2026,,3.0,5.0,4.0,3.0,1,1,3.0,3.0,5.4,0,Yes,Actively Seeking,13.0,2,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10919,B.Sc,Mathematics,2021,6.35,0.0,5.0,,1.0,2,2,2.0,2.0,8.7,1,No,Actively Seeking,18.0,60,Consulting,Employed,298913.0
+SYNTHETIC,IG10920,BBA,Business Administration,2025,5.64,2.0,4.0,1.0,1.0,1,0,0.0,2.0,6.7,3,Yes,Actively Seeking,,13,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10921,B.Tech,Computer Science,2024,6.8,1.0,5.0,5.0,5.0,1,2,4.0,0.0,5.0,0,No,Actively Seeking,20.0,30,Consulting,Employed,427139.0
+SYNTHETIC,IG10922,MCA,Computer Applications,2026,7.31,0.0,2.0,3.0,2.0,0,0,0.0,1.0,,2,Yes,Not Seeking,1.0,3,Banking & Finance,Not Seeking,
+SYNTHETIC,IG10923,BBA,HR,2024,5.05,0.0,5.0,5.0,1.0,2,0,0.0,1.0,5.1,1,Yes,Further Study,3.0,32,Manufacturing,Further Study,
+SYNTHETIC,IG10924,B.Com,Commerce,2024,5.88,0.0,1.0,1.0,4.0,3,2,5.0,2.0,5.0,1,Yes,Actively Seeking,17.0,31,IT Services,Employed,307605.0
+SYNTHETIC,IG10925,B.Tech,Electronics,2022,7.21,0.0,1.0,2.0,3.0,1,1,3.0,1.0,7.9,2,No,Further Study,3.0,53,Healthcare,Further Study,
+SYNTHETIC,IG10926,B.Tech,Mechanical,2025,,3.0,1.0,5.0,3.0,0,1,2.0,3.0,8.0,1,Yes,Not Seeking,1.0,15,Software & Product,Not Seeking,
+SYNTHETIC,IG10927,B.Tech,Computer Science,2026,7.65,0.0,4.0,4.0,3.0,3,2,4.0,1.0,4.5,3,No,Actively Seeking,11.0,10,IT Services,Employed,443222.0
+SYNTHETIC,IG10928,MCA,Computer Applications,2022,5.8,0.0,2.0,4.0,1.0,1,1,3.0,4.0,7.6,4,No,Not Seeking,3.0,58,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10929,BBA,Marketing,2024,8.02,1.0,4.0,3.0,5.0,2,0,0.0,5.0,7.4,3,Yes,Actively Seeking,18.0,28,IT Services,Employed,331238.0
+SYNTHETIC,IG10930,MBA,Business Analytics,2026,5.84,3.0,1.0,3.0,1.0,3,0,0.0,2.0,4.3,3,Yes,Actively Seeking,13.0,2,Media & Entertainment,Employed,304753.0
+SYNTHETIC,IG10931,B.Sc,Statistics,2021,9.09,1.0,4.0,3.0,3.0,1,0,,0.0,6.2,4,No,Actively Seeking,16.0,60,Healthcare,Employed,315402.0
+SYNTHETIC,IG10932,B.Sc,Biotechnology,2023,5.23,0.0,2.0,1.0,2.0,1,1,3.0,3.0,6.9,2,Yes,Not Seeking,0.0,44,IT Services,Not Seeking,
+SYNTHETIC,IG10933,B.Sc,Mathematics,2025,5.94,1.0,3.0,3.0,4.0,1,1,5.0,0.0,6.6,3,No,Not Seeking,2.0,17,Media & Entertainment,Not Seeking,
+SYNTHETIC,IG10934,MBA,Business Analytics,2024,7.68,1.0,,3.0,3.0,3,1,6.0,1.0,3.4,0,No,Not Seeking,0.0,30,IT Services,Not Seeking,
+SYNTHETIC,IG10935,MBA,Finance,2023,9.11,2.0,5.0,2.0,2.0,1,1,1.0,1.0,6.5,2,Yes,Actively Seeking,25.0,44,Consulting,Seeking Unemployed,
+SYNTHETIC,IG10936,B.Tech,IT,2024,7.56,1.0,2.0,2.0,3.0,1,0,0.0,2.0,7.4,4,Yes,Further Study,2.0,26,Software & Product,Further Study,
+SYNTHETIC,IG10937,BCA,Software Development,2023,7.85,3.0,4.0,,2.0,4,3,5.0,3.0,9.0,2,Yes,Actively Seeking,19.0,47,Healthcare,Employed,294997.0
+SYNTHETIC,IG10938,B.Tech,Computer Science,2025,7.22,0.0,3.0,4.0,1.0,1,0,0.0,1.0,5.2,4,Yes,Not Seeking,3.0,18,Consulting,Not Seeking,
+SYNTHETIC,IG10939,BCA,Networking,2025,6.02,2.0,3.0,3.0,5.0,2,2,5.0,2.0,5.4,1,Yes,Not Seeking,1.0,13,IT Services,Not Seeking,
+SYNTHETIC,IG10940,B.Tech,Civil,2025,6.64,0.0,3.0,4.0,4.0,3,0,,1.0,5.9,1,Yes,Actively Seeking,14.0,23,Manufacturing,Employed,317183.0
+SYNTHETIC,IG10941,B.Tech,Electronics,2022,5.81,1.0,1.0,2.0,4.0,2,0,0.0,1.0,6.8,1,Yes,Actively Seeking,24.0,59,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10942,MCA,Computer Applications,2026,5.73,1.0,5.0,3.0,5.0,2,2,3.0,1.0,6.5,1,Yes,Not Seeking,1.0,11,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10943,B.Tech,Computer Science,2022,7.66,1.0,,3.0,5.0,0,2,3.0,1.0,7.3,2,No,Further Study,3.0,56,IT Services,Further Study,
+SYNTHETIC,IG10944,B.Com,Commerce,2025,5.91,0.0,2.0,2.0,3.0,3,1,6.0,4.0,4.4,1,Yes,Actively Seeking,11.0,15,IT Services,Employed,384059.0
+SYNTHETIC,IG10945,B.Com,Commerce,2024,7.57,1.0,1.0,1.0,,2,1,1.0,1.0,7.0,0,Yes,Actively Seeking,17.0,30,IT Services,Employed,289005.0
+SYNTHETIC,IG10946,B.Tech,Mechanical,2026,5.7,1.0,5.0,3.0,3.0,0,1,1.0,,5.0,4,No,Actively Seeking,17.0,6,,Employed,337480.0
+SYNTHETIC,IG10947,BA,Psychology,2023,7.54,2.0,2.0,5.0,2.0,3,1,1.0,0.0,6.1,1,Yes,Actively Seeking,17.0,42,Logistics,Employed,333214.0
+SYNTHETIC,IG10948,MCA,Computer Applications,2023,6.64,0.0,5.0,3.0,4.0,3,1,4.0,2.0,9.2,0,Yes,Actively Seeking,16.0,37,Logistics,Employed,304476.0
+SYNTHETIC,IG10949,MCA,Computer Applications,2024,8.82,1.0,4.0,5.0,5.0,3,1,6.0,0.0,3.9,0,No,Not Seeking,,27,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG10950,B.Sc,Statistics,2021,7.57,0.0,5.0,5.0,5.0,1,4,4.0,2.0,5.8,3,Yes,Actively Seeking,19.0,60,Consulting,Employed,387274.0
+SYNTHETIC,IG10951,B.Com,Accounting,2023,8.62,1.0,4.0,4.0,3.0,1,1,,3.0,4.1,0,No,Actively Seeking,20.0,42,Telecommunications,Seeking Unemployed,
+SYNTHETIC,IG10952,B.Tech,Civil,2025,6.33,1.0,1.0,5.0,5.0,2,0,0.0,1.0,6.6,4,No,Actively Seeking,19.0,15,Education,Employed,269975.0
+SYNTHETIC,IG10953,B.Tech,Computer Science,2026,7.26,0.0,1.0,3.0,1.0,1,1,4.0,2.0,8.1,2,Yes,Further Study,2.0,8,Software & Product,Further Study,
+SYNTHETIC,IG10954,B.Tech,Mechanical,2022,6.07,0.0,,4.0,1.0,4,0,0.0,1.0,6.6,2,Yes,Actively Seeking,14.0,59,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10955,BCA,Networking,2026,6.72,0.0,3.0,1.0,3.0,3,0,0.0,0.0,6.1,4,Yes,Actively Seeking,14.0,5,IT Services,Employed,331190.0
+SYNTHETIC,IG10956,BCA,Software Development,2026,6.9,0.0,,2.0,2.0,4,0,0.0,2.0,8.6,1,No,Actively Seeking,18.0,7,Consulting,Employed,409028.0
+SYNTHETIC,IG10957,MBA,Finance,2026,6.37,2.0,5.0,3.0,5.0,0,0,0.0,1.0,6.9,1,Yes,Actively Seeking,21.0,2,Banking & Finance,Employed,288096.0
+SYNTHETIC,IG10958,B.Com,Taxation,2025,5.8,0.0,1.0,1.0,1.0,2,1,6.0,0.0,7.7,3,No,Actively Seeking,15.0,14,Software & Product,Employed,677879.0
+SYNTHETIC,IG10959,B.Com,Accounting,2025,5.57,0.0,4.0,,3.0,1,0,0.0,2.0,7.5,3,No,Actively Seeking,13.0,12,Telecommunications,Seeking Unemployed,
+SYNTHETIC,IG10960,B.Com,Commerce,2025,4.51,0.0,1.0,5.0,4.0,2,0,0.0,2.0,,1,No,Actively Seeking,14.0,23,IT Services,Seeking Unemployed,
+SYNTHETIC,IG10961,B.Com,Taxation,2025,5.99,1.0,3.0,1.0,1.0,0,1,1.0,1.0,6.2,2,Yes,Actively Seeking,20.0,15,Logistics,Seeking Unemployed,
+SYNTHETIC,IG10962,B.Com,Commerce,2026,7.92,1.0,,,1.0,2,1,6.0,1.0,4.5,2,No,Actively Seeking,17.0,8,Logistics,Employed,399226.0
+SYNTHETIC,IG10963,B.Tech,Computer Science,2022,5.36,1.0,2.0,1.0,3.0,2,2,3.0,1.0,4.9,1,No,Actively Seeking,20.0,55,Manufacturing,Employed,261991.0
+SYNTHETIC,IG10964,B.Tech,,2023,5.63,0.0,4.0,1.0,5.0,3,2,6.0,1.0,8.8,2,Yes,Actively Seeking,22.0,37,Retail & E-commerce,Employed,351887.0
+SYNTHETIC,IG10965,BCA,Computer Applications,2021,9.26,1.0,4.0,4.0,1.0,1,0,0.0,1.0,5.7,0,No,Actively Seeking,21.0,60,,Employed,475463.0
+SYNTHETIC,IG10966,B.Com,Commerce,2026,6.47,0.0,5.0,4.0,1.0,3,0,0.0,0.0,9.5,2,Yes,Actively Seeking,16.0,9,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG10967,BCA,Software Development,2024,7.57,1.0,3.0,5.0,5.0,2,1,3.0,4.0,3.9,2,No,Actively Seeking,16.0,33,Government,Employed,331515.0
+SYNTHETIC,IG10968,B.Tech,IT,2025,7.94,0.0,2.0,3.0,4.0,1,0,0.0,2.0,4.5,5,Yes,Not Seeking,3.0,18,IT Services,Not Seeking,
+SYNTHETIC,IG10969,BBA,Marketing,2026,7.96,0.0,5.0,3.0,4.0,1,0,0.0,2.0,7.6,4,Yes,Further Study,5.0,4,Software & Product,Further Study,
+SYNTHETIC,IG10970,B.Tech,Computer Science,2026,5.45,0.0,5.0,1.0,2.0,2,1,2.0,1.0,5.7,1,No,Actively Seeking,11.0,4,Banking & Finance,Employed,204806.0
+SYNTHETIC,IG10971,B.Tech,Civil,2022,6.93,0.0,5.0,4.0,,4,2,2.0,0.0,6.8,2,Yes,Actively Seeking,14.0,57,Manufacturing,Employed,413445.0
+SYNTHETIC,IG10972,B.Tech,IT,2026,5.34,0.0,4.0,5.0,3.0,2,2,4.0,0.0,,3,Yes,Further Study,3.0,2,Retail & E-commerce,Further Study,
+SYNTHETIC,IG10973,B.Tech,IT,2026,10.0,1.0,4.0,3.0,2.0,3,1,1.0,1.0,6.1,3,Yes,Actively Seeking,14.0,1,IT Services,Employed,359182.0
+SYNTHETIC,IG10974,BCA,Software Development,2021,5.37,2.0,1.0,5.0,3.0,4,0,0.0,1.0,5.8,4,No,Further Study,4.0,60,IT Services,Further Study,
+SYNTHETIC,IG10975,B.Sc,Statistics,2025,5.99,0.0,3.0,2.0,5.0,2,2,1.0,0.0,6.6,2,Yes,Not Seeking,0.0,14,Consulting,Not Seeking,
+SYNTHETIC,IG10976,BBA,Finance,2024,6.0,3.0,3.0,5.0,4.0,1,1,5.0,0.0,7.4,2,No,Actively Seeking,21.0,26,IT Services,Employed,318856.0
+SYNTHETIC,IG10977,B.Com,Commerce,2025,5.48,0.0,2.0,3.0,5.0,2,0,0.0,1.0,9.0,2,No,Actively Seeking,14.0,17,Software & Product,Employed,525415.0
+SYNTHETIC,IG10978,B.Sc,Physics,2024,8.76,0.0,,1.0,3.0,1,2,3.0,2.0,6.0,2,Yes,Further Study,0.0,33,IT Services,Further Study,
+SYNTHETIC,IG10979,B.Com,Taxation,2023,9.99,1.0,2.0,2.0,4.0,4,2,1.0,2.0,5.6,4,Yes,Actively Seeking,18.0,44,Retail & E-commerce,Employed,275640.0
+SYNTHETIC,IG10980,B.Tech,IT,2022,6.65,1.0,5.0,3.0,3.0,2,1,4.0,1.0,5.4,2,Yes,Actively Seeking,8.0,51,IT Services,Employed,594389.0
+SYNTHETIC,IG10981,Diploma,Civil,2022,5.68,0.0,5.0,1.0,4.0,1,3,1.0,0.0,,2,No,Actively Seeking,17.0,53,Software & Product,Employed,459287.0
+SYNTHETIC,IG10982,MCA,Data Analytics,2022,4.63,1.0,4.0,,4.0,1,3,1.0,1.0,7.5,0,No,Actively Seeking,17.0,53,Healthcare,Employed,321603.0
+SYNTHETIC,IG10983,MBA,Business Analytics,2025,6.92,1.0,1.0,2.0,5.0,1,0,0.0,3.0,3.1,0,No,Not Seeking,1.0,16,IT Services,Not Seeking,
+SYNTHETIC,IG10984,B.Com,Taxation,2024,6.84,1.0,4.0,4.0,5.0,0,1,5.0,2.0,3.0,3,No,Actively Seeking,10.0,35,Logistics,Employed,359602.0
+SYNTHETIC,IG10985,B.Tech,Mechanical,2023,6.45,2.0,1.0,5.0,1.0,2,0,0.0,1.0,4.9,5,No,Actively Seeking,21.0,47,Telecommunications,Seeking Unemployed,
+SYNTHETIC,IG10986,BCA,Computer Applications,2025,7.45,0.0,4.0,3.0,4.0,3,1,3.0,0.0,6.7,4,No,Actively Seeking,20.0,23,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG10987,B.Sc,Statistics,2025,7.65,1.0,1.0,,4.0,3,1,5.0,0.0,6.2,4,Yes,Actively Seeking,17.0,17,Banking & Finance,Employed,500461.0
+SYNTHETIC,IG10988,B.Tech,Mechanical,2025,7.57,0.0,2.0,3.0,4.0,2,1,4.0,1.0,7.2,3,No,Actively Seeking,20.0,21,IT Services,Employed,446802.0
+SYNTHETIC,IG10989,B.Sc,Mathematics,2026,6.84,0.0,1.0,4.0,1.0,4,0,,1.0,6.0,0,Yes,Not Seeking,,8,Healthcare,Not Seeking,
+SYNTHETIC,IG10990,MBA,Operations,2024,5.93,0.0,5.0,1.0,,1,2,2.0,2.0,8.7,2,Yes,Actively Seeking,14.0,33,Software & Product,Employed,471302.0
+SYNTHETIC,IG10991,BBA,Marketing,2026,7.97,0.0,3.0,2.0,5.0,1,3,6.0,0.0,7.6,4,Yes,Actively Seeking,24.0,1,Manufacturing,Employed,299626.0
+SYNTHETIC,IG10992,MBA,HR,2021,,1.0,5.0,4.0,5.0,0,0,0.0,1.0,6.4,1,Yes,Further Study,1.0,60,IT Services,Further Study,
+SYNTHETIC,IG10993,MBA,Operations,2025,8.22,1.0,1.0,,2.0,1,2,4.0,1.0,8.2,1,Yes,Actively Seeking,19.0,23,Retail & E-commerce,Employed,156485.0
+SYNTHETIC,IG10994,B.Tech,Computer Science,2026,8.11,0.0,4.0,5.0,3.0,0,1,3.0,1.0,3.5,0,Yes,Actively Seeking,18.0,9,Software & Product,Employed,511477.0
+SYNTHETIC,IG10995,BCA,Software Development,2026,5.56,0.0,3.0,4.0,5.0,1,1,1.0,3.0,6.2,3,Yes,Actively Seeking,19.0,6,Education,Employed,261876.0
+SYNTHETIC,IG10996,B.Com,Taxation,2025,5.55,2.0,3.0,,5.0,1,1,6.0,2.0,6.5,4,No,Actively Seeking,19.0,17,IT Services,Employed,418744.0
+SYNTHETIC,IG10997,BBA,Marketing,2025,6.33,0.0,5.0,1.0,2.0,2,0,0.0,2.0,7.3,1,Yes,Actively Seeking,19.0,14,Software & Product,Employed,725403.0
+SYNTHETIC,IG10998,B.Tech,Civil,2024,,0.0,1.0,1.0,5.0,5,1,2.0,1.0,3.4,6,,Actively Seeking,17.0,24,Education,Seeking Unemployed,
+SYNTHETIC,IG10999,Diploma,Computer Engineering,2025,8.07,0.0,5.0,4.0,5.0,1,2,1.0,1.0,,2,No,Not Seeking,,23,Education,Not Seeking,
+SYNTHETIC,IG11000,B.Sc,Statistics,2026,7.6,1.0,1.0,3.0,1.0,1,0,0.0,1.0,7.0,1,No,Actively Seeking,21.0,2,Logistics,Employed,323816.0
+SYNTHETIC,IG11001,B.Tech,Civil,2026,8.46,2.0,2.0,3.0,1.0,1,3,4.0,2.0,7.1,3,No,Actively Seeking,18.0,4,Software & Product,Employed,642481.0
+SYNTHETIC,IG11002,B.Com,Taxation,2024,7.66,1.0,,3.0,1.0,3,2,1.0,1.0,8.3,2,Yes,Actively Seeking,26.0,29,IT Services,Employed,358616.0
+SYNTHETIC,IG11003,B.Tech,Computer Science,2021,7.44,1.0,3.0,3.0,1.0,3,1,6.0,1.0,7.6,2,Yes,Actively Seeking,13.0,60,Education,Employed,333461.0
+SYNTHETIC,IG11004,B.Tech,Civil,2025,8.58,1.0,3.0,2.0,4.0,4,2,5.0,0.0,6.2,1,No,Actively Seeking,18.0,15,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG11005,BBA,Marketing,2022,7.74,0.0,4.0,1.0,2.0,1,1,3.0,3.0,7.4,4,Yes,Further Study,4.0,50,Telecommunications,Further Study,
+SYNTHETIC,IG11006,B.Sc,Mathematics,2023,7.28,1.0,4.0,1.0,4.0,4,0,0.0,1.0,6.0,3,No,Actively Seeking,22.0,39,IT Services,Employed,360881.0
+SYNTHETIC,IG11007,BCA,,2024,8.9,0.0,4.0,4.0,,1,0,0.0,4.0,6.5,1,Yes,Actively Seeking,12.0,27,Telecommunications,Employed,437826.0
+SYNTHETIC,IG11008,B.Sc,Statistics,2025,7.33,1.0,5.0,,4.0,4,1,3.0,2.0,7.7,1,Yes,Actively Seeking,16.0,12,,Employed,364866.0
+SYNTHETIC,IG11009,BA,Psychology,2023,6.85,2.0,3.0,2.0,4.0,2,1,1.0,4.0,6.2,1,No,Actively Seeking,24.0,40,IT Services,Employed,391103.0
+SYNTHETIC,IG11010,B.Com,Finance,2022,6.24,0.0,1.0,,5.0,4,3,3.0,1.0,6.9,0,Yes,Actively Seeking,19.0,54,Banking & Finance,Employed,257805.0
+SYNTHETIC,IG11011,BA,Economics,2021,8.01,0.0,1.0,3.0,,3,1,2.0,,7.9,2,Yes,Actively Seeking,24.0,60,Education,Employed,322539.0
+SYNTHETIC,IG11012,BBA,HR,2026,8.62,1.0,2.0,4.0,3.0,0,2,1.0,1.0,7.5,3,No,Actively Seeking,12.0,4,Education,Employed,281629.0
+SYNTHETIC,IG11013,B.Com,Accounting,2025,7.14,1.0,4.0,3.0,3.0,1,0,0.0,0.0,8.4,5,,Further Study,4.0,23,Banking & Finance,Further Study,
+SYNTHETIC,IG11014,BCA,Computer Applications,2021,8.7,0.0,1.0,3.0,2.0,0,5,3.0,0.0,10.0,5,Yes,Not Seeking,2.0,60,Healthcare,Not Seeking,
+SYNTHETIC,IG11015,B.Sc,Physics,2021,4.93,1.0,5.0,1.0,4.0,2,1,3.0,1.0,7.5,0,Yes,Actively Seeking,23.0,60,Retail & E-commerce,Employed,346369.0
+SYNTHETIC,IG11016,B.Tech,Electronics,2025,7.14,2.0,5.0,3.0,3.0,2,1,3.0,0.0,5.5,1,Yes,Actively Seeking,24.0,19,Education,Employed,277934.0
+SYNTHETIC,IG11017,BA,Psychology,2023,7.15,0.0,1.0,4.0,5.0,2,2,5.0,0.0,7.2,2,No,Actively Seeking,14.0,43,Manufacturing,Employed,343140.0
+SYNTHETIC,IG11018,MCA,Data Analytics,2025,6.36,0.0,4.0,3.0,1.0,1,1,4.0,2.0,7.1,1,Yes,Actively Seeking,15.0,15,Telecommunications,Employed,450150.0
+SYNTHETIC,IG11019,B.Tech,Computer Science,2024,9.94,1.0,3.0,5.0,2.0,1,2,2.0,1.0,7.3,2,Yes,Actively Seeking,11.0,35,Education,Seeking Unemployed,
+SYNTHETIC,IG11020,B.Com,Finance,2026,7.12,1.0,3.0,4.0,3.0,0,1,6.0,0.0,8.8,4,Yes,Actively Seeking,17.0,5,Banking & Finance,Employed,349337.0
+SYNTHETIC,IG11021,BCA,Software Development,2023,6.73,3.0,4.0,5.0,3.0,1,1,5.0,1.0,3.4,2,No,Actively Seeking,10.0,42,Software & Product,Employed,573497.0
+SYNTHETIC,IG11022,MBA,Operations,2025,7.23,1.0,3.0,,5.0,1,0,0.0,0.0,8.9,3,Yes,Actively Seeking,21.0,14,IT Services,Employed,298427.0
+SYNTHETIC,IG11023,Diploma,Mechanical,2021,4.9,0.0,2.0,3.0,4.0,1,0,0.0,0.0,9.4,4,No,Actively Seeking,19.0,60,Software & Product,Employed,585972.0
+SYNTHETIC,IG11024,B.Com,Finance,2026,6.33,0.0,3.0,3.0,1.0,4,1,6.0,1.0,7.3,2,Yes,Actively Seeking,9.0,8,Banking & Finance,Employed,411560.0
+SYNTHETIC,IG11025,BA,Psychology,2026,8.33,0.0,1.0,2.0,3.0,0,0,0.0,0.0,7.3,4,Yes,Actively Seeking,25.0,11,Retail & E-commerce,Employed,258356.0
+SYNTHETIC,IG11026,B.Sc,Biotechnology,2025,6.48,1.0,2.0,3.0,5.0,4,0,0.0,3.0,5.9,2,No,Not Seeking,3.0,22,IT Services,Not Seeking,
+SYNTHETIC,IG11027,BCA,Software Development,2024,6.25,,5.0,1.0,5.0,3,2,1.0,4.0,6.3,4,Yes,Actively Seeking,16.0,25,Retail & E-commerce,Employed,306181.0
+SYNTHETIC,IG11028,B.Sc,Biotechnology,2023,8.71,2.0,1.0,3.0,5.0,2,0,0.0,2.0,7.5,2,No,Actively Seeking,,36,IT Services,Employed,314958.0
+SYNTHETIC,IG11029,MBA,Operations,2026,8.74,1.0,3.0,1.0,3.0,4,1,2.0,0.0,7.4,5,No,Actively Seeking,18.0,11,IT Services,Employed,330062.0
+SYNTHETIC,IG11030,B.Sc,Mathematics,2025,7.79,1.0,2.0,3.0,1.0,1,1,2.0,,7.5,0,No,Actively Seeking,22.0,21,Software & Product,Employed,560589.0
+SYNTHETIC,IG11031,BBA,Business Administration,2023,6.68,0.0,3.0,5.0,2.0,1,0,0.0,2.0,7.4,2,,Actively Seeking,17.0,37,Education,Employed,275352.0
+SYNTHETIC,IG11032,BA,Statistics,2024,6.92,0.0,2.0,3.0,5.0,3,0,0.0,0.0,7.8,1,No,Actively Seeking,15.0,34,IT Services,Seeking Unemployed,
+SYNTHETIC,IG11033,B.Com,Accounting,2024,6.28,1.0,3.0,4.0,2.0,3,1,1.0,3.0,7.6,1,Yes,Actively Seeking,21.0,33,IT Services,Employed,207898.0
+SYNTHETIC,IG11034,BCA,Software Development,2026,6.06,1.0,3.0,3.0,4.0,2,0,0.0,0.0,4.6,1,No,Further Study,0.0,11,Healthcare,Further Study,
+SYNTHETIC,IG11035,B.Com,Accounting,2025,,0.0,4.0,5.0,1.0,2,1,6.0,0.0,7.7,4,Yes,Actively Seeking,24.0,13,Banking & Finance,Employed,421787.0
+SYNTHETIC,IG11036,BBA,Finance,2025,6.49,0.0,2.0,2.0,3.0,4,0,0.0,0.0,9.5,0,Yes,Actively Seeking,21.0,21,Banking & Finance,Employed,363974.0
+SYNTHETIC,IG11037,B.Sc,Mathematics,2025,6.01,0.0,3.0,5.0,5.0,1,2,1.0,1.0,6.3,2,Yes,Actively Seeking,17.0,16,Software & Product,Employed,472603.0
+SYNTHETIC,IG11038,B.Sc,Statistics,2023,5.4,0.0,4.0,4.0,2.0,2,2,5.0,0.0,8.8,2,Yes,Actively Seeking,12.0,42,Banking & Finance,Employed,293290.0
+SYNTHETIC,IG11039,B.Com,Taxation,2024,7.45,1.0,4.0,5.0,1.0,1,0,0.0,1.0,4.7,3,No,Actively Seeking,19.0,27,IT Services,Employed,356405.0
+SYNTHETIC,IG11040,B.Tech,Civil,2021,7.47,0.0,3.0,1.0,2.0,1,0,0.0,0.0,6.2,1,Yes,Actively Seeking,24.0,60,Software & Product,Employed,460166.0
+SYNTHETIC,IG11041,B.Tech,Civil,2026,9.16,1.0,2.0,5.0,1.0,2,0,0.0,2.0,5.2,3,Yes,Actively Seeking,14.0,8,Healthcare,Employed,384052.0
+SYNTHETIC,IG11042,BA,Economics,2024,6.43,0.0,3.0,5.0,4.0,1,3,3.0,1.0,8.6,2,No,Actively Seeking,21.0,24,Education,Employed,159932.0
+SYNTHETIC,IG11043,BA,English,2024,7.54,0.0,3.0,2.0,1.0,1,1,2.0,2.0,9.1,1,Yes,Actively Seeking,20.0,29,Government,Employed,330933.0
+SYNTHETIC,IG11044,BA,Economics,2023,7.56,1.0,5.0,4.0,2.0,3,1,,2.0,6.1,1,No,Actively Seeking,24.0,38,Consulting,Employed,324677.0
+SYNTHETIC,IG11045,B.Tech,Civil,2023,6.91,1.0,2.0,3.0,3.0,1,2,6.0,1.0,8.3,3,Yes,Actively Seeking,23.0,47,IT Services,Employed,380485.0
+SYNTHETIC,IG11046,B.Sc,Statistics,2025,8.06,1.0,2.0,1.0,,3,2,4.0,1.0,9.1,1,Yes,Actively Seeking,18.0,17,Software & Product,Employed,654205.0
+SYNTHETIC,IG11047,B.Tech,IT,2023,8.09,1.0,4.0,3.0,4.0,2,1,3.0,2.0,6.2,4,Yes,Actively Seeking,12.0,38,Government,Employed,466488.0
+SYNTHETIC,IG11048,MBA,HR,2021,7.58,0.0,4.0,4.0,5.0,3,1,1.0,0.0,6.5,1,Yes,Actively Seeking,18.0,60,Software & Product,Employed,394772.0
+SYNTHETIC,IG11049,MCA,Software Development,2025,6.91,0.0,3.0,2.0,5.0,1,1,6.0,2.0,7.5,2,Yes,Actively Seeking,,20,Education,Employed,235447.0
+SYNTHETIC,IG11050,B.Tech,Electronics,2024,6.79,3.0,1.0,2.0,4.0,4,2,1.0,0.0,4.9,3,No,Actively Seeking,20.0,26,Manufacturing,Employed,254814.0
+SYNTHETIC,IG11051,BA,English,2024,5.63,1.0,4.0,3.0,5.0,1,1,5.0,1.0,6.5,3,Yes,Not Seeking,1.0,28,Healthcare,Not Seeking,
+SYNTHETIC,IG11052,B.Tech,Computer Science,2024,6.27,0.0,4.0,5.0,4.0,4,0,0.0,2.0,9.9,0,No,Actively Seeking,21.0,30,IT Services,Seeking Unemployed,
+SYNTHETIC,IG11053,B.Tech,Electronics,2026,6.48,1.0,5.0,1.0,1.0,1,2,2.0,1.0,5.4,1,Yes,Not Seeking,2.0,9,IT Services,Not Seeking,
+SYNTHETIC,IG11054,B.Tech,IT,2024,5.91,1.0,3.0,5.0,5.0,2,2,2.0,0.0,7.8,2,No,Actively Seeking,16.0,35,IT Services,Employed,400212.0
+SYNTHETIC,IG11055,B.Sc,Biotechnology,2025,7.71,0.0,3.0,5.0,3.0,0,0,0.0,1.0,7.2,1,Yes,Actively Seeking,20.0,22,IT Services,Seeking Unemployed,
+SYNTHETIC,IG11056,BA,Statistics,2026,8.58,1.0,2.0,5.0,1.0,1,0,0.0,2.0,6.0,1,Yes,Actively Seeking,12.0,0,IT Services,Seeking Unemployed,
+SYNTHETIC,IG11057,BCA,Networking,2025,6.16,0.0,3.0,1.0,4.0,0,0,0.0,2.0,6.7,2,Yes,Actively Seeking,24.0,17,Manufacturing,Employed,279339.0
+SYNTHETIC,IG11058,B.Tech,Computer Science,2024,7.53,0.0,1.0,3.0,2.0,3,3,1.0,2.0,9.3,1,Yes,Not Seeking,,24,Banking & Finance,Not Seeking,
+SYNTHETIC,IG11059,B.Com,,2025,6.01,1.0,3.0,2.0,3.0,2,2,2.0,1.0,7.2,0,Yes,Actively Seeking,14.0,15,IT Services,Employed,248106.0
+SYNTHETIC,IG11060,BA,English,2024,6.85,0.0,4.0,5.0,4.0,2,0,0.0,1.0,7.5,1,Yes,Actively Seeking,17.0,27,IT Services,Employed,406308.0
+SYNTHETIC,IG11061,BCA,Software Development,2024,6.41,3.0,4.0,4.0,1.0,3,1,3.0,3.0,9.0,3,Yes,Not Seeking,1.0,27,Logistics,Not Seeking,
+SYNTHETIC,IG11062,BBA,HR,2025,7.89,,4.0,4.0,3.0,2,0,0.0,1.0,5.8,1,No,Actively Seeking,,14,IT Services,Employed,460050.0
+SYNTHETIC,IG11063,B.Tech,Civil,2023,6.42,1.0,,1.0,1.0,0,2,6.0,1.0,4.5,1,Yes,Actively Seeking,17.0,40,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG11064,BBA,Business Administration,2022,8.36,2.0,4.0,5.0,1.0,1,2,6.0,1.0,9.3,0,Yes,Actively Seeking,9.0,53,Healthcare,Employed,288207.0
+SYNTHETIC,IG11065,B.Sc,Mathematics,2024,6.92,0.0,4.0,3.0,,1,1,1.0,3.0,6.5,0,Yes,Further Study,4.0,35,IT Services,Further Study,
+SYNTHETIC,IG11066,Diploma,Mechanical,2022,6.45,1.0,3.0,1.0,4.0,4,0,0.0,3.0,7.8,0,Yes,Actively Seeking,25.0,53,IT Services,Seeking Unemployed,
+SYNTHETIC,IG11067,B.Sc,Physics,2024,5.76,0.0,,5.0,3.0,3,1,1.0,2.0,5.0,1,Yes,Actively Seeking,22.0,24,IT Services,Seeking Unemployed,
+SYNTHETIC,IG11068,BA,English,2025,7.49,1.0,4.0,5.0,1.0,6,0,0.0,2.0,7.0,2,No,Actively Seeking,19.0,19,Logistics,Employed,287416.0
+SYNTHETIC,IG11069,B.Tech,Electronics,2026,8.23,3.0,3.0,3.0,4.0,2,1,,2.0,,2,No,Further Study,2.0,3,Manufacturing,Further Study,
+SYNTHETIC,IG11070,B.Sc,Biotechnology,2021,7.51,1.0,3.0,4.0,3.0,1,2,5.0,2.0,6.4,2,No,Further Study,2.0,60,Education,Further Study,
+SYNTHETIC,IG11071,MCA,Computer Applications,2025,9.77,1.0,4.0,4.0,1.0,1,1,,2.0,5.2,0,Yes,Not Seeking,1.0,20,Government,Not Seeking,
+SYNTHETIC,IG11072,BBA,Finance,2024,8.84,0.0,2.0,2.0,3.0,1,1,1.0,0.0,4.8,4,Yes,Actively Seeking,21.0,32,Healthcare,Employed,200584.0
+SYNTHETIC,IG11073,B.Com,Commerce,2021,6.85,0.0,2.0,4.0,2.0,1,0,0.0,1.0,5.8,3,No,Actively Seeking,23.0,60,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG11074,BCA,Networking,2023,6.83,5.0,3.0,5.0,4.0,4,0,0.0,0.0,2.4,1,Yes,Not Seeking,0.0,38,Education,Not Seeking,
+SYNTHETIC,IG11075,MCA,Computer Applications,2022,7.74,3.0,4.0,5.0,5.0,1,0,0.0,1.0,4.3,1,Yes,Actively Seeking,11.0,53,Education,Employed,142211.0
+SYNTHETIC,IG11076,B.Sc,Mathematics,2023,6.24,0.0,3.0,4.0,2.0,3,2,1.0,1.0,7.6,2,Yes,Not Seeking,,41,Banking & Finance,Not Seeking,
+SYNTHETIC,IG11077,B.Com,Commerce,2023,8.54,1.0,,2.0,4.0,0,1,4.0,2.0,6.9,0,No,Not Seeking,0.0,47,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG11078,B.Com,Commerce,2024,7.62,0.0,5.0,5.0,1.0,3,1,,2.0,4.5,0,Yes,Actively Seeking,15.0,24,IT Services,Employed,213552.0
+SYNTHETIC,IG11079,BBA,Marketing,2025,7.49,0.0,3.0,5.0,3.0,1,1,5.0,2.0,7.2,3,No,Actively Seeking,19.0,14,IT Services,Seeking Unemployed,
+SYNTHETIC,IG11080,B.Sc,Statistics,2021,7.99,0.0,3.0,1.0,5.0,1,0,0.0,1.0,4.8,1,Yes,Actively Seeking,14.0,60,Banking & Finance,Employed,386162.0
+SYNTHETIC,IG11081,B.Tech,Mechanical,2022,9.18,0.0,5.0,2.0,1.0,4,1,2.0,3.0,7.5,3,No,Actively Seeking,19.0,59,IT Services,Employed,335610.0
+SYNTHETIC,IG11082,BCA,Computer Applications,2022,7.4,3.0,3.0,3.0,5.0,5,3,5.0,0.0,6.1,3,Yes,Actively Seeking,15.0,55,Logistics,Seeking Unemployed,
+SYNTHETIC,IG11083,BCA,Networking,2025,7.07,0.0,1.0,3.0,1.0,2,0,,1.0,5.7,4,No,Actively Seeking,,15,Education,Employed,291244.0
+SYNTHETIC,IG11084,MCA,Computer Applications,2024,8.94,0.0,5.0,4.0,3.0,2,4,6.0,4.0,6.1,1,Yes,Actively Seeking,17.0,26,IT Services,Employed,344345.0
+SYNTHETIC,IG11085,Diploma,Electrical,2025,8.31,0.0,2.0,3.0,1.0,0,3,3.0,0.0,10.0,0,No,Actively Seeking,15.0,22,Manufacturing,Employed,377365.0
+SYNTHETIC,IG11086,MBA,Finance,2023,6.83,0.0,5.0,1.0,1.0,3,1,5.0,2.0,5.0,1,Yes,Actively Seeking,16.0,43,Consulting,Employed,500597.0
+SYNTHETIC,IG11087,MBA,Marketing,2021,7.21,2.0,3.0,1.0,2.0,1,0,0.0,0.0,6.7,1,No,Actively Seeking,15.0,60,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG11088,MBA,Business Analytics,2026,7.42,0.0,2.0,4.0,3.0,2,0,0.0,1.0,7.6,4,No,Actively Seeking,19.0,5,Education,Employed,241555.0
+SYNTHETIC,IG11089,B.Com,Finance,2022,7.62,0.0,2.0,4.0,4.0,0,3,3.0,1.0,4.7,2,No,Actively Seeking,,49,Retail & E-commerce,Employed,233773.0
+SYNTHETIC,IG11090,B.Com,Commerce,2022,5.64,0.0,5.0,4.0,2.0,5,0,0.0,1.0,3.6,5,Yes,Actively Seeking,15.0,57,Software & Product,Employed,300791.0
+SYNTHETIC,IG11091,B.Tech,Computer Science,2022,5.43,0.0,5.0,3.0,3.0,2,0,0.0,2.0,5.3,1,Yes,Not Seeking,1.0,48,Healthcare,Not Seeking,
+SYNTHETIC,IG11092,BBA,Finance,2026,6.18,1.0,,2.0,1.0,3,3,4.0,5.0,7.6,4,No,Actively Seeking,22.0,11,Manufacturing,Employed,407769.0
+SYNTHETIC,IG11093,B.Sc,Mathematics,2025,6.09,1.0,5.0,2.0,4.0,2,2,4.0,1.0,5.7,1,No,Further Study,6.0,14,Consulting,Further Study,
+SYNTHETIC,IG11094,B.Tech,Mechanical,2025,6.46,0.0,5.0,4.0,1.0,0,2,3.0,3.0,5.9,0,Yes,Actively Seeking,19.0,13,Government,Seeking Unemployed,
+SYNTHETIC,IG11095,BBA,HR,2026,7.93,0.0,4.0,3.0,5.0,1,0,0.0,2.0,7.8,5,Yes,Actively Seeking,20.0,0,Media & Entertainment,Employed,229866.0
+SYNTHETIC,IG11096,B.Sc,Physics,2022,7.01,,1.0,1.0,1.0,4,3,2.0,2.0,4.9,3,Yes,Actively Seeking,,53,IT Services,Employed,241482.0
+SYNTHETIC,IG11097,B.Tech,Computer Science,2026,7.43,0.0,3.0,2.0,4.0,1,1,6.0,2.0,6.1,2,Yes,Actively Seeking,14.0,0,Consulting,Employed,431998.0
+SYNTHETIC,IG11098,MCA,Software Development,2023,5.79,1.0,3.0,5.0,2.0,1,1,4.0,1.0,3.7,2,Yes,Actively Seeking,20.0,39,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG11099,MCA,Computer Applications,2025,6.67,,1.0,3.0,5.0,2,1,4.0,1.0,6.8,2,No,Further Study,0.0,21,Banking & Finance,Further Study,
+SYNTHETIC,IG11100,B.Tech,Electronics,2024,7.88,0.0,5.0,5.0,2.0,0,0,0.0,0.0,6.7,5,Yes,Actively Seeking,24.0,32,Media & Entertainment,Seeking Unemployed,
+SYNTHETIC,IG11101,B.Tech,Computer Science,2024,7.88,0.0,4.0,3.0,5.0,4,1,5.0,3.0,7.7,2,No,Not Seeking,0.0,28,,Not Seeking,
+SYNTHETIC,IG11102,B.Sc,Statistics,2026,6.37,0.0,1.0,3.0,5.0,1,0,0.0,2.0,4.4,1,No,Actively Seeking,21.0,0,Consulting,Seeking Unemployed,
+SYNTHETIC,IG11103,MBA,Marketing,2022,7.39,1.0,2.0,5.0,3.0,4,1,2.0,1.0,6.0,2,Yes,Actively Seeking,16.0,49,,Employed,242186.0
+SYNTHETIC,IG11104,MCA,Computer Applications,2026,,0.0,5.0,3.0,3.0,0,0,0.0,1.0,4.1,2,Yes,Actively Seeking,15.0,6,IT Services,Seeking Unemployed,
+SYNTHETIC,IG11105,B.Tech,Computer Science,2024,7.18,0.0,3.0,1.0,2.0,1,2,3.0,1.0,5.9,4,Yes,Actively Seeking,14.0,29,Media & Entertainment,Seeking Unemployed,
+SYNTHETIC,IG11106,MBA,Business Analytics,2025,6.4,0.0,3.0,3.0,3.0,2,0,0.0,0.0,8.8,2,,Not Seeking,0.0,22,Logistics,Not Seeking,
+SYNTHETIC,IG11107,B.Tech,Civil,2026,,1.0,1.0,4.0,3.0,1,1,2.0,0.0,5.8,4,No,Actively Seeking,9.0,5,Software & Product,Employed,534740.0
+SYNTHETIC,IG11108,B.Sc,,2021,7.31,0.0,1.0,2.0,1.0,1,0,0.0,0.0,4.0,2,Yes,Not Seeking,6.0,60,Software & Product,Not Seeking,
+SYNTHETIC,IG11109,Diploma,Computer Engineering,2026,7.03,0.0,5.0,3.0,,1,3,2.0,2.0,5.1,1,Yes,Actively Seeking,19.0,7,Manufacturing,Employed,287063.0
+SYNTHETIC,IG11110,B.Tech,IT,2025,7.16,1.0,5.0,5.0,5.0,1,3,2.0,2.0,3.6,0,No,Actively Seeking,15.0,22,IT Services,Employed,433155.0
+SYNTHETIC,IG11111,B.Tech,Civil,2025,5.54,1.0,1.0,3.0,5.0,2,1,5.0,1.0,4.1,3,Yes,Actively Seeking,23.0,21,Healthcare,Employed,355221.0
+SYNTHETIC,IG11112,B.Com,Commerce,2022,6.09,0.0,3.0,,1.0,3,1,3.0,1.0,7.4,2,Yes,Actively Seeking,22.0,49,Logistics,Employed,347964.0
+SYNTHETIC,IG11113,BBA,Business Administration,2025,7.03,1.0,4.0,1.0,4.0,2,1,,,3.8,1,No,Actively Seeking,15.0,17,Software & Product,Employed,543596.0
+SYNTHETIC,IG11114,BCA,Computer Applications,2025,7.01,0.0,5.0,3.0,2.0,0,1,1.0,1.0,6.8,1,Yes,Actively Seeking,16.0,23,Retail & E-commerce,Employed,243349.0
+SYNTHETIC,IG11115,Diploma,Electrical,2024,6.55,1.0,3.0,4.0,4.0,4,1,4.0,0.0,6.3,2,Yes,Actively Seeking,27.0,33,Education,Seeking Unemployed,
+SYNTHETIC,IG11116,B.Tech,Civil,2022,7.0,0.0,5.0,2.0,4.0,0,0,0.0,1.0,5.4,4,Yes,Further Study,3.0,57,Software & Product,Further Study,
+SYNTHETIC,IG11117,B.Tech,Computer Science,2023,7.27,1.0,1.0,3.0,5.0,2,0,0.0,1.0,6.7,1,Yes,Further Study,2.0,37,Banking & Finance,Further Study,
+SYNTHETIC,IG11118,MBA,Business Analytics,2026,8.22,0.0,1.0,4.0,4.0,3,1,3.0,2.0,4.7,4,Yes,Actively Seeking,20.0,4,Healthcare,Employed,
+SYNTHETIC,IG11119,B.Tech,Mechanical,2021,7.09,0.0,3.0,5.0,5.0,0,0,0.0,2.0,7.7,2,No,Actively Seeking,19.0,60,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG11120,BCA,Networking,2025,7.66,1.0,2.0,5.0,5.0,2,1,3.0,,5.1,0,Yes,Actively Seeking,24.0,13,Healthcare,Employed,264974.0
+SYNTHETIC,IG11121,BA,Statistics,2026,6.58,0.0,4.0,2.0,,1,0,0.0,1.0,5.6,1,Yes,Actively Seeking,19.0,8,Media & Entertainment,Seeking Unemployed,
+SYNTHETIC,IG11122,B.Tech,IT,2021,7.86,1.0,2.0,1.0,3.0,3,2,1.0,2.0,5.4,1,,Actively Seeking,16.0,60,IT Services,Employed,517946.0
+SYNTHETIC,IG11123,MCA,Data Analytics,2022,7.63,1.0,3.0,4.0,2.0,3,2,5.0,1.0,7.5,1,Yes,Not Seeking,2.0,56,Logistics,Not Seeking,
+SYNTHETIC,IG11124,B.Tech,Computer Science,2025,8.2,0.0,3.0,2.0,2.0,3,2,6.0,3.0,7.2,2,No,Further Study,3.0,20,Healthcare,Further Study,
+SYNTHETIC,IG11125,B.Com,,2021,8.02,1.0,5.0,2.0,2.0,2,2,,1.0,1.8,5,No,Actively Seeking,,60,Banking & Finance,Employed,368619.0
+SYNTHETIC,IG11126,BBA,Business Administration,2025,7.88,0.0,1.0,1.0,2.0,2,1,4.0,2.0,6.7,1,No,Actively Seeking,26.0,13,,Employed,372752.0
+SYNTHETIC,IG11127,B.Com,Accounting,2025,7.09,1.0,3.0,4.0,2.0,1,0,0.0,0.0,3.3,0,Yes,Actively Seeking,14.0,16,Software & Product,Employed,693727.0
+SYNTHETIC,IG11128,BA,Economics,2025,7.48,2.0,2.0,1.0,3.0,3,2,3.0,1.0,5.7,0,Yes,Actively Seeking,23.0,23,Banking & Finance,Employed,411845.0
+SYNTHETIC,IG11129,BA,Economics,2024,8.42,2.0,1.0,2.0,2.0,0,0,0.0,1.0,,1,No,Actively Seeking,21.0,35,Media & Entertainment,Seeking Unemployed,
+SYNTHETIC,IG11130,Diploma,Computer Engineering,2025,6.45,0.0,5.0,3.0,,3,1,2.0,1.0,5.7,1,No,Not Seeking,0.0,21,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG11131,Diploma,Electrical,2025,6.48,1.0,5.0,,4.0,4,2,2.0,2.0,7.2,3,No,Further Study,1.0,14,IT Services,Further Study,
+SYNTHETIC,IG11132,B.Com,Accounting,2023,7.41,0.0,1.0,4.0,2.0,3,1,,2.0,7.5,1,Yes,Actively Seeking,13.0,47,Software & Product,Employed,434354.0
+SYNTHETIC,IG11133,B.Tech,Computer Science,2025,7.68,0.0,4.0,4.0,1.0,3,2,1.0,2.0,5.0,1,Yes,Not Seeking,2.0,20,Education,Not Seeking,
+SYNTHETIC,IG11134,BA,Statistics,2026,6.25,1.0,4.0,3.0,1.0,2,1,6.0,2.0,4.9,2,Yes,Actively Seeking,16.0,3,Telecommunications,Seeking Unemployed,
+SYNTHETIC,IG11135,Diploma,Computer Engineering,2025,7.11,1.0,4.0,1.0,4.0,4,2,5.0,2.0,6.2,1,Yes,Actively Seeking,17.0,20,Consulting,Employed,487466.0
+SYNTHETIC,IG11136,B.Sc,Computer Science,2024,7.09,0.0,3.0,1.0,5.0,0,1,3.0,1.0,3.7,0,Yes,Not Seeking,1.0,29,IT Services,Not Seeking,
+SYNTHETIC,IG11137,B.Com,Accounting,2024,4.65,1.0,2.0,1.0,4.0,1,1,5.0,2.0,5.5,0,Yes,Actively Seeking,25.0,29,IT Services,Employed,326064.0
+SYNTHETIC,IG11138,B.Com,Accounting,2022,6.95,0.0,1.0,4.0,1.0,3,1,1.0,1.0,8.6,2,Yes,Actively Seeking,17.0,50,IT Services,Employed,382898.0
+SYNTHETIC,IG11139,B.Tech,Electronics,2023,7.02,0.0,1.0,4.0,3.0,7,2,3.0,2.0,3.7,0,No,Actively Seeking,15.0,43,Education,Employed,289295.0
+SYNTHETIC,IG11140,BA,Statistics,2021,7.02,1.0,1.0,4.0,2.0,1,3,1.0,1.0,5.7,3,No,Actively Seeking,17.0,60,IT Services,Employed,320851.0
+SYNTHETIC,IG11141,B.Sc,Statistics,2026,8.83,0.0,3.0,5.0,2.0,4,0,0.0,3.0,,1,Yes,Actively Seeking,18.0,11,Software & Product,Employed,541320.0
+SYNTHETIC,IG11142,MBA,HR,2023,,0.0,1.0,2.0,5.0,0,1,1.0,3.0,9.7,3,Yes,Actively Seeking,18.0,37,Consulting,Employed,567844.0
+SYNTHETIC,IG11143,MCA,Computer Applications,2026,6.25,0.0,4.0,1.0,5.0,1,0,0.0,1.0,5.4,3,Yes,Actively Seeking,16.0,3,Banking & Finance,Employed,336243.0
+SYNTHETIC,IG11144,MCA,Data Analytics,2022,4.2,0.0,,2.0,4.0,3,2,5.0,0.0,5.5,1,No,Actively Seeking,23.0,49,Logistics,Seeking Unemployed,
+SYNTHETIC,IG11145,B.Com,Accounting,2023,6.65,1.0,2.0,4.0,3.0,2,0,0.0,1.0,,3,Yes,Actively Seeking,21.0,38,Retail & E-commerce,Employed,386914.0
+SYNTHETIC,IG11146,B.Sc,Statistics,2024,6.75,0.0,1.0,4.0,3.0,2,1,6.0,4.0,6.3,1,No,Actively Seeking,19.0,32,Software & Product,Employed,452447.0
+SYNTHETIC,IG11147,MBA,HR,2024,6.61,1.0,3.0,3.0,5.0,1,0,0.0,2.0,6.8,1,Yes,Not Seeking,1.0,35,IT Services,Not Seeking,
+SYNTHETIC,IG11148,MBA,Business Analytics,2026,8.47,0.0,5.0,1.0,4.0,1,0,0.0,0.0,4.8,0,No,Actively Seeking,12.0,1,Education,Employed,363078.0
+SYNTHETIC,IG11149,B.Com,Finance,2026,8.19,0.0,2.0,4.0,3.0,1,0,0.0,1.0,8.0,1,Yes,Actively Seeking,17.0,2,Retail & E-commerce,Seeking Unemployed,
+SYNTHETIC,IG11150,BCA,Software Development,2026,7.29,0.0,5.0,5.0,1.0,2,0,0.0,1.0,6.8,1,No,Not Seeking,4.0,1,Education,Not Seeking,
+SYNTHETIC,IG11151,B.Tech,Electronics,2022,,1.0,2.0,2.0,5.0,3,1,5.0,1.0,7.7,0,No,Not Seeking,1.0,57,Government,Not Seeking,
+SYNTHETIC,IG11152,MCA,Software Development,2026,8.38,0.0,1.0,5.0,5.0,3,2,1.0,1.0,5.7,5,Yes,Actively Seeking,17.0,6,Retail & E-commerce,Employed,243537.0
+SYNTHETIC,IG11153,B.Tech,Civil,2022,7.18,0.0,4.0,4.0,2.0,1,2,1.0,2.0,6.7,2,No,Actively Seeking,21.0,52,Education,Seeking Unemployed,
+SYNTHETIC,IG11154,B.Tech,Mechanical,2026,6.26,0.0,5.0,5.0,2.0,0,3,6.0,0.0,5.9,1,No,Actively Seeking,18.0,8,IT Services,Employed,328806.0
+SYNTHETIC,IG11155,B.Com,Finance,2024,5.23,0.0,5.0,4.0,5.0,3,0,0.0,1.0,8.8,2,No,Actively Seeking,16.0,25,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG11156,B.Tech,Electronics,2024,6.69,0.0,5.0,1.0,,1,2,2.0,2.0,6.5,2,Yes,Actively Seeking,15.0,33,Education,Employed,346272.0
+SYNTHETIC,IG11157,B.Tech,Mechanical,2022,8.07,1.0,1.0,4.0,3.0,2,1,,1.0,6.3,0,Yes,Actively Seeking,27.0,49,Software & Product,Employed,697575.0
+SYNTHETIC,IG11158,B.Tech,IT,2021,9.82,2.0,1.0,1.0,2.0,0,0,0.0,2.0,5.5,3,No,Actively Seeking,17.0,60,Consulting,Employed,495622.0
+SYNTHETIC,IG11159,B.Com,Accounting,2023,7.27,3.0,3.0,2.0,4.0,2,1,1.0,2.0,5.4,6,No,Actively Seeking,13.0,36,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG11160,MBA,HR,2026,6.32,0.0,5.0,5.0,4.0,2,1,5.0,0.0,6.7,0,No,Actively Seeking,14.0,2,IT Services,Employed,274317.0
+SYNTHETIC,IG11161,B.Tech,Computer Science,2026,5.84,0.0,5.0,5.0,5.0,1,2,3.0,0.0,7.7,0,Yes,Actively Seeking,28.0,7,Consulting,Seeking Unemployed,
+SYNTHETIC,IG11162,BA,Economics,2026,7.83,0.0,2.0,3.0,,2,4,1.0,1.0,5.1,6,No,Not Seeking,1.0,6,Manufacturing,Not Seeking,
+SYNTHETIC,IG11163,MCA,Software Development,2022,5.17,0.0,,2.0,3.0,1,2,6.0,1.0,6.5,1,No,Actively Seeking,16.0,53,IT Services,Employed,366526.0
+SYNTHETIC,IG11164,B.Tech,Mechanical,2025,7.83,0.0,4.0,2.0,,3,0,0.0,0.0,6.6,1,No,Actively Seeking,22.0,19,Healthcare,Employed,300082.0
+SYNTHETIC,IG11165,B.Tech,Mechanical,2023,8.14,0.0,5.0,2.0,4.0,5,1,6.0,1.0,6.9,1,No,Not Seeking,2.0,46,,Not Seeking,
+SYNTHETIC,IG11166,MCA,Computer Applications,2025,7.7,0.0,1.0,,2.0,4,1,6.0,,3.4,1,Yes,Actively Seeking,19.0,15,Banking & Finance,Employed,316571.0
+SYNTHETIC,IG11167,MCA,Software Development,2024,6.95,2.0,5.0,3.0,2.0,2,1,1.0,,4.7,3,No,Actively Seeking,14.0,35,Software & Product,Employed,599718.0
+SYNTHETIC,IG11168,B.Com,Accounting,2023,7.85,0.0,5.0,1.0,4.0,1,1,5.0,1.0,,5,No,Actively Seeking,13.0,37,,Employed,257029.0
+SYNTHETIC,IG11169,MCA,Data Analytics,2025,7.4,2.0,1.0,4.0,2.0,2,0,0.0,1.0,6.4,2,Yes,Actively Seeking,13.0,23,Manufacturing,Seeking Unemployed,
+SYNTHETIC,IG11170,B.Tech,IT,2023,6.31,1.0,5.0,4.0,2.0,1,1,5.0,1.0,,0,Yes,Actively Seeking,23.0,47,IT Services,Employed,257785.0
+SYNTHETIC,IG11171,B.Sc,Statistics,2024,9.33,0.0,4.0,4.0,5.0,1,1,2.0,0.0,5.5,1,No,Actively Seeking,21.0,29,Software & Product,Employed,334572.0
+SYNTHETIC,IG11172,MBA,Business Analytics,2025,6.8,2.0,5.0,5.0,5.0,2,0,0.0,3.0,4.3,2,Yes,Actively Seeking,20.0,13,Manufacturing,Employed,
+SYNTHETIC,IG11173,B.Tech,Mechanical,2022,8.09,0.0,2.0,,3.0,1,2,6.0,0.0,5.6,2,Yes,Actively Seeking,21.0,52,Software & Product,Employed,461600.0
+SYNTHETIC,IG11174,MBA,Marketing,2026,4.42,0.0,5.0,4.0,2.0,0,2,1.0,2.0,4.4,2,No,Actively Seeking,13.0,3,Logistics,Employed,249846.0
+SYNTHETIC,IG11175,B.Com,Taxation,2024,8.67,0.0,1.0,2.0,1.0,1,1,4.0,1.0,7.6,1,No,Actively Seeking,18.0,30,IT Services,Employed,278370.0
+SYNTHETIC,IG11176,MBA,Operations,2026,8.89,2.0,1.0,3.0,4.0,0,1,5.0,,7.1,0,,Not Seeking,1.0,2,Retail & E-commerce,Not Seeking,
+SYNTHETIC,IG11177,B.Com,Commerce,2025,,0.0,3.0,3.0,4.0,5,0,0.0,2.0,6.6,2,Yes,Actively Seeking,12.0,12,Logistics,Employed,364264.0
+SYNTHETIC,IG11178,B.Sc,Biotechnology,2025,,0.0,4.0,5.0,4.0,4,2,4.0,1.0,5.8,0,Yes,Actively Seeking,21.0,22,Software & Product,Seeking Unemployed,
+SYNTHETIC,IG11179,B.Tech,Civil,2025,7.84,0.0,,3.0,4.0,4,0,0.0,2.0,2.8,7,Yes,Actively Seeking,,22,Manufacturing,Employed,215866.0
+SYNTHETIC,IG11180,B.Tech,Computer Science,2026,6.46,1.0,2.0,4.0,3.0,1,1,6.0,4.0,5.5,2,Yes,Actively Seeking,18.0,6,IT Services,Employed,264632.0
+SYNTHETIC,IG11181,MBA,Business Analytics,2025,7.83,1.0,2.0,3.0,4.0,1,0,0.0,1.0,5.0,3,No,Further Study,2.0,22,Manufacturing,Further Study,
+SYNTHETIC,IG11182,B.Tech,Mechanical,2023,6.27,,1.0,1.0,4.0,2,0,0.0,0.0,6.7,1,Yes,Actively Seeking,17.0,47,Logistics,Seeking Unemployed,
+SYNTHETIC,IG11183,B.Tech,IT,2022,6.5,1.0,1.0,5.0,4.0,2,2,,1.0,7.4,6,Yes,Not Seeking,5.0,59,Logistics,Not Seeking,
+SYNTHETIC,IG11184,B.Tech,IT,2025,,1.0,1.0,4.0,4.0,1,0,0.0,0.0,6.9,2,No,Actively Seeking,15.0,21,Banking & Finance,Seeking Unemployed,
+SYNTHETIC,IG11185,B.Tech,Mechanical,2021,8.32,0.0,5.0,2.0,1.0,3,1,3.0,1.0,8.4,2,Yes,Actively Seeking,18.0,60,Consulting,Employed,390263.0
+SYNTHETIC,IG11186,MCA,Computer Applications,2023,6.39,0.0,5.0,1.0,4.0,2,1,3.0,2.0,,1,Yes,Actively Seeking,10.0,45,Consulting,Employed,418007.0
+SYNTHETIC,IG11187,B.Sc,Physics,2021,6.36,0.0,4.0,5.0,5.0,3,3,2.0,0.0,5.3,1,Yes,Further Study,1.0,60,Software & Product,Further Study,
+SYNTHETIC,IG11188,Diploma,Mechanical,2025,6.46,0.0,4.0,2.0,3.0,0,1,5.0,3.0,8.1,1,Yes,Actively Seeking,10.0,14,Consulting,Employed,480857.0
+SYNTHETIC,IG11189,B.Tech,Mechanical,2022,8.04,1.0,1.0,1.0,3.0,0,0,0.0,0.0,6.6,3,Yes,Actively Seeking,15.0,48,IT Services,Employed,306492.0
+SYNTHETIC,IG11190,BA,Statistics,2025,6.05,0.0,1.0,4.0,4.0,2,0,0.0,1.0,5.9,3,No,Further Study,4.0,16,Logistics,Further Study,
+SYNTHETIC,IG11191,B.Com,Accounting,2026,7.61,2.0,2.0,1.0,3.0,2,2,4.0,4.0,9.4,4,No,Actively Seeking,21.0,9,Telecommunications,Employed,468913.0
+SYNTHETIC,IG11192,B.Sc,Mathematics,2026,8.06,1.0,5.0,2.0,3.0,0,1,6.0,2.0,7.3,3,No,Actively Seeking,20.0,9,Education,Employed,221745.0
+SYNTHETIC,IG11193,MCA,Data Analytics,2023,,0.0,3.0,5.0,5.0,1,0,0.0,3.0,6.0,2,No,Actively Seeking,22.0,43,Banking & Finance,Employed,303463.0
+SYNTHETIC,IG11194,Diploma,Mechanical,2025,8.36,1.0,5.0,1.0,,1,1,,2.0,5.1,3,Yes,Not Seeking,2.0,23,Media & Entertainment,Not Seeking,
+SYNTHETIC,IG11195,MCA,,2025,6.85,0.0,2.0,4.0,5.0,2,1,6.0,2.0,8.6,0,No,Actively Seeking,23.0,13,IT Services,Employed,272580.0
+SYNTHETIC,IG11196,B.Tech,IT,2024,6.95,0.0,2.0,4.0,1.0,3,1,3.0,0.0,6.7,2,Yes,Actively Seeking,23.0,34,Education,Employed,215733.0
+SYNTHETIC,IG11197,B.Tech,IT,2025,6.08,1.0,5.0,2.0,2.0,4,0,0.0,1.0,6.3,0,,Further Study,1.0,22,Education,Further Study,
+SYNTHETIC,IG11198,BA,Psychology,2023,8.37,1.0,3.0,2.0,4.0,1,0,0.0,3.0,7.4,1,Yes,Actively Seeking,17.0,47,Banking & Finance,Employed,289739.0
+SYNTHETIC,IG11199,B.Sc,Mathematics,2026,6.32,1.0,4.0,3.0,4.0,1,1,5.0,0.0,7.8,2,Yes,Actively Seeking,13.0,3,IT Services,Employed,419471.0
+SYNTHETIC,IG11200,MBA,Operations,2022,7.6,0.0,4.0,3.0,5.0,1,0,0.0,1.0,7.2,3,Yes,Actively Seeking,14.0,55,Software & Product,Employed,405503.0
