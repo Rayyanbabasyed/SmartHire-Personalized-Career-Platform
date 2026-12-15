@@ -8,6 +8,16 @@
 
 **SmartHire** is a personalized career development and employability preparation platform designed to help students and graduates understand their skills, identify career gaps, prepare for job opportunities, and track their learning progress.
 
+## 🎯 Problem Statement
+
+Students and recent graduates often face difficulties identifying their skill gaps, evaluating their employability, and selecting suitable career paths.
+
+Many students lack access to a centralized platform that combines career assessment, skill gap identification, personalized learning resources, and progress tracking.
+
+Without proper career guidance and structured preparation, students may struggle to understand industry requirements and identify the skills they need to improve.
+
+SmartHire aims to address these challenges by providing an integrated career development platform that helps students assess their skills, explore career opportunities, access learning resources, and track their preparation progress.
+
 ## 🌐 Live Demo
 
 **Application:** https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/
@@ -195,7 +205,8 @@ The project database includes the following dataset tables:
 
 The application is deployed using Streamlit Community Cloud.
 
-**Live Application:**  
+**Live Application:**
+
 https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/
 
 ## 🎓 Project Purpose
