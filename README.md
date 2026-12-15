@@ -16,7 +16,6 @@
 
 ## 🎯 Project Objectives
 
-<<<<<<< HEAD
 - Assess students' career readiness and employability skills.
 - Help graduates explore suitable career roles.
 - Identify technical skill gaps.
@@ -59,62 +58,28 @@
 - Save learning tasks.
 - Update task completion status.
 - Monitor preparation progress.
-=======
-* Assess students' career readiness and employability skills.
-* Help graduates explore suitable career roles.
-* Identify technical skill gaps.
-* Provide personalized learning recommendations.
-* Support aptitude, logical reasoning, and technical interview preparation.
-* Track learning activities and preparation progress.
 
-## ✨ Key Features
+## 📸 Application Screenshots
 
-### 1\. Student Profile Management
+### 1. Dashboard
+![SmartHire Dashboard](screenshots/dashboard.png)
 
-* Create and save student profiles.
-* Select a preferred career role.
-* Record individual technical skill levels.
-* Maintain profile information using SQLite.
+### 2. Student Profile
+![Student Profile](screenshots/profile.png)
 
-### 2\. Employability Assessment
+### 3. Employability Assessment
+![Employability Assessment](screenshots/assessment.png)
 
-* Career readiness assessment.
-* Aptitude practice.
-* Logical reasoning questions.
-* Role-specific technical practice.
-* Assessment results and weak-topic identification.
+### 4. Skill Gap Analysis
+![Skill Gap Analysis](screenshots/skill-gap.png)
 
-### 3\. Skill Gap Analysis
-
-* Compare existing skills with career requirements.
-* Identify skills that need improvement.
-* Explore role-specific skill expectations.
-
-### 4\. Career Path Finder
-
-* Explore career opportunities based on selected roles.
-* Understand required technical skills.
-* Identify areas for professional development.
-
-### 5\. Personalized Learning Resources
-
-* Role-based learning recommendations.
-* Technical skill-based resources.
-* English, Hindi, and Telugu learning options.
-* External learning platforms and YouTube resources.
-
-### 6\. Progress Tracker
-
-* Save learning tasks.
-* Update task completion status.
-* Monitor preparation progress.
->>>>>>> 085ed22 (Update README and add application screenshots)
+### 5. Career Path Finder
+![Career Path Finder](screenshots/career-path.png)
 
 ## 📊 Machine Learning Projects
 
-The project also includes four separate Jupyter Notebook analyses.
+The project includes four separate Jupyter Notebook analyses.
 
-<<<<<<< HEAD
 | Module | Dataset | Analysis |
 |---|---|---|
 | Placement Analysis | Placement Dataset | Academic performance and placement analysis |
@@ -133,32 +98,11 @@ The project also includes four separate Jupyter Notebook analyses.
 - One-Hot Encoding
 - Model Evaluation and Classification Metrics
 - Principal Component Analysis (PCA)
-=======
-|Module|Dataset|Analysis|
-|-|-|-|
-|Placement Analysis|Placement Dataset|Academic performance and placement analysis|
-|Graduate Analysis|Graduate Dataset|Graduate employability and career competitiveness|
-|Indian Graduate Analysis|Indian Graduate Dataset|Skills, internships, employment status and graduate outcomes|
-|Career Skills Analysis|Career Skills Dataset|Required skills, career roles and skill categories|
-
-### Machine Learning Techniques
-
-* Logistic Regression
-* Decision Tree
-* Random Forest
-* Support Vector Machine (SVM)
-* K-Means Clustering
-* StandardScaler
-* One-Hot Encoding
-* Model Evaluation and Classification Metrics
-* Principal Component Analysis (PCA)
->>>>>>> 085ed22 (Update README and add application screenshots)
 
 *The notebook experiments and exported model artifacts are maintained separately from the currently documented application readiness calculation. The deployed application should not be described as using these models for predictions unless that integration is verified.*
 
 ## 🛠️ Technologies Used
 
-<<<<<<< HEAD
 - Python
 - Streamlit
 - Pandas
@@ -169,18 +113,6 @@ The project also includes four separate Jupyter Notebook analyses.
 - SQLite
 - Jupyter Notebook
 - Git and GitHub
-=======
-* Python
-* Streamlit
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Scikit-learn
-* SQLite
-* Jupyter Notebook
-* Git and GitHub
->>>>>>> 085ed22 (Update README and add application screenshots)
 
 ## 📁 Project Structure
 
@@ -196,6 +128,13 @@ SmartHire-Personalized-Career-Platform/
 ├── datasets/
 ├── notebooks/
 ├── data/
+├── screenshots/
+│   ├── dashboard.png
+│   ├── profile.png
+│   ├── assessment.png
+│   ├── skill-gap.png
+│   └── career-path.png
+│
 └── .streamlit/
 ```
 
@@ -224,11 +163,7 @@ python -m venv venv
 Windows:
 
 ```bash
-<<<<<<< HEAD
 venv\Scripts\activate
-=======
-venv\\Scripts\\activate
->>>>>>> 085ed22 (Update README and add application screenshots)
 ```
 
 ### Step 5: Install Dependencies
@@ -251,17 +186,10 @@ SmartHire uses SQLite to maintain student profiles, assessment history, skill pr
 
 The project database includes the following dataset tables:
 
-<<<<<<< HEAD
 - placement_dataset
 - indian_graduate_dataset
 - graduate_dataset
 - career_skills_dataset
-=======
-* placement\_dataset
-* indian\_graduate\_dataset
-* graduate\_dataset
-* career\_skills\_dataset
->>>>>>> 085ed22 (Update README and add application screenshots)
 
 ## 🚀 Deployment
 
@@ -275,4 +203,3 @@ https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.
 SmartHire aims to support students, fresh graduates and early-career job seekers by bringing career exploration, skill development, employability practice and learning progress tracking into one platform.
 
 **Built as a Data Science and Machine Learning project.**
-
