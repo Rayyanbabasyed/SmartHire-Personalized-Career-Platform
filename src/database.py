@@ -26,20 +26,87 @@ def get_connection():
 
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
-
-    # Enable foreign keys for every connection
     conn.execute("PRAGMA foreign_keys = ON")
 
     try:
         yield conn
         conn.commit()
-
     except Exception:
         conn.rollback()
         raise
-
     finally:
         conn.close()
+
+
+# ==================================================
+# RESTORE CAREER SKILLS DATASET
+# ==================================================
+
+def ensure_career_skills_dataset():
+
+    table_name = "career_skills_dataset"
+
+    # Check whether the dataset already exists and contains data.
+    with get_connection() as con:
+
+        exists = con.execute("""
+            SELECT name
+            FROM sqlite_master
+            WHERE type = 'table' AND name = ?
+        """, (table_name,)).fetchone()
+
+        if exists:
+            count = con.execute(
+                f'SELECT COUNT(*) FROM "{table_name}"'
+            ).fetchone()[0]
+
+            # Preserve existing non-empty dataset.
+            if count > 0:
+                print("Career Skills dataset already exists.")
+                return
+
+    # CSV file is stored in the project root.
+    csv_path = ROOT / "Career_Skills_Dataset.csv"
+
+    if not csv_path.is_file():
+        raise FileNotFoundError(
+            f"Career Skills CSV not found: {csv_path}"
+        )
+
+    df = pd.read_csv(csv_path)
+
+    if df.empty:
+        raise ValueError("Career Skills CSV is empty.")
+
+    required_columns = {
+        "career_role",
+        "required_skill",
+        "required_skill_level",
+        "skill_category",
+        "importance",
+        "example_learning_evidence",
+    }
+
+    missing = required_columns - set(df.columns)
+
+    if missing:
+        raise ValueError(
+            f"Missing CSV columns: {sorted(missing)}"
+        )
+
+    # Restore the dataset in SQLite.
+    with get_connection() as con:
+
+        df.to_sql(
+            table_name,
+            con,
+            if_exists="replace",
+            index=False
+        )
+
+    print(
+        f"Career Skills dataset restored: {len(df)} records."
+    )
 
 
 # ==================================================
@@ -124,6 +191,9 @@ def init_db():
 
         """)
 
+    # Restore Career Skills data after creating the database tables.
+    ensure_career_skills_dataset()
+
 
 # ==================================================
 # SAVE STUDENT PROFILE
@@ -141,7 +211,6 @@ def save_profile(data: dict):
     with get_connection() as con:
 
         if email:
-
             con.execute("""
                 INSERT INTO students(display_name, email)
                 VALUES (?, ?)
@@ -156,8 +225,6 @@ def save_profile(data: dict):
             ).fetchone()
 
         else:
-
-            # No email: create a new student record.
             cur = con.execute(
                 "INSERT INTO students(display_name) VALUES (?)",
                 (name,)
@@ -187,7 +254,6 @@ def save_profile(data: dict):
                 learning_language
             )
             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-
             ON CONFLICT(student_id)
             DO UPDATE SET
                 degree = excluded.degree,
@@ -518,17 +584,31 @@ def get_imported_dataset(table_name):
 # ==================================================
 
 def get_profile_by_email(email):
+
     if not email:
         return None
+
     with get_connection() as con:
+
         row = con.execute("""
-            SELECT students.student_id, students.display_name, students.email,
-                   profiles.degree, profiles.graduation_year, profiles.cgpa,
-                   profiles.python_level, profiles.sql_level, profiles.excel_level,
-                   profiles.projects_completed, profiles.internship_count,
-                   profiles.career_interest, profiles.learning_language
+            SELECT
+                students.student_id,
+                students.display_name,
+                students.email,
+                profiles.degree,
+                profiles.graduation_year,
+                profiles.cgpa,
+                profiles.python_level,
+                profiles.sql_level,
+                profiles.excel_level,
+                profiles.projects_completed,
+                profiles.internship_count,
+                profiles.career_interest,
+                profiles.learning_language
             FROM students
-            LEFT JOIN profiles ON students.student_id = profiles.student_id
+            LEFT JOIN profiles
+                ON students.student_id = profiles.student_id
             WHERE lower(students.email) = lower(?)
         """, (email.strip(),)).fetchone()
+
         return dict(row) if row else None
