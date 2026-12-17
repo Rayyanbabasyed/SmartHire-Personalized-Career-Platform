@@ -101,25 +101,36 @@ SmartHire provides an integrated career development platform that helps students
 ## 📸 Application Screenshots
 
 ### 1. Dashboard
+
 ![SmartHire Dashboard](screenshots/dashboard.png)
 
 ### 2. Student Profile
+
 ![Student Profile](screenshots/profile.png)
 
 ### 3. Employability Assessment
+
 ![Employability Assessment](screenshots/assessment.png)
 
 ### 4. Skill Gap Analysis
-![Skill Gap Analysis](screenshots/skill-gap.png)
+
+![Skill Gap Analysis](screenshots/Skill%20Gap%20Analysis.png)
 
 ### 5. Career Path Finder
-![Career Path Finder](screenshots/career-path.png)
+
+![Career Path Finder](screenshots/career-path%20%282%29.png)
 
 ### 6. Personalized Learning Resources
-![Learning Resources](screenshots/learning.png)
+
+![Personalized Learning Resources](screenshots/Personalized%20Learning%20Resources.png)
 
 ### 7. Progress Tracker
-![Progress Tracker](screenshots/progress.png)
+
+![Progress Tracker](screenshots/Progress%20Tracker.png)
+
+### 8. My Action Plan
+
+![My Action Plan](screenshots/My%20Action%20Plan.png)
 
 ## 📊 Machine Learning Projects
 
@@ -178,10 +189,11 @@ SmartHire-Personalized-Career-Platform/
 │   ├── dashboard.png
 │   ├── profile.png
 │   ├── assessment.png
-│   ├── skill-gap.png
-│   ├── career-path.png
-│   ├── learning.png
-│   └── progress.png
+│   ├── Skill Gap Analysis.png
+│   ├── career-path (2).png
+│   ├── Personalized Learning Resources.png
+│   ├── Progress Tracker.png
+│   └── My Action Plan.png
 │
 └── .streamlit/
 ```
