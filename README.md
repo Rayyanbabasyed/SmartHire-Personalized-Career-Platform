@@ -1,4 +1,5 @@
-# SmartHire – Personalized Career Development Platform
+
+# 🚀 SmartHire – Personalized Career Development Platform
 
 <p align="center">
   <a href="https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/">
@@ -17,6 +18,8 @@
 
 **SmartHire** is a personalized career development and employability preparation platform designed to help students and graduates understand their skills, identify career gaps, prepare for job opportunities, and track their learning progress.
 
+---
+
 ## 🔗 Quick Navigation
 
 | Resource | Link |
@@ -25,6 +28,8 @@
 | 💻 Source Code | [GitHub Repository](https://github.com/Rayyanbabasyed/SmartHire-Personalized-Career-Platform) |
 | 📸 Application Screenshots | [View Screenshots](screenshots/) |
 | 📖 Documentation | [Project README](README.md) |
+
+---
 
 ## 🎯 Problem Statement
 
@@ -46,6 +51,9 @@ SmartHire provides an integrated career development platform that helps students
 - **Career Path Finder:** Explore career roles and their required skills.
 - **Personalized Learning Resources:** Access relevant learning materials in English, Hindi, and Telugu.
 - **Progress Tracking:** Maintain learning tasks and monitor preparation progress.
+- **My Action Plan:** Organize career preparation activities and learning priorities.
+
+---
 
 ## 🎯 Project Objectives
 
@@ -55,6 +63,8 @@ SmartHire provides an integrated career development platform that helps students
 - Provide personalized learning recommendations.
 - Support aptitude, logical reasoning, and technical interview preparation.
 - Track learning activities and preparation progress.
+
+---
 
 ## ✨ Key Features
 
@@ -98,6 +108,14 @@ SmartHire provides an integrated career development platform that helps students
 - Update task completion status.
 - Monitor preparation progress.
 
+### 7. My Action Plan
+
+- Organize career preparation activities.
+- Identify learning priorities.
+- Follow structured preparation tasks.
+
+---
+
 ## 📸 Application Screenshots
 
 ### 1. Dashboard
@@ -118,7 +136,7 @@ SmartHire provides an integrated career development platform that helps students
 
 ### 5. Career Path Finder
 
-![Career Path Finder](screenshots/career-path%20%282%29.png)
+![Career Path Finder](screenshots/career-path.png%20%282%29.png)
 
 ### 6. Personalized Learning Resources
 
@@ -126,11 +144,13 @@ SmartHire provides an integrated career development platform that helps students
 
 ### 7. Progress Tracker
 
-![Progress Tracker](screenshots/Progress%20Tracker.png)
+![Progress Tracker](screenshots/Screenshot%202026-12-17%20180302.png)
 
 ### 8. My Action Plan
 
-![My Action Plan](screenshots/My%20Action%20Plan.png)
+![My Action Plan](screenshots/Action%20plan.png)
+
+---
 
 ## 📊 Machine Learning Projects
 
@@ -157,18 +177,24 @@ The project includes four separate Jupyter Notebook analyses.
 
 *The notebook experiments and exported model artifacts are maintained separately from the currently documented application readiness calculation. The deployed application should not be described as using these models for predictions unless that integration is verified.*
 
+---
+
 ## 🛠️ Technologies Used
 
-- Python
-- Streamlit
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- SQLite
-- Jupyter Notebook
-- Git and GitHub
+| Technology | Purpose |
+|---|---|
+| Python | Programming Language |
+| Streamlit | Web Application Development |
+| Pandas | Data Processing |
+| NumPy | Numerical Computing |
+| Matplotlib | Data Visualization |
+| Seaborn | Statistical Visualization |
+| Scikit-learn | Machine Learning |
+| SQLite | Database Management |
+| Jupyter Notebook | Data Science Experiments |
+| Git & GitHub | Version Control |
+
+---
 
 ## 📁 Project Structure
 
@@ -190,13 +216,15 @@ SmartHire-Personalized-Career-Platform/
 │   ├── profile.png
 │   ├── assessment.png
 │   ├── Skill Gap Analysis.png
-│   ├── career-path (2).png
+│   ├── career-path.png (2).png
 │   ├── Personalized Learning Resources.png
-│   ├── Progress Tracker.png
-│   └── My Action Plan.png
+│   ├── Screenshot 2026-12-17 180302.png
+│   └── Action plan.png
 │
 └── .streamlit/
 ```
+
+---
 
 ## ⚙️ Installation and Setup
 
@@ -240,6 +268,8 @@ streamlit run app.py
 
 Open the local URL displayed in your terminal.
 
+---
+
 ## 💾 Database
 
 SmartHire uses SQLite to maintain student profiles, assessment history, skill progress, and learning tasks.
@@ -251,19 +281,29 @@ The project database includes the following dataset tables:
 - graduate_dataset
 - career_skills_dataset
 
+---
+
 ## 🚀 Deployment
 
-The application is deployed using Streamlit Community Cloud.
+The application is deployed using **Streamlit Community Cloud**.
 
 **Live Application:**
 
-[Open SmartHire](https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/)
+[🚀 Open SmartHire](https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/)
+
+**GitHub Repository:**
+
+[💻 View Source Code](https://github.com/Rayyanbabasyed/SmartHire-Personalized-Career-Platform)
+
+---
 
 ## 🎓 Project Purpose
 
 SmartHire aims to support students, fresh graduates, and early-career job seekers by bringing career exploration, skill development, employability practice, and learning progress tracking into one platform.
 
 **Built as a Data Science and Machine Learning project.**
+
+---
 
 ## 👨‍💻 Author
 
