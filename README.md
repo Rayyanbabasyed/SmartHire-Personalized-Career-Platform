@@ -47,12 +47,6 @@ SmartHire provides an integrated career development platform that helps students
 - **Personalized Learning Resources:** Access relevant learning materials in English, Hindi, and Telugu.
 - **Progress Tracking:** Maintain learning tasks and monitor preparation progress.
 
-## 🌐 Live Demo
-
-**Application:** [SmartHire Live Application](https://smarthire-personalized-career-platform-co3azbrbnmehhevqy8mzw6.streamlit.app/)
-
-**GitHub Repository:** [SmartHire Source Code](https://github.com/Rayyanbabasyed/SmartHire-Personalized-Career-Platform)
-
 ## 🎯 Project Objectives
 
 - Assess students' career readiness and employability skills.
@@ -121,6 +115,12 @@ SmartHire provides an integrated career development platform that helps students
 ### 5. Career Path Finder
 ![Career Path Finder](screenshots/career-path.png)
 
+### 6. Personalized Learning Resources
+![Learning Resources](screenshots/learning.png)
+
+### 7. Progress Tracker
+![Progress Tracker](screenshots/progress.png)
+
 ## 📊 Machine Learning Projects
 
 The project includes four separate Jupyter Notebook analyses.
@@ -179,7 +179,9 @@ SmartHire-Personalized-Career-Platform/
 │   ├── profile.png
 │   ├── assessment.png
 │   ├── skill-gap.png
-│   └── career-path.png
+│   ├── career-path.png
+│   ├── learning.png
+│   └── progress.png
 │
 └── .streamlit/
 ```
